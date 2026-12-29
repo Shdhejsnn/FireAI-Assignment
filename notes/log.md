@@ -1,0 +1,14 @@
+# Working notes (raw material for RESULTS_A.md and AI_USAGE.md)
+
+## 29 Dec: version 3, Gemini writes the FY 2024-25 rules (gemini-3.1-flash-lite, high thinking)
+| Attempt | Result on 209 cases | What was wrong |
+|---|---|---|
+| 0 | not valid Python | code came back as one long line; safety check refused it (loud) |
+| 1 | 8 right, 201 crashed | Decimal x float (loud); also rounding to 1 and no marginal relief |
+| 2 | 180 right, 29 wrong with no error | marginal relief used the new surcharge rate, not the lower one (SILENT) |
+| 3 | see tests | after a second review |
+Review comments given to Gemini: project_a/engines/compiled/fy2024_25_review.md
+
+## 29 Dec: model choice for version 2, 14-case pilot
+3.5-flash-lite medium 7/14; 3.5-flash-lite high 12/14; 3.1-flash-lite medium 13/13 (1 timeout).
+Gemini 4 Hydrogen, Helium, 3.8 Flash, 3.6 Flash: no answers (timeouts and 503).

@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\"old\":{\"income_steps\":[{\"label\":\"Gross salary\",\"amount\":1075000,\"clause\":\"s. 17(1)\"},{\"label\":\"Standard deduction\",\"amount\":-50000,\"clause\":\"s. 16(ia)\"}],\"taxable_income\":1025000,\"tax_steps\":[{\"label\":\"Tax on slab\",\"amount\":120000,\"clause\":\"First Schedule, Part III, Para A\"},{\"label\":\"Health and Education Cess\",\"amount\":4800,\"clause\":\"Health and Education Cess\"}],\"tax\":124800},\"new\":{\"income_steps\":[{\"label\":\"Gross salary\",\"amount\":1075000,\"clause\":\"s. 17(1)\"},{\"label\":\"Standard deduction\",\"amount\":-75000,\"clause\":\"s. 16(ia)\"}],\"taxable_income\":1000000,\"tax_steps\":[{\"label\":\"Tax on slab\",\"amount\":50000,\"clause\":\"s. 115BAC(1A)(ii)\"},{\"label\":\"Health and Education Cess\",\"amount\":2000,\"clause\":\"Health and Education Cess\"}],\"tax\":52000}}",
+ "seconds": 4.256,
+ "input_tokens": 1483,
+ "output_tokens": 2002
+}

@@ -1,0 +1,4598 @@
+[
+ {
+  "id": "new_slab_edge-1",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 374990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 324990,
+   "old_tax": 0,
+   "new_income": 299990,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "new_slab_edge-2",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 375000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 325000,
+   "old_tax": 0,
+   "new_income": 300000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "new_slab_edge-3",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 375010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 325010,
+   "old_tax": 0,
+   "new_income": 300010,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "new_slab_edge-4",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 774990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 724990,
+   "old_tax": 59800,
+   "new_income": 699990,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "new_slab_edge-5",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 775000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 725000,
+   "old_tax": 59800,
+   "new_income": 700000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "new_slab_edge-6",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 775010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 725010,
+   "old_tax": 59800,
+   "new_income": 700010,
+   "new_tax": 10
+  }
+ },
+ {
+  "id": "new_slab_edge-7",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1074990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1024990,
+   "old_tax": 124800,
+   "new_income": 999990,
+   "new_tax": 52000
+  }
+ },
+ {
+  "id": "new_slab_edge-8",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1075000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1025000,
+   "old_tax": 124800,
+   "new_income": 1000000,
+   "new_tax": 52000
+  }
+ },
+ {
+  "id": "new_slab_edge-9",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1075010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1025010,
+   "old_tax": 124800,
+   "new_income": 1000010,
+   "new_tax": 52000
+  }
+ },
+ {
+  "id": "new_slab_edge-10",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1274990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1224990,
+   "old_tax": 187200,
+   "new_income": 1199990,
+   "new_tax": 83200
+  }
+ },
+ {
+  "id": "new_slab_edge-11",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1275000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1225000,
+   "old_tax": 187200,
+   "new_income": 1200000,
+   "new_tax": 83200
+  }
+ },
+ {
+  "id": "new_slab_edge-12",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1275010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1225010,
+   "old_tax": 187200,
+   "new_income": 1200010,
+   "new_tax": 83200
+  }
+ },
+ {
+  "id": "new_slab_edge-13",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1574990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1524990,
+   "old_tax": 280800,
+   "new_income": 1499990,
+   "new_tax": 145600
+  }
+ },
+ {
+  "id": "new_slab_edge-14",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1575000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1525000,
+   "old_tax": 280800,
+   "new_income": 1500000,
+   "new_tax": 145600
+  }
+ },
+ {
+  "id": "new_slab_edge-15",
+  "group": "new_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1575010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1525010,
+   "old_tax": 280800,
+   "new_income": 1500010,
+   "new_tax": 145600
+  }
+ },
+ {
+  "id": "old_slab_edge-1",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 299990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 249990,
+   "old_tax": 0,
+   "new_income": 224990,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-2",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 300000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 250000,
+   "old_tax": 0,
+   "new_income": 225000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-3",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 300010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 250010,
+   "old_tax": 0,
+   "new_income": 225010,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-4",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 549990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 499990,
+   "old_tax": 0,
+   "new_income": 474990,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-5",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 550000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 500000,
+   "old_tax": 0,
+   "new_income": 475000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-6",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 550010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 500010,
+   "old_tax": 13000,
+   "new_income": 475010,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-7",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1049990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 999990,
+   "old_tax": 117000,
+   "new_income": 974990,
+   "new_tax": 49400
+  }
+ },
+ {
+  "id": "old_slab_edge-8",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1000000,
+   "old_tax": 117000,
+   "new_income": 975000,
+   "new_tax": 49400
+  }
+ },
+ {
+  "id": "old_slab_edge-9",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 30,
+   "salary": 1050010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1000010,
+   "old_tax": 117000,
+   "new_income": 975010,
+   "new_tax": 49400
+  }
+ },
+ {
+  "id": "old_slab_edge-10",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 60,
+   "salary": 349990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 299990,
+   "old_tax": 0,
+   "new_income": 274990,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-11",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 60,
+   "salary": 350000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 300000,
+   "old_tax": 0,
+   "new_income": 275000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-12",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 60,
+   "salary": 350010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 300010,
+   "old_tax": 0,
+   "new_income": 275010,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-13",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 60,
+   "salary": 549990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 499990,
+   "old_tax": 0,
+   "new_income": 474990,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-14",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 60,
+   "salary": 550000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 500000,
+   "old_tax": 0,
+   "new_income": 475000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-15",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 60,
+   "salary": 550010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 500010,
+   "old_tax": 10400,
+   "new_income": 475010,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-16",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 60,
+   "salary": 1049990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 999990,
+   "old_tax": 114400,
+   "new_income": 974990,
+   "new_tax": 49400
+  }
+ },
+ {
+  "id": "old_slab_edge-17",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 60,
+   "salary": 1050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1000000,
+   "old_tax": 114400,
+   "new_income": 975000,
+   "new_tax": 49400
+  }
+ },
+ {
+  "id": "old_slab_edge-18",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 60,
+   "salary": 1050010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1000010,
+   "old_tax": 114400,
+   "new_income": 975010,
+   "new_tax": 49400
+  }
+ },
+ {
+  "id": "old_slab_edge-19",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 80,
+   "salary": 549990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 499990,
+   "old_tax": 0,
+   "new_income": 474990,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-20",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 80,
+   "salary": 550000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 500000,
+   "old_tax": 0,
+   "new_income": 475000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-21",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 80,
+   "salary": 550010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 500010,
+   "old_tax": 0,
+   "new_income": 475010,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "old_slab_edge-22",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 80,
+   "salary": 1049990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 999990,
+   "old_tax": 104000,
+   "new_income": 974990,
+   "new_tax": 49400
+  }
+ },
+ {
+  "id": "old_slab_edge-23",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 80,
+   "salary": 1050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1000000,
+   "old_tax": 104000,
+   "new_income": 975000,
+   "new_tax": 49400
+  }
+ },
+ {
+  "id": "old_slab_edge-24",
+  "group": "old_slab_edge",
+  "person": {
+   "age": 80,
+   "salary": 1050010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1000010,
+   "old_tax": 104000,
+   "new_income": 975010,
+   "new_tax": 49400
+  }
+ },
+ {
+  "id": "rebate_relief-1",
+  "group": "rebate_relief",
+  "person": {
+   "age": 30,
+   "salary": 775100,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 725100,
+   "old_tax": 59820,
+   "new_income": 700100,
+   "new_tax": 100
+  }
+ },
+ {
+  "id": "rebate_relief-2",
+  "group": "rebate_relief",
+  "person": {
+   "age": 30,
+   "salary": 785000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 735000,
+   "old_tax": 61880,
+   "new_income": 710000,
+   "new_tax": 10400
+  }
+ },
+ {
+  "id": "rebate_relief-3",
+  "group": "rebate_relief",
+  "person": {
+   "age": 30,
+   "salary": 795000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 745000,
+   "old_tax": 63960,
+   "new_income": 720000,
+   "new_tax": 20800
+  }
+ },
+ {
+  "id": "rebate_relief-4",
+  "group": "rebate_relief",
+  "person": {
+   "age": 30,
+   "salary": 797220,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 747220,
+   "old_tax": 64420,
+   "new_income": 722220,
+   "new_tax": 23110
+  }
+ },
+ {
+  "id": "rebate_relief-5",
+  "group": "rebate_relief",
+  "person": {
+   "age": 30,
+   "salary": 797230,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 747230,
+   "old_tax": 64420,
+   "new_income": 722230,
+   "new_tax": 23110
+  }
+ },
+ {
+  "id": "rebate_relief-6",
+  "group": "rebate_relief",
+  "person": {
+   "age": 30,
+   "salary": 805000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 755000,
+   "old_tax": 66040,
+   "new_income": 730000,
+   "new_tax": 23920
+  }
+ },
+ {
+  "id": "surcharge-1",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 5049990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 4999990,
+   "old_tax": 1365000,
+   "new_income": 4974990,
+   "new_tax": 1229800
+  }
+ },
+ {
+  "id": "surcharge-2",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 5050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 5000000,
+   "old_tax": 1365000,
+   "new_income": 4975000,
+   "new_tax": 1229800
+  }
+ },
+ {
+  "id": "surcharge-3",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 5050010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 5000010,
+   "old_tax": 1365010,
+   "new_income": 4975010,
+   "new_tax": 1229800
+  }
+ },
+ {
+  "id": "surcharge-4",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 5150000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 5100000,
+   "old_tax": 1469000,
+   "new_income": 5075000,
+   "new_tax": 1315600
+  }
+ },
+ {
+  "id": "surcharge-5",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 8050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 8000000,
+   "old_tax": 2531100,
+   "new_income": 7975000,
+   "new_tax": 2382380
+  }
+ },
+ {
+  "id": "surcharge-6",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 5074990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 5024990,
+   "old_tax": 1390990,
+   "new_income": 4999990,
+   "new_tax": 1237600
+  }
+ },
+ {
+  "id": "surcharge-7",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 5075000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 5025000,
+   "old_tax": 1391000,
+   "new_income": 5000000,
+   "new_tax": 1237600
+  }
+ },
+ {
+  "id": "surcharge-8",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 5075010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 5025010,
+   "old_tax": 1391010,
+   "new_income": 5000010,
+   "new_tax": 1237610
+  }
+ },
+ {
+  "id": "surcharge-9",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 5175000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 5125000,
+   "old_tax": 1495000,
+   "new_income": 5100000,
+   "new_tax": 1341600
+  }
+ },
+ {
+  "id": "surcharge-10",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 8075000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 8025000,
+   "old_tax": 2539680,
+   "new_income": 8000000,
+   "new_tax": 2390960
+  }
+ },
+ {
+  "id": "surcharge-11",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 10049990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 9999990,
+   "old_tax": 3217500,
+   "new_income": 9974990,
+   "new_tax": 3068780
+  }
+ },
+ {
+  "id": "surcharge-12",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 10050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 10000000,
+   "old_tax": 3217500,
+   "new_income": 9975000,
+   "new_tax": 3068780
+  }
+ },
+ {
+  "id": "surcharge-13",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 10050010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 10000010,
+   "old_tax": 3217510,
+   "new_income": 9975010,
+   "new_tax": 3068780
+  }
+ },
+ {
+  "id": "surcharge-14",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 10150000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 10100000,
+   "old_tax": 3321500,
+   "new_income": 10075000,
+   "new_tax": 3155360
+  }
+ },
+ {
+  "id": "surcharge-15",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 13050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 13000000,
+   "old_tax": 4440150,
+   "new_income": 12975000,
+   "new_tax": 4284670
+  }
+ },
+ {
+  "id": "surcharge-16",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 10074990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 10024990,
+   "old_tax": 3243490,
+   "new_income": 9999990,
+   "new_tax": 3077360
+  }
+ },
+ {
+  "id": "surcharge-17",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 10075000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 10025000,
+   "old_tax": 3243500,
+   "new_income": 10000000,
+   "new_tax": 3077360
+  }
+ },
+ {
+  "id": "surcharge-18",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 10075010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 10025010,
+   "old_tax": 3243510,
+   "new_income": 10000010,
+   "new_tax": 3077370
+  }
+ },
+ {
+  "id": "surcharge-19",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 10175000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 10125000,
+   "old_tax": 3347500,
+   "new_income": 10100000,
+   "new_tax": 3181360
+  }
+ },
+ {
+  "id": "surcharge-20",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 13075000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 13025000,
+   "old_tax": 4449120,
+   "new_income": 13000000,
+   "new_tax": 4293640
+  }
+ },
+ {
+  "id": "surcharge-21",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 20049990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 19999990,
+   "old_tax": 6951750,
+   "new_income": 19974990,
+   "new_tax": 6796270
+  }
+ },
+ {
+  "id": "surcharge-22",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 20050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 20000000,
+   "old_tax": 6951750,
+   "new_income": 19975000,
+   "new_tax": 6796270
+  }
+ },
+ {
+  "id": "surcharge-23",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 20050010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 20000010,
+   "old_tax": 6951760,
+   "new_income": 19975010,
+   "new_tax": 6796270
+  }
+ },
+ {
+  "id": "surcharge-24",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 20150000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 20100000,
+   "old_tax": 7055750,
+   "new_income": 20075000,
+   "new_tax": 6883240
+  }
+ },
+ {
+  "id": "surcharge-25",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 23050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 23000000,
+   "old_tax": 8726250,
+   "new_income": 22975000,
+   "new_tax": 8557250
+  }
+ },
+ {
+  "id": "surcharge-26",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 20074990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 20024990,
+   "old_tax": 6977740,
+   "new_income": 19999990,
+   "new_tax": 6805240
+  }
+ },
+ {
+  "id": "surcharge-27",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 20075000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 20025000,
+   "old_tax": 6977750,
+   "new_income": 20000000,
+   "new_tax": 6805240
+  }
+ },
+ {
+  "id": "surcharge-28",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 20075010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 20025010,
+   "old_tax": 6977760,
+   "new_income": 20000010,
+   "new_tax": 6805250
+  }
+ },
+ {
+  "id": "surcharge-29",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 20175000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 20125000,
+   "old_tax": 7081750,
+   "new_income": 20100000,
+   "new_tax": 6909240
+  }
+ },
+ {
+  "id": "surcharge-30",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 23075000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 23025000,
+   "old_tax": 8736000,
+   "new_income": 23000000,
+   "new_tax": 8567000
+  }
+ },
+ {
+  "id": "surcharge-31",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 50049990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 49999990,
+   "old_tax": 19256250,
+   "new_income": 49974990,
+   "new_tax": 19087250
+  }
+ },
+ {
+  "id": "surcharge-32",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 50050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 50000000,
+   "old_tax": 19256250,
+   "new_income": 49975000,
+   "new_tax": 19087250
+  }
+ },
+ {
+  "id": "surcharge-33",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 50050010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 50000010,
+   "old_tax": 19256260,
+   "new_income": 49975010,
+   "new_tax": 19087250
+  }
+ },
+ {
+  "id": "surcharge-34",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 50150000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 50100000,
+   "old_tax": 19360250,
+   "new_income": 50075000,
+   "new_tax": 19126250
+  }
+ },
+ {
+  "id": "surcharge-35",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 53050000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 53000000,
+   "old_tax": 22376250,
+   "new_income": 52975000,
+   "new_tax": 20257250
+  }
+ },
+ {
+  "id": "surcharge-36",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 50074990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 50024990,
+   "old_tax": 19282240,
+   "new_income": 49999990,
+   "new_tax": 19097000
+  }
+ },
+ {
+  "id": "surcharge-37",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 50075000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 50025000,
+   "old_tax": 19282250,
+   "new_income": 50000000,
+   "new_tax": 19097000
+  }
+ },
+ {
+  "id": "surcharge-38",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 50075010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 50025010,
+   "old_tax": 19282260,
+   "new_income": 50000010,
+   "new_tax": 19097000
+  }
+ },
+ {
+  "id": "surcharge-39",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 50175000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 50125000,
+   "old_tax": 19386250,
+   "new_income": 50100000,
+   "new_tax": 19136000
+  }
+ },
+ {
+  "id": "surcharge-40",
+  "group": "surcharge",
+  "person": {
+   "age": 30,
+   "salary": 53075000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 53025000,
+   "old_tax": 22397860,
+   "new_income": 53000000,
+   "new_tax": 20267000
+  }
+ },
+ {
+  "id": "age-1",
+  "group": "age",
+  "person": {
+   "age": 59,
+   "salary": 600000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 550000,
+   "old_tax": 23400,
+   "new_income": 525000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "age-2",
+  "group": "age",
+  "person": {
+   "age": 59,
+   "salary": 1100000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1050000,
+   "old_tax": 132600,
+   "new_income": 1025000,
+   "new_tax": 55900
+  }
+ },
+ {
+  "id": "age-3",
+  "group": "age",
+  "person": {
+   "age": 59,
+   "salary": 2500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 2450000,
+   "old_tax": 569400,
+   "new_income": 2425000,
+   "new_tax": 434200
+  }
+ },
+ {
+  "id": "age-4",
+  "group": "age",
+  "person": {
+   "age": 60,
+   "salary": 600000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 550000,
+   "old_tax": 20800,
+   "new_income": 525000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "age-5",
+  "group": "age",
+  "person": {
+   "age": 60,
+   "salary": 1100000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1050000,
+   "old_tax": 130000,
+   "new_income": 1025000,
+   "new_tax": 55900
+  }
+ },
+ {
+  "id": "age-6",
+  "group": "age",
+  "person": {
+   "age": 60,
+   "salary": 2500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 2450000,
+   "old_tax": 566800,
+   "new_income": 2425000,
+   "new_tax": 434200
+  }
+ },
+ {
+  "id": "age-7",
+  "group": "age",
+  "person": {
+   "age": 79,
+   "salary": 600000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 550000,
+   "old_tax": 20800,
+   "new_income": 525000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "age-8",
+  "group": "age",
+  "person": {
+   "age": 79,
+   "salary": 1100000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1050000,
+   "old_tax": 130000,
+   "new_income": 1025000,
+   "new_tax": 55900
+  }
+ },
+ {
+  "id": "age-9",
+  "group": "age",
+  "person": {
+   "age": 79,
+   "salary": 2500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 2450000,
+   "old_tax": 566800,
+   "new_income": 2425000,
+   "new_tax": 434200
+  }
+ },
+ {
+  "id": "age-10",
+  "group": "age",
+  "person": {
+   "age": 80,
+   "salary": 600000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 550000,
+   "old_tax": 10400,
+   "new_income": 525000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "age-11",
+  "group": "age",
+  "person": {
+   "age": 80,
+   "salary": 1100000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1050000,
+   "old_tax": 119600,
+   "new_income": 1025000,
+   "new_tax": 55900
+  }
+ },
+ {
+  "id": "age-12",
+  "group": "age",
+  "person": {
+   "age": 80,
+   "salary": 2500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 2450000,
+   "old_tax": 556400,
+   "new_income": 2425000,
+   "new_tax": 434200
+  }
+ },
+ {
+  "id": "claim_limit-1",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 149000
+   }
+  },
+  "expected": {
+   "old_income": 1301000,
+   "old_tax": 210910,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-2",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 150000
+   }
+  },
+  "expected": {
+   "old_income": 1300000,
+   "old_tax": 210600,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-3",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 151000
+   }
+  },
+  "expected": {
+   "old_income": 1300000,
+   "old_tax": 210600,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-4",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 450000
+   }
+  },
+  "expected": {
+   "old_income": 1300000,
+   "old_tax": 210600,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-5",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80CCD(1B)": 49000
+   }
+  },
+  "expected": {
+   "old_income": 1401000,
+   "old_tax": 242110,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-6",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80CCD(1B)": 50000
+   }
+  },
+  "expected": {
+   "old_income": 1400000,
+   "old_tax": 241800,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-7",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80CCD(1B)": 51000
+   }
+  },
+  "expected": {
+   "old_income": 1400000,
+   "old_tax": 241800,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-8",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80CCD(1B)": 150000
+   }
+  },
+  "expected": {
+   "old_income": 1400000,
+   "old_tax": 241800,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-9",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_self": 24000
+   }
+  },
+  "expected": {
+   "old_income": 1426000,
+   "old_tax": 249910,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-10",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_self": 25000
+   }
+  },
+  "expected": {
+   "old_income": 1425000,
+   "old_tax": 249600,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-11",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_self": 26000
+   }
+  },
+  "expected": {
+   "old_income": 1425000,
+   "old_tax": 249600,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-12",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_self": 75000
+   }
+  },
+  "expected": {
+   "old_income": 1425000,
+   "old_tax": 249600,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-13",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_parents": 24000
+   }
+  },
+  "expected": {
+   "old_income": 1426000,
+   "old_tax": 249910,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-14",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_parents": 25000
+   }
+  },
+  "expected": {
+   "old_income": 1425000,
+   "old_tax": 249600,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-15",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_parents": 26000
+   }
+  },
+  "expected": {
+   "old_income": 1425000,
+   "old_tax": 249600,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-16",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_parents": 75000
+   }
+  },
+  "expected": {
+   "old_income": 1425000,
+   "old_tax": 249600,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-17",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "24(b)": 199000
+   }
+  },
+  "expected": {
+   "old_income": 1251000,
+   "old_tax": 195310,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-18",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "24(b)": 200000
+   }
+  },
+  "expected": {
+   "old_income": 1250000,
+   "old_tax": 195000,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-19",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "24(b)": 201000
+   }
+  },
+  "expected": {
+   "old_income": 1250000,
+   "old_tax": 195000,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "claim_limit-20",
+  "group": "claim_limit",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "24(b)": 600000
+   }
+  },
+  "expected": {
+   "old_income": 1250000,
+   "old_tax": 195000,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "senior_claim-1",
+  "group": "senior_claim",
+  "person": {
+   "age": 65,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_self": 49000
+   }
+  },
+  "expected": {
+   "old_income": 1401000,
+   "old_tax": 239510,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "senior_claim-2",
+  "group": "senior_claim",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": true,
+   "claims": {
+    "80D_parents": 49000
+   }
+  },
+  "expected": {
+   "old_income": 1401000,
+   "old_tax": 242110,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "senior_claim-3",
+  "group": "senior_claim",
+  "person": {
+   "age": 65,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_self": 50000
+   }
+  },
+  "expected": {
+   "old_income": 1400000,
+   "old_tax": 239200,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "senior_claim-4",
+  "group": "senior_claim",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": true,
+   "claims": {
+    "80D_parents": 50000
+   }
+  },
+  "expected": {
+   "old_income": 1400000,
+   "old_tax": 241800,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "senior_claim-5",
+  "group": "senior_claim",
+  "person": {
+   "age": 65,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_self": 51000
+   }
+  },
+  "expected": {
+   "old_income": 1400000,
+   "old_tax": 239200,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "senior_claim-6",
+  "group": "senior_claim",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": true,
+   "claims": {
+    "80D_parents": 51000
+   }
+  },
+  "expected": {
+   "old_income": 1400000,
+   "old_tax": 241800,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "senior_claim-7",
+  "group": "senior_claim",
+  "person": {
+   "age": 59,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_self": 40000
+   }
+  },
+  "expected": {
+   "old_income": 1425000,
+   "old_tax": 249600,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "senior_claim-8",
+  "group": "senior_claim",
+  "person": {
+   "age": 60,
+   "salary": 1500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80D_self": 40000
+   }
+  },
+  "expected": {
+   "old_income": 1410000,
+   "old_tax": 242320,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-1",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 100000,
+   "rent_paid": 300000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1350000,
+   "old_tax": 226200,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-2",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 400000,
+   "rent_paid": 150000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1360000,
+   "old_tax": 229320,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-3",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 400000,
+   "rent_paid": 600000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1150000,
+   "old_tax": 163800,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-4",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 200000,
+   "rent_paid": 0,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1450000,
+   "old_tax": 257400,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-5",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 100000,
+   "rent_paid": 300000,
+   "city": "Delhi",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1350000,
+   "old_tax": 226200,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-6",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 400000,
+   "rent_paid": 150000,
+   "city": "Delhi",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1360000,
+   "old_tax": 229320,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-7",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 400000,
+   "rent_paid": 600000,
+   "city": "Delhi",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1150000,
+   "old_tax": 163800,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-8",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 200000,
+   "rent_paid": 0,
+   "city": "Delhi",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1450000,
+   "old_tax": 257400,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-9",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 100000,
+   "rent_paid": 300000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1350000,
+   "old_tax": 226200,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-10",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 400000,
+   "rent_paid": 150000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1360000,
+   "old_tax": 229320,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-11",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 400000,
+   "rent_paid": 600000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1210000,
+   "old_tax": 182520,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-12",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 200000,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1450000,
+   "old_tax": 257400,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-13",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 100000,
+   "rent_paid": 300000,
+   "city": "Bengaluru",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1350000,
+   "old_tax": 226200,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-14",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 400000,
+   "rent_paid": 150000,
+   "city": "Bengaluru",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1360000,
+   "old_tax": 229320,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-15",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 400000,
+   "rent_paid": 600000,
+   "city": "Bengaluru",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1210000,
+   "old_tax": 182520,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "hra-16",
+  "group": "hra",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 200000,
+   "rent_paid": 0,
+   "city": "Bengaluru",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1450000,
+   "old_tax": 257400,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "small_and_rounding-1",
+  "group": "small_and_rounding",
+  "person": {
+   "age": 30,
+   "salary": 0,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 0,
+   "old_tax": 0,
+   "new_income": 0,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "small_and_rounding-2",
+  "group": "small_and_rounding",
+  "person": {
+   "age": 30,
+   "salary": 1,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 0,
+   "old_tax": 0,
+   "new_income": 0,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "small_and_rounding-3",
+  "group": "small_and_rounding",
+  "person": {
+   "age": 30,
+   "salary": 50000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 0,
+   "old_tax": 0,
+   "new_income": 0,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "small_and_rounding-4",
+  "group": "small_and_rounding",
+  "person": {
+   "age": 30,
+   "salary": 75000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 25000,
+   "old_tax": 0,
+   "new_income": 0,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "small_and_rounding-5",
+  "group": "small_and_rounding",
+  "person": {
+   "age": 30,
+   "salary": 1234561,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1184560,
+   "old_tax": 174580,
+   "new_income": 1159560,
+   "new_tax": 76890
+  }
+ },
+ {
+  "id": "small_and_rounding-6",
+  "group": "small_and_rounding",
+  "person": {
+   "age": 30,
+   "salary": 1234564,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1184560,
+   "old_tax": 174580,
+   "new_income": 1159560,
+   "new_tax": 76890
+  }
+ },
+ {
+  "id": "small_and_rounding-7",
+  "group": "small_and_rounding",
+  "person": {
+   "age": 30,
+   "salary": 1234565,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1184570,
+   "old_tax": 174590,
+   "new_income": 1159570,
+   "new_tax": 76890
+  }
+ },
+ {
+  "id": "small_and_rounding-8",
+  "group": "small_and_rounding",
+  "person": {
+   "age": 30,
+   "salary": 1234569,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1184570,
+   "old_tax": 174590,
+   "new_income": 1159570,
+   "new_tax": 76890
+  }
+ },
+ {
+  "id": "mixed-1",
+  "group": "mixed",
+  "person": {
+   "age": 54,
+   "salary": 7121000,
+   "basic": 3560500,
+   "hra_received": 1424200,
+   "rent_paid": 552000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 150000,
+    "80CCD(1B)": 10000,
+    "80D_self": 20000,
+    "80D_parents": 40000,
+    "24(b)": 10000
+   }
+  },
+  "expected": {
+   "old_income": 6660050,
+   "old_tax": 2071230,
+   "new_income": 7046000,
+   "new_tax": 2063550
+  }
+ },
+ {
+  "id": "mixed-2",
+  "group": "mixed",
+  "person": {
+   "age": 51,
+   "salary": 4766000,
+   "basic": 2383000,
+   "hra_received": 953200,
+   "rent_paid": 546000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 30000,
+    "80CCD(1B)": 55000,
+    "80D_self": 10000,
+    "80D_parents": 45000,
+    "24(b)": 80000
+   }
+  },
+  "expected": {
+   "old_income": 4213300,
+   "old_tax": 1119550,
+   "new_income": 4691000,
+   "new_tax": 1141190
+  }
+ },
+ {
+  "id": "mixed-3",
+  "group": "mixed",
+  "person": {
+   "age": 30,
+   "salary": 6384000,
+   "basic": 3192000,
+   "hra_received": 1276800,
+   "rent_paid": 438000,
+   "city": "Chennai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 80000,
+    "80CCD(1B)": 25000,
+    "80D_self": 20000,
+    "80D_parents": 35000,
+    "24(b)": 140000
+   }
+  },
+  "expected": {
+   "old_income": 5925200,
+   "old_tax": 1819030,
+   "new_income": 6309000,
+   "new_tax": 1810610
+  }
+ },
+ {
+  "id": "mixed-4",
+  "group": "mixed",
+  "person": {
+   "age": 55,
+   "salary": 6765000,
+   "basic": 2706000,
+   "hra_received": 1082400,
+   "rent_paid": 576000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 5000,
+    "80CCD(1B)": 40000,
+    "80D_self": 45000,
+    "80D_parents": 45000,
+    "24(b)": 220000
+   }
+  },
+  "expected": {
+   "old_income": 6114600,
+   "old_tax": 1884030,
+   "new_income": 6690000,
+   "new_tax": 1941370
+  }
+ },
+ {
+  "id": "mixed-5",
+  "group": "mixed",
+  "person": {
+   "age": 49,
+   "salary": 1241000,
+   "basic": 620500,
+   "hra_received": 248200,
+   "rent_paid": 96000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 95000,
+    "80CCD(1B)": 55000,
+    "80D_self": 45000,
+    "80D_parents": 0,
+    "24(b)": 60000
+   }
+  },
+  "expected": {
+   "old_income": 927050,
+   "old_tax": 101830,
+   "new_income": 1166000,
+   "new_tax": 77900
+  }
+ },
+ {
+  "id": "mixed-6",
+  "group": "mixed",
+  "person": {
+   "age": 47,
+   "salary": 1125000,
+   "basic": 450000,
+   "hra_received": 180000,
+   "rent_paid": 534000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 15000,
+    "80CCD(1B)": 20000,
+    "80D_self": 5000,
+    "80D_parents": 25000,
+    "24(b)": 160000
+   }
+  },
+  "expected": {
+   "old_income": 670000,
+   "old_tax": 48360,
+   "new_income": 1050000,
+   "new_tax": 59800
+  }
+ },
+ {
+  "id": "mixed-7",
+  "group": "mixed",
+  "person": {
+   "age": 66,
+   "salary": 7813000,
+   "basic": 3125200,
+   "hra_received": 1250080,
+   "rent_paid": 372000,
+   "city": "Pune",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 180000,
+    "80CCD(1B)": 15000,
+    "80D_self": 5000,
+    "80D_parents": 5000,
+    "24(b)": 190000
+   }
+  },
+  "expected": {
+   "old_income": 7338520,
+   "old_tax": 2301220,
+   "new_income": 7738000,
+   "new_tax": 2301040
+  }
+ },
+ {
+  "id": "mixed-8",
+  "group": "mixed",
+  "person": {
+   "age": 26,
+   "salary": 4572000,
+   "basic": 1828800,
+   "hra_received": 731520,
+   "rent_paid": 54000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 170000,
+    "80CCD(1B)": 25000,
+    "80D_self": 50000,
+    "80D_parents": 45000,
+    "24(b)": 200000
+   }
+  },
+  "expected": {
+   "old_income": 4097000,
+   "old_tax": 1083260,
+   "new_income": 4497000,
+   "new_tax": 1080660
+  }
+ },
+ {
+  "id": "mixed-9",
+  "group": "mixed",
+  "person": {
+   "age": 62,
+   "salary": 2103000,
+   "basic": 841200,
+   "hra_received": 336480,
+   "rent_paid": 198000,
+   "city": "Chennai",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 60000,
+    "80CCD(1B)": 20000,
+    "80D_self": 30000,
+    "80D_parents": 40000,
+    "24(b)": 160000
+   }
+  },
+  "expected": {
+   "old_income": 1629120,
+   "old_tax": 310690,
+   "new_income": 2028000,
+   "new_tax": 310340
+  }
+ },
+ {
+  "id": "mixed-10",
+  "group": "mixed",
+  "person": {
+   "age": 27,
+   "salary": 6847000,
+   "basic": 3423500,
+   "hra_received": 1369400,
+   "rent_paid": 210000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 190000,
+    "80CCD(1B)": 25000,
+    "80D_self": 15000,
+    "80D_parents": 50000,
+    "24(b)": 10000
+   }
+  },
+  "expected": {
+   "old_income": 6572000,
+   "old_tax": 2041010,
+   "new_income": 6772000,
+   "new_tax": 1969510
+  }
+ },
+ {
+  "id": "mixed-11",
+  "group": "mixed",
+  "person": {
+   "age": 64,
+   "salary": 6425000,
+   "basic": 2570000,
+   "hra_received": 1028000,
+   "rent_paid": 324000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 35000,
+    "80CCD(1B)": 35000,
+    "80D_self": 15000,
+    "80D_parents": 0,
+    "24(b)": 140000
+   }
+  },
+  "expected": {
+   "old_income": 6083000,
+   "old_tax": 1870330,
+   "new_income": 6350000,
+   "new_tax": 1824680
+  }
+ },
+ {
+  "id": "mixed-12",
+  "group": "mixed",
+  "person": {
+   "age": 66,
+   "salary": 7213000,
+   "basic": 2885200,
+   "hra_received": 1154080,
+   "rent_paid": 612000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 60000,
+    "80CCD(1B)": 10000,
+    "80D_self": 20000,
+    "80D_parents": 50000,
+    "24(b)": 130000
+   }
+  },
+  "expected": {
+   "old_income": 6594520,
+   "old_tax": 2045880,
+   "new_income": 7138000,
+   "new_tax": 2095120
+  }
+ },
+ {
+  "id": "mixed-13",
+  "group": "mixed",
+  "person": {
+   "age": 72,
+   "salary": 928000,
+   "basic": 371200,
+   "hra_received": 148480,
+   "rent_paid": 588000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 160000,
+    "80CCD(1B)": 35000,
+    "80D_self": 5000,
+    "80D_parents": 50000,
+    "24(b)": 170000
+   }
+  },
+  "expected": {
+   "old_income": 344520,
+   "old_tax": 0,
+   "new_income": 853000,
+   "new_tax": 36710
+  }
+ },
+ {
+  "id": "mixed-14",
+  "group": "mixed",
+  "person": {
+   "age": 69,
+   "salary": 3202000,
+   "basic": 1280800,
+   "hra_received": 512320,
+   "rent_paid": 684000,
+   "city": "Pune",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 100000,
+    "80CCD(1B)": 5000,
+    "80D_self": 5000,
+    "80D_parents": 5000,
+    "24(b)": 230000
+   }
+  },
+  "expected": {
+   "old_income": 2324680,
+   "old_tax": 527700,
+   "new_income": 3127000,
+   "new_tax": 653220
+  }
+ },
+ {
+  "id": "mixed-15",
+  "group": "mixed",
+  "person": {
+   "age": 63,
+   "salary": 7689000,
+   "basic": 3075600,
+   "hra_received": 1230240,
+   "rent_paid": 174000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 75000,
+    "80CCD(1B)": 35000,
+    "80D_self": 30000,
+    "80D_parents": 15000,
+    "24(b)": 120000
+   }
+  },
+  "expected": {
+   "old_income": 7364000,
+   "old_tax": 2309960,
+   "new_income": 7614000,
+   "new_tax": 2258480
+  }
+ },
+ {
+  "id": "mixed-16",
+  "group": "mixed",
+  "person": {
+   "age": 36,
+   "salary": 5765000,
+   "basic": 2882500,
+   "hra_received": 1153000,
+   "rent_paid": 360000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 5000,
+    "80CCD(1B)": 10000,
+    "80D_self": 30000,
+    "80D_parents": 20000,
+    "24(b)": 140000
+   }
+  },
+  "expected": {
+   "old_income": 5443250,
+   "old_tax": 1653620,
+   "new_income": 5690000,
+   "new_tax": 1598170
+  }
+ },
+ {
+  "id": "mixed-17",
+  "group": "mixed",
+  "person": {
+   "age": 71,
+   "salary": 6753000,
+   "basic": 3376500,
+   "hra_received": 1350600,
+   "rent_paid": 36000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 30000,
+    "80CCD(1B)": 0,
+    "80D_self": 55000,
+    "80D_parents": 20000,
+    "24(b)": 80000
+   }
+  },
+  "expected": {
+   "old_income": 6523000,
+   "old_tax": 2021330,
+   "new_income": 6678000,
+   "new_tax": 1937250
+  }
+ },
+ {
+  "id": "mixed-18",
+  "group": "mixed",
+  "person": {
+   "age": 65,
+   "salary": 774000,
+   "basic": 309600,
+   "hra_received": 123840,
+   "rent_paid": 366000,
+   "city": "Mumbai",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 55000,
+    "80CCD(1B)": 55000,
+    "80D_self": 55000,
+    "80D_parents": 5000,
+    "24(b)": 130000
+   }
+  },
+  "expected": {
+   "old_income": 310160,
+   "old_tax": 0,
+   "new_income": 699000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "mixed-19",
+  "group": "mixed",
+  "person": {
+   "age": 33,
+   "salary": 2311000,
+   "basic": 924400,
+   "hra_received": 369760,
+   "rent_paid": 336000,
+   "city": "Chennai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 20000,
+    "80CCD(1B)": 15000,
+    "80D_self": 0,
+    "80D_parents": 55000,
+    "24(b)": 0
+   }
+  },
+  "expected": {
+   "old_income": 1957440,
+   "old_tax": 415720,
+   "new_income": 2236000,
+   "new_tax": 375230
+  }
+ },
+ {
+  "id": "mixed-20",
+  "group": "mixed",
+  "person": {
+   "age": 28,
+   "salary": 3597000,
+   "basic": 1438800,
+   "hra_received": 575520,
+   "rent_paid": 606000,
+   "city": "Chennai",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 90000,
+    "80CCD(1B)": 10000,
+    "80D_self": 20000,
+    "80D_parents": 20000,
+    "24(b)": 50000
+   }
+  },
+  "expected": {
+   "old_income": 2894880,
+   "old_tax": 708200,
+   "new_income": 3522000,
+   "new_tax": 776460
+  }
+ },
+ {
+  "id": "mixed-21",
+  "group": "mixed",
+  "person": {
+   "age": 47,
+   "salary": 4022000,
+   "basic": 1608800,
+   "hra_received": 643520,
+   "rent_paid": 642000,
+   "city": "Chennai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 195000,
+    "80CCD(1B)": 40000,
+    "80D_self": 40000,
+    "80D_parents": 30000,
+    "24(b)": 70000
+   }
+  },
+  "expected": {
+   "old_income": 3180880,
+   "old_tax": 797430,
+   "new_income": 3947000,
+   "new_tax": 909060
+  }
+ },
+ {
+  "id": "mixed-22",
+  "group": "mixed",
+  "person": {
+   "age": 78,
+   "salary": 3181000,
+   "basic": 1590500,
+   "hra_received": 636200,
+   "rent_paid": 576000,
+   "city": "Mumbai",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 125000,
+    "80CCD(1B)": 55000,
+    "80D_self": 30000,
+    "80D_parents": 40000,
+    "24(b)": 210000
+   }
+  },
+  "expected": {
+   "old_income": 2269050,
+   "old_tax": 510340,
+   "new_income": 3106000,
+   "new_tax": 646670
+  }
+ },
+ {
+  "id": "mixed-23",
+  "group": "mixed",
+  "person": {
+   "age": 63,
+   "salary": 2083000,
+   "basic": 833200,
+   "hra_received": 333280,
+   "rent_paid": 78000,
+   "city": "Jaipur",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 195000,
+    "80CCD(1B)": 40000,
+    "80D_self": 50000,
+    "80D_parents": 25000,
+    "24(b)": 100000
+   }
+  },
+  "expected": {
+   "old_income": 1668000,
+   "old_tax": 322820,
+   "new_income": 2008000,
+   "new_tax": 304100
+  }
+ },
+ {
+  "id": "mixed-24",
+  "group": "mixed",
+  "person": {
+   "age": 42,
+   "salary": 6551000,
+   "basic": 2620400,
+   "hra_received": 1048160,
+   "rent_paid": 636000,
+   "city": "Pune",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 10000,
+    "80CCD(1B)": 5000,
+    "80D_self": 0,
+    "80D_parents": 15000,
+    "24(b)": 140000
+   }
+  },
+  "expected": {
+   "old_income": 5957040,
+   "old_tax": 1829960,
+   "new_income": 6476000,
+   "new_tax": 1867920
+  }
+ },
+ {
+  "id": "mixed-25",
+  "group": "mixed",
+  "person": {
+   "age": 79,
+   "salary": 1551000,
+   "basic": 775500,
+   "hra_received": 310200,
+   "rent_paid": 240000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 95000,
+    "80CCD(1B)": 50000,
+    "80D_self": 50000,
+    "80D_parents": 10000,
+    "24(b)": 30000
+   }
+  },
+  "expected": {
+   "old_income": 1103550,
+   "old_tax": 146710,
+   "new_income": 1476000,
+   "new_tax": 140610
+  }
+ },
+ {
+  "id": "mixed-26",
+  "group": "mixed",
+  "person": {
+   "age": 25,
+   "salary": 4461000,
+   "basic": 1784400,
+   "hra_received": 713760,
+   "rent_paid": 180000,
+   "city": "Pune",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 65000,
+    "80CCD(1B)": 10000,
+    "80D_self": 5000,
+    "80D_parents": 15000,
+    "24(b)": 10000
+   }
+  },
+  "expected": {
+   "old_income": 4304440,
+   "old_tax": 1147990,
+   "new_income": 4386000,
+   "new_tax": 1046030
+  }
+ },
+ {
+  "id": "mixed-27",
+  "group": "mixed",
+  "person": {
+   "age": 79,
+   "salary": 2618000,
+   "basic": 1309000,
+   "hra_received": 523600,
+   "rent_paid": 300000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 20000,
+    "80CCD(1B)": 30000,
+    "80D_self": 40000,
+    "80D_parents": 40000,
+    "24(b)": 0
+   }
+  },
+  "expected": {
+   "old_income": 2283900,
+   "old_tax": 514980,
+   "new_income": 2543000,
+   "new_tax": 471020
+  }
+ },
+ {
+  "id": "mixed-28",
+  "group": "mixed",
+  "person": {
+   "age": 28,
+   "salary": 4830000,
+   "basic": 2415000,
+   "hra_received": 966000,
+   "rent_paid": 648000,
+   "city": "Jaipur",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 25000,
+    "80CCD(1B)": 30000,
+    "80D_self": 20000,
+    "80D_parents": 45000,
+    "24(b)": 10000
+   }
+  },
+  "expected": {
+   "old_income": 4243500,
+   "old_tax": 1128970,
+   "new_income": 4755000,
+   "new_tax": 1161160
+  }
+ },
+ {
+  "id": "mixed-29",
+  "group": "mixed",
+  "person": {
+   "age": 74,
+   "salary": 974000,
+   "basic": 389600,
+   "hra_received": 155840,
+   "rent_paid": 48000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 155000,
+    "80CCD(1B)": 35000,
+    "80D_self": 50000,
+    "80D_parents": 0,
+    "24(b)": 190000
+   }
+  },
+  "expected": {
+   "old_income": 489960,
+   "old_tax": 0,
+   "new_income": 899000,
+   "new_tax": 41500
+  }
+ },
+ {
+  "id": "mixed-30",
+  "group": "mixed",
+  "person": {
+   "age": 67,
+   "salary": 3082000,
+   "basic": 1232800,
+   "hra_received": 493120,
+   "rent_paid": 234000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 160000,
+    "80CCD(1B)": 25000,
+    "80D_self": 30000,
+    "80D_parents": 45000,
+    "24(b)": 120000
+   }
+  },
+  "expected": {
+   "old_income": 2571280,
+   "old_tax": 604640,
+   "new_income": 3007000,
+   "new_tax": 615780
+  }
+ },
+ {
+  "id": "mixed-31",
+  "group": "mixed",
+  "person": {
+   "age": 78,
+   "salary": 4120000,
+   "basic": 2060000,
+   "hra_received": 824000,
+   "rent_paid": 90000,
+   "city": "Pune",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 60000,
+    "80CCD(1B)": 20000,
+    "80D_self": 30000,
+    "80D_parents": 15000,
+    "24(b)": 100000
+   }
+  },
+  "expected": {
+   "old_income": 3845000,
+   "old_tax": 1002040,
+   "new_income": 4045000,
+   "new_tax": 939640
+  }
+ },
+ {
+  "id": "mixed-32",
+  "group": "mixed",
+  "person": {
+   "age": 70,
+   "salary": 6424000,
+   "basic": 2569600,
+   "hra_received": 1027840,
+   "rent_paid": 324000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 50000,
+    "80CCD(1B)": 35000,
+    "80D_self": 0,
+    "80D_parents": 40000,
+    "24(b)": 170000
+   }
+  },
+  "expected": {
+   "old_income": 6026960,
+   "old_tax": 1851090,
+   "new_income": 6349000,
+   "new_tax": 1824340
+  }
+ },
+ {
+  "id": "mixed-33",
+  "group": "mixed",
+  "person": {
+   "age": 67,
+   "salary": 4528000,
+   "basic": 2264000,
+   "hra_received": 905600,
+   "rent_paid": 408000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 170000,
+    "80CCD(1B)": 5000,
+    "80D_self": 40000,
+    "80D_parents": 10000,
+    "24(b)": 10000
+   }
+  },
+  "expected": {
+   "old_income": 4081400,
+   "old_tax": 1075800,
+   "new_income": 4453000,
+   "new_tax": 1066940
+  }
+ },
+ {
+  "id": "mixed-34",
+  "group": "mixed",
+  "person": {
+   "age": 63,
+   "salary": 4896000,
+   "basic": 2448000,
+   "hra_received": 979200,
+   "rent_paid": 444000,
+   "city": "Jaipur",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 85000,
+    "80CCD(1B)": 20000,
+    "80D_self": 20000,
+    "80D_parents": 25000,
+    "24(b)": 120000
+   }
+  },
+  "expected": {
+   "old_income": 4376800,
+   "old_tax": 1167960,
+   "new_income": 4821000,
+   "new_tax": 1181750
+  }
+ },
+ {
+  "id": "mixed-35",
+  "group": "mixed",
+  "person": {
+   "age": 63,
+   "salary": 2719000,
+   "basic": 1359500,
+   "hra_received": 543800,
+   "rent_paid": 588000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 10000,
+    "80CCD(1B)": 50000,
+    "80D_self": 25000,
+    "80D_parents": 45000,
+    "24(b)": 60000
+   }
+  },
+  "expected": {
+   "old_income": 2046950,
+   "old_tax": 441050,
+   "new_income": 2644000,
+   "new_tax": 502530
+  }
+ },
+ {
+  "id": "mixed-36",
+  "group": "mixed",
+  "person": {
+   "age": 33,
+   "salary": 3168000,
+   "basic": 1267200,
+   "hra_received": 506880,
+   "rent_paid": 204000,
+   "city": "Jaipur",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 165000,
+    "80CCD(1B)": 25000,
+    "80D_self": 20000,
+    "80D_parents": 35000,
+    "24(b)": 90000
+   }
+  },
+  "expected": {
+   "old_income": 2720720,
+   "old_tax": 653860,
+   "new_income": 3093000,
+   "new_tax": 642620
+  }
+ },
+ {
+  "id": "mixed-37",
+  "group": "mixed",
+  "person": {
+   "age": 79,
+   "salary": 1838000,
+   "basic": 919000,
+   "hra_received": 367600,
+   "rent_paid": 612000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 95000,
+    "80CCD(1B)": 20000,
+    "80D_self": 55000,
+    "80D_parents": 40000,
+    "24(b)": 30000
+   }
+  },
+  "expected": {
+   "old_income": 1200400,
+   "old_tax": 176920,
+   "new_income": 1763000,
+   "new_tax": 227660
+  }
+ },
+ {
+  "id": "mixed-38",
+  "group": "mixed",
+  "person": {
+   "age": 33,
+   "salary": 1843000,
+   "basic": 921500,
+   "hra_received": 368600,
+   "rent_paid": 546000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 180000,
+    "80CCD(1B)": 25000,
+    "80D_self": 0,
+    "80D_parents": 20000,
+    "24(b)": 210000
+   }
+  },
+  "expected": {
+   "old_income": 1029400,
+   "old_tax": 126170,
+   "new_income": 1768000,
+   "new_tax": 229220
+  }
+ },
+ {
+  "id": "mixed-39",
+  "group": "mixed",
+  "person": {
+   "age": 36,
+   "salary": 5145000,
+   "basic": 2058000,
+   "hra_received": 823200,
+   "rent_paid": 60000,
+   "city": "Pune",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 100000,
+    "80CCD(1B)": 35000,
+    "80D_self": 35000,
+    "80D_parents": 20000,
+    "24(b)": 70000
+   }
+  },
+  "expected": {
+   "old_income": 4845000,
+   "old_tax": 1316640,
+   "new_income": 5070000,
+   "new_tax": 1310400
+  }
+ },
+ {
+  "id": "mixed-40",
+  "group": "mixed",
+  "person": {
+   "age": 46,
+   "salary": 693000,
+   "basic": 346500,
+   "hra_received": 138600,
+   "rent_paid": 576000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 175000,
+    "80CCD(1B)": 45000,
+    "80D_self": 35000,
+    "80D_parents": 35000,
+    "24(b)": 70000
+   }
+  },
+  "expected": {
+   "old_income": 189400,
+   "old_tax": 0,
+   "new_income": 618000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "mixed-41",
+  "group": "mixed",
+  "person": {
+   "age": 30,
+   "salary": 1814000,
+   "basic": 725600,
+   "hra_received": 290240,
+   "rent_paid": 618000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 135000,
+    "80CCD(1B)": 10000,
+    "80D_self": 40000,
+    "80D_parents": 40000,
+    "24(b)": 160000
+   }
+  },
+  "expected": {
+   "old_income": 1118760,
+   "old_tax": 154050,
+   "new_income": 1739000,
+   "new_tax": 220170
+  }
+ },
+ {
+  "id": "mixed-42",
+  "group": "mixed",
+  "person": {
+   "age": 50,
+   "salary": 849000,
+   "basic": 339600,
+   "hra_received": 135840,
+   "rent_paid": 480000,
+   "city": "Jaipur",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 60000,
+    "80CCD(1B)": 40000,
+    "80D_self": 45000,
+    "80D_parents": 25000,
+    "24(b)": 130000
+   }
+  },
+  "expected": {
+   "old_income": 383160,
+   "old_tax": 0,
+   "new_income": 774000,
+   "new_tax": 28500
+  }
+ },
+ {
+  "id": "mixed-43",
+  "group": "mixed",
+  "person": {
+   "age": 82,
+   "salary": 5652000,
+   "basic": 2260800,
+   "hra_received": 904320,
+   "rent_paid": 174000,
+   "city": "Chennai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 90000,
+    "80CCD(1B)": 10000,
+    "80D_self": 30000,
+    "80D_parents": 40000,
+    "24(b)": 60000
+   }
+  },
+  "expected": {
+   "old_income": 5387000,
+   "old_tax": 1620020,
+   "new_income": 5577000,
+   "new_tax": 1559390
+  }
+ },
+ {
+  "id": "mixed-44",
+  "group": "mixed",
+  "person": {
+   "age": 80,
+   "salary": 7930000,
+   "basic": 3172000,
+   "hra_received": 1268800,
+   "rent_paid": 48000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 110000,
+    "80CCD(1B)": 25000,
+    "80D_self": 15000,
+    "80D_parents": 0,
+    "24(b)": 110000
+   }
+  },
+  "expected": {
+   "old_income": 7620000,
+   "old_tax": 2386380,
+   "new_income": 7855000,
+   "new_tax": 2341200
+  }
+ },
+ {
+  "id": "mixed-45",
+  "group": "mixed",
+  "person": {
+   "age": 43,
+   "salary": 4698000,
+   "basic": 1879200,
+   "hra_received": 751680,
+   "rent_paid": 696000,
+   "city": "Chennai",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 135000,
+    "80CCD(1B)": 40000,
+    "80D_self": 15000,
+    "80D_parents": 35000,
+    "24(b)": 160000
+   }
+  },
+  "expected": {
+   "old_income": 3754920,
+   "old_tax": 976540,
+   "new_income": 4623000,
+   "new_tax": 1119980
+  }
+ },
+ {
+  "id": "mixed-46",
+  "group": "mixed",
+  "person": {
+   "age": 69,
+   "salary": 5209000,
+   "basic": 2083600,
+   "hra_received": 833440,
+   "rent_paid": 636000,
+   "city": "Chennai",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 170000,
+    "80CCD(1B)": 10000,
+    "80D_self": 45000,
+    "80D_parents": 25000,
+    "24(b)": 230000
+   }
+  },
+  "expected": {
+   "old_income": 4301360,
+   "old_tax": 1144420,
+   "new_income": 5134000,
+   "new_tax": 1376960
+  }
+ },
+ {
+  "id": "mixed-47",
+  "group": "mixed",
+  "person": {
+   "age": 72,
+   "salary": 4533000,
+   "basic": 2266500,
+   "hra_received": 906600,
+   "rent_paid": 30000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 25000,
+    "80CCD(1B)": 50000,
+    "80D_self": 50000,
+    "80D_parents": 10000,
+    "24(b)": 50000
+   }
+  },
+  "expected": {
+   "old_income": 4298000,
+   "old_tax": 1143380,
+   "new_income": 4458000,
+   "new_tax": 1068500
+  }
+ },
+ {
+  "id": "mixed-48",
+  "group": "mixed",
+  "person": {
+   "age": 61,
+   "salary": 7886000,
+   "basic": 3154400,
+   "hra_received": 1261760,
+   "rent_paid": 660000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 45000,
+    "80CCD(1B)": 55000,
+    "80D_self": 10000,
+    "80D_parents": 5000,
+    "24(b)": 170000
+   }
+  },
+  "expected": {
+   "old_income": 7211440,
+   "old_tax": 2257610,
+   "new_income": 7811000,
+   "new_tax": 2326100
+  }
+ },
+ {
+  "id": "mixed-49",
+  "group": "mixed",
+  "person": {
+   "age": 36,
+   "salary": 5246000,
+   "basic": 2098400,
+   "hra_received": 839360,
+   "rent_paid": 510000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 10000,
+    "80CCD(1B)": 20000,
+    "80D_self": 55000,
+    "80D_parents": 0,
+    "24(b)": 80000
+   }
+  },
+  "expected": {
+   "old_income": 4760840,
+   "old_tax": 1290380,
+   "new_income": 5171000,
+   "new_tax": 1415440
+  }
+ },
+ {
+  "id": "mixed-50",
+  "group": "mixed",
+  "person": {
+   "age": 38,
+   "salary": 4968000,
+   "basic": 1987200,
+   "hra_received": 794880,
+   "rent_paid": 36000,
+   "city": "Mumbai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 100000,
+    "80CCD(1B)": 40000,
+    "80D_self": 5000,
+    "80D_parents": 0,
+    "24(b)": 90000
+   }
+  },
+  "expected": {
+   "old_income": 4683000,
+   "old_tax": 1266100,
+   "new_income": 4893000,
+   "new_tax": 1204220
+  }
+ },
+ {
+  "id": "mixed-51",
+  "group": "mixed",
+  "person": {
+   "age": 84,
+   "salary": 3422000,
+   "basic": 1368800,
+   "hra_received": 547520,
+   "rent_paid": 252000,
+   "city": "Jaipur",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 75000,
+    "80CCD(1B)": 35000,
+    "80D_self": 10000,
+    "80D_parents": 10000,
+    "24(b)": 170000
+   }
+  },
+  "expected": {
+   "old_income": 2956880,
+   "old_tax": 714550,
+   "new_income": 3347000,
+   "new_tax": 721860
+  }
+ },
+ {
+  "id": "mixed-52",
+  "group": "mixed",
+  "person": {
+   "age": 64,
+   "salary": 4367000,
+   "basic": 1746800,
+   "hra_received": 698720,
+   "rent_paid": 336000,
+   "city": "Chennai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 135000,
+    "80CCD(1B)": 35000,
+    "80D_self": 50000,
+    "80D_parents": 5000,
+    "24(b)": 20000
+   }
+  },
+  "expected": {
+   "old_income": 3910680,
+   "old_tax": 1022530,
+   "new_income": 4292000,
+   "new_tax": 1016700
+  }
+ },
+ {
+  "id": "mixed-53",
+  "group": "mixed",
+  "person": {
+   "age": 27,
+   "salary": 1301000,
+   "basic": 650500,
+   "hra_received": 260200,
+   "rent_paid": 426000,
+   "city": "Pune",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 50000,
+    "80CCD(1B)": 35000,
+    "80D_self": 40000,
+    "80D_parents": 25000,
+    "24(b)": 170000
+   }
+  },
+  "expected": {
+   "old_income": 685800,
+   "old_tax": 51650,
+   "new_income": 1226000,
+   "new_tax": 88610
+  }
+ },
+ {
+  "id": "mixed-54",
+  "group": "mixed",
+  "person": {
+   "age": 44,
+   "salary": 4921000,
+   "basic": 1968400,
+   "hra_received": 787360,
+   "rent_paid": 48000,
+   "city": "Mumbai",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 20000,
+    "80CCD(1B)": 20000,
+    "80D_self": 15000,
+    "80D_parents": 55000,
+    "24(b)": 20000
+   }
+  },
+  "expected": {
+   "old_income": 4746000,
+   "old_tax": 1285750,
+   "new_income": 4846000,
+   "new_tax": 1189550
+  }
+ },
+ {
+  "id": "mixed-55",
+  "group": "mixed",
+  "person": {
+   "age": 45,
+   "salary": 2501000,
+   "basic": 1000400,
+   "hra_received": 400160,
+   "rent_paid": 342000,
+   "city": "Jaipur",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 120000,
+    "80CCD(1B)": 40000,
+    "80D_self": 5000,
+    "80D_parents": 55000,
+    "24(b)": 110000
+   }
+  },
+  "expected": {
+   "old_income": 1909040,
+   "old_tax": 400620,
+   "new_income": 2426000,
+   "new_tax": 434510
+  }
+ },
+ {
+  "id": "mixed-56",
+  "group": "mixed",
+  "person": {
+   "age": 81,
+   "salary": 6452000,
+   "basic": 3226000,
+   "hra_received": 1290400,
+   "rent_paid": 54000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 5000,
+    "80CCD(1B)": 50000,
+    "80D_self": 55000,
+    "80D_parents": 45000,
+    "24(b)": 220000
+   }
+  },
+  "expected": {
+   "old_income": 6072000,
+   "old_tax": 1855110,
+   "new_income": 6377000,
+   "new_tax": 1833950
+  }
+ },
+ {
+  "id": "mixed-57",
+  "group": "mixed",
+  "person": {
+   "age": 46,
+   "salary": 5489000,
+   "basic": 2195600,
+   "hra_received": 878240,
+   "rent_paid": 96000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 70000,
+    "80CCD(1B)": 30000,
+    "80D_self": 55000,
+    "80D_parents": 20000,
+    "24(b)": 170000
+   }
+  },
+  "expected": {
+   "old_income": 5124000,
+   "old_tax": 1493960,
+   "new_income": 5414000,
+   "new_tax": 1503440
+  }
+ },
+ {
+  "id": "mixed-58",
+  "group": "mixed",
+  "person": {
+   "age": 81,
+   "salary": 6763000,
+   "basic": 3381500,
+   "hra_received": 1352600,
+   "rent_paid": 210000,
+   "city": "Chennai",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 135000,
+    "80CCD(1B)": 20000,
+    "80D_self": 0,
+    "80D_parents": 50000,
+    "24(b)": 30000
+   }
+  },
+  "expected": {
+   "old_income": 6478000,
+   "old_tax": 1994450,
+   "new_income": 6688000,
+   "new_tax": 1940680
+  }
+ },
+ {
+  "id": "mixed-59",
+  "group": "mixed",
+  "person": {
+   "age": 56,
+   "salary": 4124000,
+   "basic": 1649600,
+   "hra_received": 659840,
+   "rent_paid": 102000,
+   "city": "Chennai",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 65000,
+    "80CCD(1B)": 0,
+    "80D_self": 55000,
+    "80D_parents": 30000,
+    "24(b)": 70000
+   }
+  },
+  "expected": {
+   "old_income": 3889000,
+   "old_tax": 1018370,
+   "new_income": 4049000,
+   "new_tax": 940890
+  }
+ },
+ {
+  "id": "mixed-60",
+  "group": "mixed",
+  "person": {
+   "age": 61,
+   "salary": 6647000,
+   "basic": 2658800,
+   "hra_received": 1063520,
+   "rent_paid": 288000,
+   "city": "Jaipur",
+   "parents_are_senior": true,
+   "claims": {
+    "80C": 135000,
+    "80CCD(1B)": 5000,
+    "80D_self": 55000,
+    "80D_parents": 5000,
+    "24(b)": 90000
+   }
+  },
+  "expected": {
+   "old_income": 6289880,
+   "old_tax": 1941330,
+   "new_income": 6572000,
+   "new_tax": 1900870
+  }
+ }
+]
