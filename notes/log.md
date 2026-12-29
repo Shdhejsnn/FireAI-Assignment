@@ -56,3 +56,8 @@ Official calculator, AY 2026-27: 24 of 24 taxes match (12 cases).
 Script time is not human time: the edits were written by Claude. A person should time version 1's edit by hand.
 Repeats for FY 2025-26, version 2: 3 of 5 people got the same tax all 10 times, 39 of 50 runs right (2024-25: 3 of 5, 40 of 50).
 One person with a right old-regime tax of 1,92,82,250 was once told 19,99,12,500.
+
+Task 5 times, first edit to last test, all done by Claude (AI), not by a person:
+version 1: 7 s (second run on a practice copy, so the edits were already known; 221 of 221, identical to the real file);
+version 2: 3 min 23 s (law text, then 60 Gemini answers); version 3: about 3 min (law text, two Gemini rounds, three fixes by hand).
+Versions 2 and 3 ran at the same time and share the law-text edit. Reading the law and writing the tests are not included.
