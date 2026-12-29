@@ -6,8 +6,8 @@ salary: {clause: "s. 17(1)"}
 cess: {rate: 4, clause: "Health and Education Cess, Finance (No. 2) Act 2024"}
 
 rounding:
-  income_to_nearest: 10     # s. 288A - version for this year not confirmed
-  tax_to_nearest: 10        # s. 288B - NOT CONFIRMED, check on the official calculator
+  income_to_nearest: 10     # s. 288A - the official calculator skips this step
+  tax_to_nearest: 10        # s. 288B - confirmed on the official calculator (Balance Tax Payable)
   clause: "s. 288A and 288B"
 
 senior_age: 60              # used for the higher 80D limit

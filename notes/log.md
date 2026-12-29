@@ -29,3 +29,11 @@ Same person asked 10 times (surcharge-39): 6 different old-regime taxes, from 18
 Writing version 3 cost about USD 0.05 in total, once.
 AI mistake caught: my own clause check wrongly refused "First Schedule", which made Gemini look less traceable than it was.
 API keys: a second project's key was offered; not used, because Google's terms forbid getting around rate limits.
+
+## 29 Dec: official calculator, AY 2025-26, 35 cases (tests/official_checks.csv)
+Entered by a browser script in the Advance Calculator, each field read back. 69 of 70 taxes match "Balance Tax Payable".
+The one difference (small_and_rounding-8, old regime, Rs 10): the calculator does not round income to the nearest 10 and drops paise at every step (cess is rounded down in 70 of 70). We keep the law's rounding.
+Claude first blamed income rounding alone; a test of that explanation failed, which led to the full reason.
+It refused 80C above 1,50,000 and 80CCD(1B) above 50,000, which confirms those limits; the maximum was entered instead.
+Not checked by it: it has no HRA section and one 80D box, so HRA and 80D were entered after our own rule. Those limits rest on the law text only.
+AI mistake caught: after the pilot, Claude said our tax rounding was wrong. It had read the "Total Tax" line, not the payable line.
