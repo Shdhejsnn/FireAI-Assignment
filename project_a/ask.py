@@ -1,14 +1,13 @@
 """Describe yourself in plain language and get your tax. Run: .venv/bin/python -m project_a.ask"""
+from common.settings import SETTINGS
 from project_a.engines.calculator import calculate, load_rules
 from project_a.explain import explain
 from project_a.parser.extract import extract
 from project_a.parser.validate import decide
 
-YEAR = "fy2024_25"
-
 
 def main():
-    rules = load_rules(YEAR)
+    rules = load_rules(SETTINGS["tax_year"])
     print(f"Income tax for FY {rules['year']}. Tell me about your salary, age, rent and savings.")
     conversation = "User: " + input("You: ")
     while True:
