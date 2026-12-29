@@ -54,3 +54,5 @@ Shared work: new expected answers and tests for any year.
 The 48 of 60 and 39 of 60 for version 2 use mostly different people, so they do not prove the new law is harder.
 Official calculator, AY 2026-27: 24 of 24 taxes match (12 cases).
 Script time is not human time: the edits were written by Claude. A person should time version 1's edit by hand.
+Repeats for FY 2025-26, version 2: 3 of 5 people got the same tax all 10 times, 39 of 50 runs right (2024-25: 3 of 5, 40 of 50).
+One person with a right old-regime tax of 1,92,82,250 was once told 19,99,12,500.
