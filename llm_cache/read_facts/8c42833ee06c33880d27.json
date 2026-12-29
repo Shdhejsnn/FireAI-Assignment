@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"age\",\n      \"number\": 40,\n      \"text\": null,\n      \"period\": \"not_said\",\n      \"quote\": \"40 saal ka hoon\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"salary\",\n      \"number\": 1800000,\n      \"text\": null,\n      \"period\": \"year\",\n      \"quote\": \"Salary 18 lakh saalana\",\n      \"period_quote\": \"saalana\"\n    },\n    {\n      \"name\": \"parents_are_senior\",\n      \"number\": null,\n      \"text\": \"yes\",\n      \"period\": \"not_said\",\n      \"quote\": \"Mummy papa dono 65+ hain\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"80D_parents\",\n      \"number\": 50000,\n      \"text\": null,\n      \"period\": \"year\",\n      \"quote\": \"unka mediclaim 50 hazar saal ka main bharta hoon\",\n      \"period_quote\": \"saal ka\"\n    }\n  ]\n}",
+ "seconds": 1.419,
+ "input_tokens": 544,
+ "output_tokens": 412
+}

@@ -1,0 +1,30 @@
+# What we ask when a fact is missing, unclear or conflicting. Change the wording here.
+questions:
+  salary: "What is your gross salary for the year, before tax and deductions? (Not take-home or CTC.)"
+  age: "How old are you?"
+  basic: "What is your basic salary, and is that per month or per year?"
+  hra_received: "How much HRA does your employer pay you, per month or per year? (Say 0 if none.)"
+  rent_paid: "How much rent do you pay, and is that per month or per year? (Say 0 if none.)"
+  city: "Which city do you live in?"
+  parents_are_senior: "Is either of your parents 60 or older?"
+  80C: "How much did you put into 80C savings (PPF, EPF, ELSS, LIC) this year?"
+  80CCD(1B): "How much extra did you put into NPS yourself this year?"
+  80D_self: "What is the yearly health insurance premium for you and your family?"
+  80D_parents: "What is the yearly health insurance premium for your parents?"
+  24(b): "How much home-loan interest did you pay this year, on the home you live in?"
+
+conflict: "You gave two different values ({values}). {question}"
+
+# If the user gives an amount but no period, treat it as yearly only from this size. Below it, we ask.
+yearly_if_at_least: {salary: 500000, basic: 200000, hra_received: 100000, rent_paid: 200000}
+
+# Safety net: if the user uses one of these words but Gemini reported no such fact, we ask.
+topics:
+  - {words: "rent|kiraya|kiraaya", facts: [rent_paid]}
+  - {words: "insurance|mediclaim", facts: [80D_self, 80D_parents]}
+  - {words: "home loan|house loan|housing loan|ghar ka loan", facts: [24(b), 80C]}
+  - {words: "nps", facts: [80CCD(1B)]}
+  - {words: "ppf|epf|elss|lic|80c", facts: [80C]}
+
+city_names: {new delhi: Delhi, bombay: Mumbai, calcutta: Kolkata, madras: Chennai, bangalore: Bengaluru}
+longest_city_name_in_words: 2       # longer than this is probably a sentence, so we ask

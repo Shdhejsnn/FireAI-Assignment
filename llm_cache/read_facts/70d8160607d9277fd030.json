@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"age\",\n      \"number\": 34,\n      \"text\": \"34\",\n      \"period\": \"not_said\",\n      \"quote\": \"34\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"salary\",\n      \"number\": 1800000,\n      \"text\": \"18 lakh\",\n      \"period\": \"year\",\n      \"quote\": \"18 lakh a year\",\n      \"period_quote\": \"a year\"\n    },\n    {\n      \"name\": \"basic\",\n      \"number\": 900000,\n      \"text\": \"9 lakh\",\n      \"period\": \"year\",\n      \"quote\": \"basic 9 lakh a year\",\n      \"period_quote\": \"a year\"\n    },\n    {\n      \"name\": \"hra_received\",\n      \"number\": 360000,\n      \"text\": \"3.6 lakh\",\n      \"period\": \"year\",\n      \"quote\": \"HRA 3.6 lakh a year\",\n      \"period_quote\": \"a year\"\n    },\n    {\n      \"name\": \"rent_paid\",\n      \"number\": 25000,\n      \"text\": \"25,000\",\n      \"period\": \"month\",\n      \"quote\": \"rent 25,000 per month\",\n      \"period_quote\": \"per month\"\n    }\n  ]\n}",
+ "seconds": 1.545,
+ "input_tokens": 545,
+ "output_tokens": 495
+}

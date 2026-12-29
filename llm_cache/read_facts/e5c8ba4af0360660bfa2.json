@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"take_home_or_ctc\",\n      \"number\": 2400000,\n      \"text\": \"24 lakh\",\n      \"period\": \"year\",\n      \"quote\": \"CTC is 24 lakh\",\n      \"period_quote\": \"lakh\"\n    },\n    {\n      \"name\": \"age\",\n      \"number\": 31,\n      \"text\": \"31\",\n      \"period\": \"not_said\",\n      \"quote\": \"age 31\",\n      \"period_quote\": \"\"\n    }\n  ]\n}",
+ "seconds": 1.414,
+ "input_tokens": 517,
+ "output_tokens": 271
+}

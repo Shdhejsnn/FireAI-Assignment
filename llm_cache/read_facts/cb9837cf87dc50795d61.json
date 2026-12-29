@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\":[{\"name\":\"city\",\"number\":null,\"text\":\"New Delhi\",\"period\":\"not_said\",\"quote\":\"New Delhi\",\"period_quote\":\"\"},{\"name\":\"age\",\"number\":28,\"text\":null,\"period\":\"not_said\",\"quote\":\"28\",\"period_quote\":\"\"},{\"name\":\"salary\",\"number\":1400000,\"text\":null,\"period\":\"year\",\"quote\":\"14 lakh\",\"period_quote\":\"per year\"},{\"name\":\"basic\",\"number\":700000,\"text\":null,\"period\":\"year\",\"quote\":\"7 lakh\",\"period_quote\":\"per year\"},{\"name\":\"hra_received\",\"number\":350000,\"text\":null,\"period\":\"year\",\"quote\":\"3.5 lakh\",\"period_quote\":\"per year\"},{\"name\":\"rent_paid\",\"number\":28000,\"text\":null,\"period\":\"month\",\"quote\":\"28,000\",\"period_quote\":\"every month\"}]}",
+ "seconds": 1.691,
+ "input_tokens": 550,
+ "output_tokens": 332
+}

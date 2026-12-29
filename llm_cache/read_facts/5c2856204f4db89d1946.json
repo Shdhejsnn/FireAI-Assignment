@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"age\",\n      \"number\": 37,\n      \"text\": null,\n      \"period\": \"not_said\",\n      \"quote\": \"37\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"salary\",\n      \"number\": 2300000,\n      \"text\": \"gross pay is 23 lakh\",\n      \"period\": \"year\",\n      \"quote\": \"gross pay is 23 lakh\",\n      \"period_quote\": \"a year\"\n    },\n    {\n      \"name\": \"80C\",\n      \"number\": 95000,\n      \"text\": \"LIC premium\",\n      \"period\": \"not_said\",\n      \"quote\": \"95,000 in LIC premium\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"80CCD(1B)\",\n      \"number\": 30000,\n      \"text\": \"NPS on my own\",\n      \"period\": \"not_said\",\n      \"quote\": \"30,000 towards NPS on my own\",\n      \"period_quote\": \"\"\n    }\n  ]\n}",
+ "seconds": 1.668,
+ "input_tokens": 540,
+ "output_tokens": 426
+}

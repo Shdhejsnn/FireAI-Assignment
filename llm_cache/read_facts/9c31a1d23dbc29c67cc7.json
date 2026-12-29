@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"age\",\n      \"number\": 42,\n      \"text\": \"42\",\n      \"period\": \"not_said\",\n      \"quote\": \"42\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"salary\",\n      \"number\": 2600000,\n      \"text\": \"26 lakh\",\n      \"period\": \"year\",\n      \"quote\": \"26 lakh\",\n      \"period_quote\": \"saal ka\"\n    },\n    {\n      \"name\": \"80C\",\n      \"number\": 150000,\n      \"text\": \"1.5 lakh\",\n      \"period\": \"not_said\",\n      \"quote\": \"1.5 lakh\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"parents_are_senior\",\n      \"number\": null,\n      \"text\": \"yes\",\n      \"period\": \"not_said\",\n      \"quote\": \"papa 72 saal ke hain\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"80D_parents\",\n      \"number\": 38000,\n      \"text\": \"38 hazar\",\n      \"period\": \"year\",\n      \"quote\": \"38 hazar\",\n      \"period_quote\": \"saal ka\"\n    }\n  ]\n}",
+ "seconds": 1.787,
+ "input_tokens": 545,
+ "output_tokens": 428
+}

@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\":[{\"name\":\"city\",\"number\":null,\"text\":\"Chennai\",\"period\":\"not_said\",\"quote\":\"Chennai\",\"period_quote\":\"\"},{\"name\":\"age\",\"number\":26,\"text\":null,\"period\":\"not_said\",\"quote\":\"26\",\"period_quote\":\"\"},{\"name\":\"salary\",\"number\":1000000,\"text\":null,\"period\":\"year\",\"quote\":\"10 LPA\",\"period_quote\":\"LPA\"}]}",
+ "seconds": 6.403,
+ "input_tokens": 520,
+ "output_tokens": 199
+}

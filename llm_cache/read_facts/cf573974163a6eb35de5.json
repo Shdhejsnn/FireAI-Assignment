@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\":[{\"name\":\"age\",\"number\":31,\"text\":null,\"period\":\"not_said\",\"quote\":\"31\",\"period_quote\":\"\"},{\"name\":\"salary\",\"number\":900000,\"text\":null,\"period\":\"year\",\"quote\":\"9 lakh\",\"period_quote\":\"a year\"},{\"name\":\"hra_received\",\"number\":180000,\"text\":null,\"period\":\"year\",\"quote\":\"1.8 lakh\",\"period_quote\":\"a year\"}]}",
+ "seconds": 1.251,
+ "input_tokens": 530,
+ "output_tokens": 233
+}

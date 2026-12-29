@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"salary\",\n      \"number\": 70000,\n      \"text\": \"Mahine ka 70 hazar gross salary\",\n      \"period\": \"month\",\n      \"quote\": \"70 hazar\",\n      \"period_quote\": \"Mahine ka\"\n    },\n    {\n      \"name\": \"age\",\n      \"number\": 25,\n      \"text\": \"umar 25\",\n      \"period\": \"not_said\",\n      \"quote\": \"25\",\n      \"period_quote\": \"\"\n    }\n  ]\n}",
+ "seconds": 1.273,
+ "input_tokens": 526,
+ "output_tokens": 284
+}

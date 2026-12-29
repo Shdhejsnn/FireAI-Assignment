@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\": [{\"name\": \"age\", \"number\": 32, \"quote\": \"32 year old\", \"period_quote\": \"\"}, {\"name\": \"city\", \"text\": \"Mumbai\", \"quote\": \"Mumbai\", \"period_quote\": \"\"}, {\"name\": \"salary\", \"number\": 2000000, \"period\": \"year\", \"quote\": \"Gross 20 lakh per year\", \"period_quote\": \"per year\"}, {\"name\": \"basic\", \"number\": 1000000, \"period\": \"year\", \"quote\": \"basic 10 lakh per year\", \"period_quote\": \"per year\"}, {\"name\": \"hra_received\", \"number\": 500000, \"period\": \"year\", \"quote\": \"HRA 5 lakh per year\", \"period_quote\": \"per year\"}, {\"name\": \"rent_paid\", \"number\": 45000, \"period\": \"month\", \"quote\": \"rent is 45,000 per month\", \"period_quote\": \"per month\"}]}",
+ "seconds": 4.273,
+ "input_tokens": 546,
+ "output_tokens": 362
+}

@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\": [{\"name\": \"age\", \"number\": 35, \"text\": null, \"period\": \"not_said\", \"quote\": \"Age 35\", \"period_quote\": \"\"}, {\"name\": \"salary\", \"number\": 1000000, \"text\": null, \"period\": \"year\", \"quote\": \"Gross 10 lakh a year\", \"period_quote\": \"a year\"}, {\"name\": \"basic\", \"number\": 1100000, \"text\": null, \"period\": \"year\", \"quote\": \"basic 11 lakh a year\", \"period_quote\": \"a year\"}, {\"name\": \"hra_received\", \"number\": 200000, \"text\": null, \"period\": \"year\", \"quote\": \"HRA 2 lakh a year\", \"period_quote\": \"a year\"}, {\"name\": \"rent_paid\", \"number\": 20000, \"text\": null, \"period\": \"month\", \"quote\": \"rent 20,000 per month\", \"period_quote\": \"per month\"}, {\"name\": \"city\", \"number\": null, \"text\": \"Pune\", \"period\": \"not_said\", \"quote\": \"in Pune\", \"period_quote\": \"\"}]}",
+ "seconds": 1.501,
+ "input_tokens": 544,
+ "output_tokens": 397
+}

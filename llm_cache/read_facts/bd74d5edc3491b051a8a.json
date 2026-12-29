@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"age\",\n      \"number\": 41,\n      \"text\": \"41\",\n      \"period\": \"not_said\",\n      \"quote\": \"I'm 41\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"salary\",\n      \"number\": 1700000,\n      \"text\": \"17 lakh\",\n      \"period\": \"year\",\n      \"quote\": \"my salary is 17 lakh a year\",\n      \"period_quote\": \"a year\"\n    }\n  ]\n}",
+ "seconds": 1.458,
+ "input_tokens": 532,
+ "output_tokens": 266
+}

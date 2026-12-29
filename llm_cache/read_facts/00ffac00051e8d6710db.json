@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\":[{\"name\":\"age\",\"number\":39,\"text\":\"39\",\"period\":\"not_said\",\"quote\":\"39\",\"period_quote\":\"\"},{\"name\":\"salary\",\"number\":2100000,\"text\":\"21 lakh\",\"period\":\"year\",\"quote\":\"21 lakh\",\"period_quote\":\"a year\"},{\"name\":\"24(b)\",\"number\":null,\"text\":\"home loan on the flat I live in\",\"period\":\"not_said\",\"quote\":\"home loan on the flat I live in\",\"period_quote\":\"\"}]}",
+ "seconds": 1.323,
+ "input_tokens": 530,
+ "output_tokens": 254
+}

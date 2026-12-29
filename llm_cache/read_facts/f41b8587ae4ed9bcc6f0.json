@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\":[{\"name\":\"salary\",\"number\":1100000,\"text\":\"11 lakh\",\"period\":\"year\",\"quote\":\"Salary 11 lakh\",\"period_quote\":\"per annum\"},{\"name\":\"age\",\"number\":34,\"text\":\"34\",\"period\":\"not_said\",\"quote\":\"umar 34\",\"period_quote\":\"\"},{\"name\":\"80CCD(1B)\",\"number\":50000,\"text\":\"50 hazar\",\"period\":\"not_said\",\"quote\":\"NPS mein alag se 50 hazar\",\"period_quote\":\"\"},{\"name\":\"80C\",\"number\":150000,\"text\":\"1.5 lakh\",\"period\":\"not_said\",\"quote\":\"ELSS mein 1.5 lakh\",\"period_quote\":\"\"}]}",
+ "seconds": 1.943,
+ "input_tokens": 535,
+ "output_tokens": 290
+}

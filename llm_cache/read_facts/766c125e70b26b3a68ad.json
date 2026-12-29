@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"age\",\n      \"number\": 44,\n      \"text\": null,\n      \"period\": \"not_said\",\n      \"quote\": \"44 yrs\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"salary\",\n      \"number\": 3200000,\n      \"text\": null,\n      \"period\": \"year\",\n      \"quote\": \"annual gross pay 32 lakh\",\n      \"period_quote\": \"annual\"\n    },\n    {\n      \"name\": \"24(b)\",\n      \"number\": 180000,\n      \"text\": null,\n      \"period\": \"year\",\n      \"quote\": \"home loan interest this year 1.8 lakh\",\n      \"period_quote\": \"this year\"\n    },\n    {\n      \"name\": \"80C\",\n      \"number\": 150000,\n      \"text\": null,\n      \"period\": \"not_said\",\n      \"quote\": \"EPF 1.5 lakh\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"80D_self\",\n      \"number\": 24000,\n      \"text\": null,\n      \"period\": \"year\",\n      \"quote\": \"family health insurance 24k a year\",\n      \"period_quote\": \"a year\"\n    }\n  ]\n}",
+ "seconds": 1.602,
+ "input_tokens": 542,
+ "output_tokens": 466
+}

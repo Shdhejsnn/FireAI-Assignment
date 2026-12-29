@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\": [{\"name\": \"salary\", \"number\": 1800000, \"period\": \"year\", \"quote\": \"18 LPA\", \"period_quote\": \"LPA\"}, {\"name\": \"age\", \"number\": 34, \"period\": \"not_said\", \"quote\": \"umar 34\", \"period_quote\": \"\"}, {\"name\": \"80C\", \"number\": null, \"period\": \"not_said\", \"quote\": \"PPF mein kuch daala hai\", \"period_quote\": \"\"}]}",
+ "seconds": 1.255,
+ "input_tokens": 524,
+ "output_tokens": 259
+}

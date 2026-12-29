@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"salary\",\n      \"number\": 1800000,\n      \"text\": \"1800000/year\",\n      \"period\": \"year\",\n      \"quote\": \"1800000\",\n      \"period_quote\": \"year\"\n    },\n    {\n      \"name\": \"age\",\n      \"number\": 41,\n      \"text\": \"41\",\n      \"period\": \"not_said\",\n      \"quote\": \"41\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"basic\",\n      \"number\": 900000,\n      \"text\": \"900000/year\",\n      \"period\": \"year\",\n      \"quote\": \"900000\",\n      \"period_quote\": \"year\"\n    },\n    {\n      \"name\": \"hra_received\",\n      \"number\": 360000,\n      \"text\": \"360000/year\",\n      \"period\": \"year\",\n      \"quote\": \"360000\",\n      \"period_quote\": \"year\"\n    },\n    {\n      \"name\": \"rent_paid\",\n      \"number\": 30000,\n      \"text\": \"30000/month\",\n      \"period\": \"month\",\n      \"quote\": \"30000\",\n      \"period_quote\": \"month\"\n    },\n    {\n      \"name\": \"city\",\n      \"number\": null,\n      \"text\": \"Hyderabad\",\n      \"period\": \"not_said\",\n      \"quote\": \"Hyderabad\",\n      \"period_quote\": \"\"\n    }\n  ]\n}",
+ "seconds": 1.533,
+ "input_tokens": 561,
+ "output_tokens": 543
+}

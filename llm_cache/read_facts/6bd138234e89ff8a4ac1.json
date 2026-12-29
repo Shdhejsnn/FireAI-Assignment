@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"age\",\n      \"number\": 29,\n      \"text\": \"29 ka hoon\",\n      \"period\": \"not_said\",\n      \"quote\": \"29\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"salary\",\n      \"number\": 1200000,\n      \"text\": \"package 12 LPA\",\n      \"period\": \"year\",\n      \"quote\": \"12 LPA\",\n      \"period_quote\": \"LPA\"\n    },\n    {\n      \"name\": \"basic\",\n      \"number\": 600000,\n      \"text\": \"Basic 6 lakh saal ka\",\n      \"period\": \"year\",\n      \"quote\": \"6 lakh\",\n      \"period_quote\": \"saal ka\"\n    },\n    {\n      \"name\": \"hra_received\",\n      \"number\": 240000,\n      \"text\": \"HRA 2.4 lakh saal ka\",\n      \"period\": \"year\",\n      \"quote\": \"2.4 lakh\",\n      \"period_quote\": \"saal ka\"\n    },\n    {\n      \"name\": \"city\",\n      \"number\": null,\n      \"text\": \"Pune mein rehta hoon\",\n      \"period\": \"not_said\",\n      \"quote\": \"Pune\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"rent_paid\",\n      \"number\": 20000,\n      \"text\": \"kiraya 20 hazar per month\",\n      \"period\": \"month\",\n      \"quote\": \"20 hazar\",\n      \"period_quote\": \"per month\"\n    }\n  ]\n}",
+ "seconds": 2.033,
+ "input_tokens": 549,
+ "output_tokens": 536
+}

@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\": [{\"name\": \"age\", \"number\": 32, \"text\": \"32\", \"period\": \"not_said\", \"quote\": \"32 years old\", \"period_quote\": \"\"}, {\"name\": \"salary\", \"number\": 1600000, \"text\": \"16 lakh\", \"period\": \"year\", \"quote\": \"16 lakh yearly gross\", \"period_quote\": \"yearly\"}, {\"name\": \"basic\", \"number\": 800000, \"text\": \"8 lakh\", \"period\": \"year\", \"quote\": \"basic 8 lakh yearly\", \"period_quote\": \"yearly\"}, {\"name\": \"hra_received\", \"number\": 300000, \"text\": \"3 lakh\", \"period\": \"year\", \"quote\": \"HRA 3 lakh yearly\", \"period_quote\": \"yearly\"}, {\"name\": \"rent_paid\", \"number\": 20000, \"text\": \"20,000\", \"period\": \"month\", \"quote\": \"Rent is 20,000 per month\", \"period_quote\": \"per month\"}, {\"name\": \"city\", \"text\": \"Delhi\", \"quote\": \"in Delhi\", \"period_quote\": \"\"}, {\"name\": \"rent_paid\", \"number\": 30000, \"text\": \"30,000\", \"period\": \"month\", \"quote\": \"My monthly rent of 30,000 per month\", \"period_quote\": \"per month\"}]}",
+ "seconds": 1.712,
+ "input_tokens": 558,
+ "output_tokens": 462
+}

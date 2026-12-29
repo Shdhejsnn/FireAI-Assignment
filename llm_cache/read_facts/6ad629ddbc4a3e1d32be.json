@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"facts\": [\n    {\n      \"name\": \"salary\",\n      \"number\": 1700000,\n      \"text\": \"17 lakh\",\n      \"period\": \"year\",\n      \"quote\": \"17 lakh a year\",\n      \"period_quote\": \"a year\"\n    },\n    {\n      \"name\": \"age\",\n      \"number\": 34,\n      \"text\": \"34\",\n      \"period\": \"not_said\",\n      \"quote\": \"34 years old\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"rent_paid\",\n      \"number\": 22000,\n      \"text\": \"22,000\",\n      \"period\": \"not_said\",\n      \"quote\": \"22,000 for rent\",\n      \"period_quote\": \"\"\n    },\n    {\n      \"name\": \"city\",\n      \"number\": null,\n      \"text\": \"Noida\",\n      \"period\": \"not_said\",\n      \"quote\": \"in Noida\",\n      \"period_quote\": \"\"\n    }\n  ]\n}",
+ "seconds": 12.711,
+ "input_tokens": 529,
+ "output_tokens": 384
+}

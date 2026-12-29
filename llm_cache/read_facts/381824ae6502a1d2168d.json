@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\": [{\"name\": \"take_home_or_ctc\", \"number\": 65000, \"text\": null, \"period\": \"month\", \"quote\": \"65k monthly\", \"period_quote\": \"monthly\"}, {\"name\": \"age\", \"number\": 27, \"text\": null, \"period\": \"not_said\", \"quote\": \"Age 27\", \"period_quote\": \"\"}]}",
+ "seconds": 3.049,
+ "input_tokens": 518,
+ "output_tokens": 207
+}

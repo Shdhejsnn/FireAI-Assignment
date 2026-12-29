@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"facts\":[{\"name\":\"age\",\"number\":40,\"text\":null,\"period\":\"not_said\",\"quote\":\"40\",\"period_quote\":\"\"},{\"name\":\"salary\",\"number\":2000000,\"text\":null,\"period\":\"year\",\"quote\":\"20 lakh\",\"period_quote\":\"a year\"},{\"name\":\"basic\",\"number\":1000000,\"text\":null,\"period\":\"year\",\"quote\":\"10 lakh\",\"period_quote\":\"a year\"},{\"name\":\"hra_received\",\"number\":400000,\"text\":null,\"period\":\"year\",\"quote\":\"4 lakh\",\"period_quote\":\"a year\"},{\"name\":\"rent_paid\",\"number\":30000,\"text\":null,\"period\":\"month\",\"quote\":\"30k\",\"period_quote\":\"per month\"},{\"name\":\"city\",\"number\":null,\"text\":\"Pune\",\"period\":\"not_said\",\"quote\":\"rented home is in Pune where I live\",\"period_quote\":\"\"}]}",
+ "seconds": 1.438,
+ "input_tokens": 556,
+ "output_tokens": 332
+}

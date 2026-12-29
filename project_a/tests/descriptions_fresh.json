@@ -1,0 +1,14 @@
+[
+{"style":"complete","text":"37, gross pay is 23 lakh a year. Paid 95,000 in LIC premium and 30,000 towards NPS on my own.","person":{"age":37,"salary":2300000,"claims":{"80C":95000,"80CCD(1B)":30000}}},
+{"style":"complete","text":"I live in New Delhi, aged 28. Salary 14 lakh per year with basic 7 lakh per year and HRA 3.5 lakh per year. Rent: 28,000 every month.","person":{"age":28,"salary":1400000,"basic":700000,"hra_received":350000,"rent_paid":336000,"city":"Delhi"}},
+{"style":"complete","text":"Yearly gross 5.5 lakh, age 23, just started working and have not invested in anything.","person":{"age":23,"salary":550000}},
+{"style":"complete","text":"I am 58, salary 28 lakh a year, interest on my home loan is 1,60,000 this year, own mediclaim 22,000 a year.","person":{"age":58,"salary":2800000,"claims":{"24(b)":160000,"80D_self":22000}}},
+{"style":"hinglish","text":"Meri age 42, saal ka gross 26 lakh, PPF 1.5 lakh, papa 72 saal ke hain unka health insurance 38 hazar saal ka","person":{"age":42,"salary":2600000,"parents_are_senior":true,"claims":{"80C":150000,"80D_parents":38000}}},
+{"style":"hinglish","text":"Chennai mein kiraye pe rehta hoon, age 26, 10 LPA","ask":["rent_paid","basic","hra_received"]},
+{"style":"hinglish","text":"Umar 48, salary 30 lakh saalana, ghar ka loan chal raha hai","ask":["24(b)"]},
+{"style":"incomplete","text":"I'm 36, 20 lakh a year, and I put money in NPS.","ask":["80CCD(1B)"]},
+{"style":"incomplete","text":"In-hand I get 65k monthly. Age 27.","ask":["salary"]},
+{"style":"incomplete","text":"Gross 17 lakh a year, 34 years old, paying 22,000 for rent in Noida.","ask":["rent_paid","basic","hra_received"]},
+{"style":"contradictory","text":"My salary is 9 lakh a year and I am 25. As someone earning 19 lakh a year, which regime is better?","ask":["salary"]},
+{"style":"contradictory","text":"I'm 45. I turned 54 last week. Salary 21 lakh a year.","ask":["age"]}
+]
