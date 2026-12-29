@@ -13,7 +13,8 @@ HERE = Path(__file__).parent
 YEARS = SETTINGS["evaluation_a"]["years"]
 CASES = {year: json.loads((HERE / f"cases_{year}.json").read_text()) for year in YEARS}
 ALL_CASES = [pytest.param(year, case, id=f"{year}-{case['id']}") for year in YEARS for case in CASES[year]]
-OFFICIAL = [row for row in csv.DictReader((HERE / "official_checks.csv").open()) if row["official_old_tax"]]
+OFFICIAL = {year: list(csv.DictReader((HERE / f"official_checks_{year}.csv").open())) for year in YEARS}
+ALL_OFFICIAL = [pytest.param(year, row, id=f"{year}-{row['id']}") for year in YEARS for row in OFFICIAL[year]]
 
 
 @pytest.mark.parametrize("year", YEARS)
@@ -32,20 +33,20 @@ def official_taxes(row):
     return int(row["official_old_tax"]), int(row["official_new_tax"])
 
 
-def our_taxes(row):
-    case = next(case for case in CASES["fy2024_25"] if case["id"] == row["id"])
-    result = calculate(Person(**case["person"]), load_rules("fy2024_25"))
+def our_taxes(year, row):
+    case = next(case for case in CASES[year] if case["id"] == row["id"])
+    result = calculate(Person(**case["person"]), load_rules(year))
     return result.old.tax, result.new.tax
 
 
 def test_at_least_30_cases_were_checked_officially():
-    assert len(OFFICIAL) >= 30
+    assert len(OFFICIAL["fy2024_25"]) >= 30
 
 
 # Rs 10 apart: the official calculator drops paise at every step and does not round income (s. 288A).
-KNOWN_DIFFERENCE = {"small_and_rounding-8": (174590, 76890)}
+KNOWN_DIFFERENCE = {("fy2024_25", "small_and_rounding-8"): (174590, 76890)}
 
 
-@pytest.mark.parametrize("row", OFFICIAL, ids=lambda row: row["id"])
-def test_matches_official_calculator(row):
-    assert our_taxes(row) == KNOWN_DIFFERENCE.get(row["id"], official_taxes(row))
+@pytest.mark.parametrize("year, row", ALL_OFFICIAL)
+def test_matches_official_calculator(year, row):
+    assert our_taxes(year, row) == KNOWN_DIFFERENCE.get((year, row["id"]), official_taxes(row))

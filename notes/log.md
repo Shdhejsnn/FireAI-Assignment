@@ -42,3 +42,15 @@ AI mistake caught: after the pilot, Claude said our tax rounding was wrong. It h
 Rent around 10% of basic, and deductions larger than the salary. Versions 1 and 3 give the right tax on all nine.
 Version 3's explanation did not add up in 2 of them. One more Gemini attempt (22 s) rewrote the whole file, did not fix it,
 and lost the law section on every slab. Fixed by hand in six lines instead. Version 2 was not sent these nine.
+
+## 29 Dec: Task 5, the change to FY 2025-26
+Before updating (results/project_a_not_updated.json): versions 1 and 3 gave 188 wrong answers out of 221 with no error.
+Asking for the new year before it exists fails loudly in all three (file or module not found), because each version names its year.
+Shared work: new expected answers and tests for any year.
+- Version 1: 6 edits in one settings file, no code change. 221 of 221 at the first try.
+- Version 2: 3 edits in the law text. 39 of 60 right. No code change, but no way to be sure either.
+- Version 3: Gemini round 1 took 83 s with retries (tax right in 221 of 221, explanation wrong in 218). Round 2 took 22 s: told to
+  keep the arithmetic and fix only the steps, it broke the tax in 50 of 221 with no error. Kept round 1, three fixes by hand.
+The 48 of 60 and 39 of 60 for version 2 use mostly different people, so they do not prove the new law is harder.
+Official calculator, AY 2026-27: 24 of 24 taxes match (12 cases).
+Script time is not human time: the edits were written by Claude. A person should time version 1's edit by hand.

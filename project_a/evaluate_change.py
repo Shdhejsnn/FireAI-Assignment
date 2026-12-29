@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from common.settings import ROOT
-from project_a.evaluate import VERSIONS, best_regime, cases_for, is_right, run_gemini
+from project_a.evaluate import VERSIONS, best_regime, cases_for, is_right, largest_mistake, run_gemini
 from project_a.models import Person
 
 OLD, NEW = "fy2024_25", "fy2025_26"
@@ -29,8 +29,7 @@ def measure(name: str, run) -> dict:
         else:
             row["wrong_without_error"] += 1
             row["wrong_regime_advice"] += result.better_regime != best_regime(expected)
-            mistake = max(abs(result.old.tax - expected["old_tax"]), abs(result.new.tax - expected["new_tax"]))
-            row["largest_mistake_rupees"] = max(row["largest_mistake_rupees"], int(mistake))
+            row["largest_mistake_rupees"] = max(row["largest_mistake_rupees"], largest_mistake(result, expected))
     return row
 
 

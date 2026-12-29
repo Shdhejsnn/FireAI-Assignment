@@ -73,6 +73,8 @@ def measure(name: str, run, year: str) -> dict:
         "cases": len(cases),
         "right": sum(right),
         "wrong_without_error": sum(not ok and result is not None for ok, result in zip(right, results)),
+        "wrong_by_over_100_rupees": sum(result is not None and largest_mistake(result, case["expected"]) > 100
+                                        for result, case in zip(results, cases)),
         "wrong_regime_advice": sum(result is not None and result.better_regime != best_regime(case["expected"])
                                    for result, case in zip(results, cases)),
         "repeated_inputs": len(repeated),
@@ -93,6 +95,10 @@ def taxes(result: TaxResult | None):
 
 def is_right(result: TaxResult | None, expected: dict) -> bool:
     return taxes(result) == (expected["old_tax"], expected["new_tax"])
+
+
+def largest_mistake(result: TaxResult, expected: dict) -> int:
+    return int(max(abs(result.old.tax - expected["old_tax"]), abs(result.new.tax - expected["new_tax"])))
 
 
 def best_regime(expected: dict) -> str:

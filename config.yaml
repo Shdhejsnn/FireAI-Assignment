@@ -1,6 +1,6 @@
 # Settings shared by both projects.
 
-tax_year: fy2024_25          # which file in project_a/rules/ the chat (project_a/ask.py) uses
+tax_year: fy2025_26          # which file in project_a/rules/ the chat (project_a/ask.py) uses
 
 gemini:                       # one entry per job, so each job can use a different model
   tax_query: {model: gemini-3.1-flash-lite, thinking: medium}
@@ -20,7 +20,7 @@ pii_patterns:                 # each match is replaced by its label before text 
   "[PHONE]": '(?<!\d)(?:\+91[ -]?|0)?[6-9]\d{4}[ -]?\d{5}(?!\d)'
 
 evaluation_a:
-  years: [fy2024_25]
+  years: [fy2024_25, fy2025_26]
   gemini_repeat_years: [fy2024_25]   # asking 10 times is needed only once
   llm_cases: 60               # of each year's cases, evenly spread, sent to version 2
   not_sent_to_gemini: [rent_edge, deductions_over_salary]   # added after version 2 was measured
