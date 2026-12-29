@@ -46,7 +46,10 @@ def spread(items: list, count: int) -> list:
 
 def measure(name: str, run) -> dict:
     is_gemini = run is run_gemini
-    cases = spread(CASES, OPTIONS["llm_cases"]) if is_gemini else CASES
+    cases = CASES
+    if is_gemini:
+        cases = [case for case in CASES if case["group"] not in OPTIONS["not_sent_to_gemini"]]
+        cases = spread(cases, OPTIONS["llm_cases"])
     repeated = spread(cases, OPTIONS["repeat_inputs"])
     with ThreadPoolExecutor(OPTIONS["workers"] if is_gemini else 1) as pool:
         answers = list(pool.map(lambda case: run(Person(**case["person"]), 0), cases))

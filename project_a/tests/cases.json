@@ -4594,5 +4594,215 @@
    "new_income": 6572000,
    "new_tax": 1900870
   }
+ },
+ {
+  "id": "rent_edge-1",
+  "group": "rent_edge",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 240000,
+   "rent_paid": 59990,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1450000,
+   "old_tax": 257400,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "rent_edge-2",
+  "group": "rent_edge",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 240000,
+   "rent_paid": 60000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1450000,
+   "old_tax": 257400,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "rent_edge-3",
+  "group": "rent_edge",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 240000,
+   "rent_paid": 60010,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1449990,
+   "old_tax": 257400,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "rent_edge-4",
+  "group": "rent_edge",
+  "person": {
+   "age": 30,
+   "salary": 1500000,
+   "basic": 600000,
+   "hra_received": 240000,
+   "rent_paid": 61000,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {}
+  },
+  "expected": {
+   "old_income": 1449000,
+   "old_tax": 257090,
+   "new_income": 1425000,
+   "new_tax": 130000
+  }
+ },
+ {
+  "id": "deductions_over_salary-1",
+  "group": "deductions_over_salary",
+  "person": {
+   "age": 30,
+   "salary": 100000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 150000,
+    "80CCD(1B)": 50000,
+    "80D_self": 25000,
+    "80D_parents": 25000,
+    "24(b)": 200000
+   }
+  },
+  "expected": {
+   "old_income": 0,
+   "old_tax": 0,
+   "new_income": 25000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "deductions_over_salary-2",
+  "group": "deductions_over_salary",
+  "person": {
+   "age": 30,
+   "salary": 499990,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 150000,
+    "80CCD(1B)": 50000,
+    "80D_self": 25000,
+    "80D_parents": 25000,
+    "24(b)": 200000
+   }
+  },
+  "expected": {
+   "old_income": 0,
+   "old_tax": 0,
+   "new_income": 424990,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "deductions_over_salary-3",
+  "group": "deductions_over_salary",
+  "person": {
+   "age": 30,
+   "salary": 500000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 150000,
+    "80CCD(1B)": 50000,
+    "80D_self": 25000,
+    "80D_parents": 25000,
+    "24(b)": 200000
+   }
+  },
+  "expected": {
+   "old_income": 0,
+   "old_tax": 0,
+   "new_income": 425000,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "deductions_over_salary-4",
+  "group": "deductions_over_salary",
+  "person": {
+   "age": 30,
+   "salary": 500010,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 150000,
+    "80CCD(1B)": 50000,
+    "80D_self": 25000,
+    "80D_parents": 25000,
+    "24(b)": 200000
+   }
+  },
+  "expected": {
+   "old_income": 10,
+   "old_tax": 0,
+   "new_income": 425010,
+   "new_tax": 0
+  }
+ },
+ {
+  "id": "deductions_over_salary-5",
+  "group": "deductions_over_salary",
+  "person": {
+   "age": 30,
+   "salary": 600000,
+   "basic": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "city": "Pune",
+   "parents_are_senior": false,
+   "claims": {
+    "80C": 150000,
+    "80CCD(1B)": 50000,
+    "80D_self": 25000,
+    "80D_parents": 25000,
+    "24(b)": 200000
+   }
+  },
+  "expected": {
+   "old_income": 100000,
+   "old_tax": 0,
+   "new_income": 525000,
+   "new_tax": 0
+  }
  }
 ]

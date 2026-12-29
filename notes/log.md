@@ -37,3 +37,8 @@ Claude first blamed income rounding alone; a test of that explanation failed, wh
 It refused 80C above 1,50,000 and 80CCD(1B) above 50,000, which confirms those limits; the maximum was entered instead.
 Not checked by it: it has no HRA section and one 80D box, so HRA and 80D were entered after our own rule. Those limits rest on the law text only.
 AI mistake caught: after the pilot, Claude said our tax rounding was wrong. It had read the "Total Tax" line, not the payable line.
+
+## 29 Dec: nine more edge cases (218 in total)
+Rent around 10% of basic, and deductions larger than the salary. Versions 1 and 3 give the right tax on all nine.
+Version 3's explanation did not add up in 2 of them. One more Gemini attempt (22 s) rewrote the whole file, did not fix it,
+and lost the law section on every slab. Fixed by hand in six lines instead. Version 2 was not sent these nine.

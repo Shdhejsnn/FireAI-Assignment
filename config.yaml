@@ -20,7 +20,8 @@ pii_patterns:                 # each match is replaced by its label before text 
   "[PHONE]": '(?<!\d)(?:\+91[ -]?|0)?[6-9]\d{4}[ -]?\d{5}(?!\d)'
 
 evaluation_a:
-  llm_cases: 60               # of the 209 cases, evenly spread, sent to version 2
+  llm_cases: 60               # of the first 209 cases, evenly spread, sent to version 2
+  not_sent_to_gemini: [rent_edge, deductions_over_salary]   # added after version 2 was measured
   repeat_inputs: 5            # cases asked again and again to see if the answer changes
   repeats: 10
   workers: 6                  # Gemini requests at the same time

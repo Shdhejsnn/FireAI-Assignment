@@ -73,6 +73,15 @@ for _ in range(60):
                 "80D_self": rng.randrange(0, 60000, 5000), "80D_parents": rng.randrange(0, 60000, 5000),
                 "24(b)": rng.randrange(0, 250000, 10000)})
 
+# Rent just below, at and just above 10% of basic, where the HRA exemption starts
+for rent in (59990, 60000, 60010, 61000):
+    add("rent_edge", basic=600000, hra_received=240000, rent_paid=rent)
+
+# Deductions close to or larger than the salary: taxable income must stop at zero
+for salary in (100000, 499990, 500000, 500010, 600000):
+    add("deductions_over_salary", salary=salary, claims={"80C": 150000, "80CCD(1B)": 50000, "80D_self": 25000,
+                                                         "80D_parents": 25000, "24(b)": 200000})
+
 
 def main():
     (HERE / "cases.json").write_text(json.dumps(CASES, indent=1))

@@ -1,18 +1,18 @@
 [
  {
   "version": "1 hand-written rules",
-  "cases": 209,
-  "right": 209,
+  "cases": 218,
+  "right": 218,
   "wrong_without_error": 0,
   "wrong_regime_advice": 0,
   "repeated_inputs": 5,
   "inputs_with_same_tax_every_time": 5,
   "repeat_runs_right": 50,
   "repeat_runs": 50,
-  "median_ms": 0.048,
-  "slowest_5_percent_ms": 0.095,
+  "median_ms": 0.052,
+  "slowest_5_percent_ms": 0.097,
   "usd_per_1000": 0.0,
-  "fully_traceable": 209,
+  "fully_traceable": 218,
   "wrong_ids": []
  },
  {
@@ -46,18 +46,18 @@
  },
  {
   "version": "3 Gemini-written code",
-  "cases": 209,
-  "right": 209,
+  "cases": 218,
+  "right": 218,
   "wrong_without_error": 0,
   "wrong_regime_advice": 0,
   "repeated_inputs": 5,
   "inputs_with_same_tax_every_time": 5,
   "repeat_runs_right": 50,
   "repeat_runs": 50,
-  "median_ms": 0.087,
-  "slowest_5_percent_ms": 0.256,
+  "median_ms": 0.072,
+  "slowest_5_percent_ms": 0.203,
   "usd_per_1000": 0.0,
-  "fully_traceable": 209,
+  "fully_traceable": 218,
   "wrong_ids": []
  }
 ]

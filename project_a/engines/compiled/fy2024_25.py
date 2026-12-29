@@ -1,3 +1,5 @@
+# Written by Gemini from law/fy2024_25.md. Corrected by hand: each deduction stops at the income still left
+# (the six `gross - deductions` limits). See fy2024_25_review.md.
 from decimal import Decimal, ROUND_HALF_UP
 def round_10(amount):
     return (Decimal(amount) / 10).to_integral_value(rounding=ROUND_HALF_UP) * 10
@@ -40,24 +42,24 @@ def compute(person):
         steps_inc.append(('Standard Deduction', -std_ded, 's. 16(ia)'))
         deductions = std_ded
         if regime == 'old':
-            hra_ex = min(hra_rec, (Decimal('0.5') if city in ['DELHI', 'MUMBAI', 'KOLKATA', 'CHENNAI'] else Decimal('0.4')) * basic, max(Decimal(0), rent - Decimal('0.1') * basic))
+            hra_ex = min(hra_rec, (Decimal('0.5') if city in ['DELHI', 'MUMBAI', 'KOLKATA', 'CHENNAI'] else Decimal('0.4')) * basic, max(Decimal(0), rent - Decimal('0.1') * basic), gross - deductions)
             if hra_ex > 0: steps_inc.append(('HRA Exemption', -hra_ex, 's. 10(13A)'))
             deductions += hra_ex
-            c80c = min(Decimal(150000), Decimal(claims.get('80C', 0)))
+            c80c = min(Decimal(150000), Decimal(claims.get('80C', 0)), gross - deductions)
             if c80c > 0: steps_inc.append(('80C', -c80c, 's. 80C'))
             deductions += c80c
-            c80ccd = min(Decimal(50000), Decimal(claims.get('80CCD(1B)', 0)))
+            c80ccd = min(Decimal(50000), Decimal(claims.get('80CCD(1B)', 0)), gross - deductions)
             if c80ccd > 0: steps_inc.append(('80CCD(1B)', -c80ccd, 's. 80CCD(1B)'))
             deductions += c80ccd
             lim_self = Decimal(50000) if age >= 60 else Decimal(25000)
-            c80d_s = min(lim_self, Decimal(claims.get('80D_self', 0)))
+            c80d_s = min(lim_self, Decimal(claims.get('80D_self', 0)), gross - deductions)
             if c80d_s > 0: steps_inc.append(('80D Self', -c80d_s, 's. 80D'))
             deductions += c80d_s
             lim_par = Decimal(50000) if person.get('parents_are_senior', False) else Decimal(25000)
-            c80d_p = min(lim_par, Decimal(claims.get('80D_parents', 0)))
+            c80d_p = min(lim_par, Decimal(claims.get('80D_parents', 0)), gross - deductions)
             if c80d_p > 0: steps_inc.append(('80D Parents', -c80d_p, 's. 80D'))
             deductions += c80d_p
-            c24b = min(Decimal(200000), Decimal(claims.get('24(b)', 0)))
+            c24b = min(Decimal(200000), Decimal(claims.get('24(b)', 0)), gross - deductions)
             if c24b > 0: steps_inc.append(('24(b)', -c24b, 's. 24(b)'))
             deductions += c24b
         raw_income = max(Decimal(0), gross - deductions)

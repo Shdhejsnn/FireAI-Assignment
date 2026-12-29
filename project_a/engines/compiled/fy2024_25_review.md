@@ -12,3 +12,9 @@
 8. Add a "Rounding" income step whenever s. 288A changes the income, so income_steps add up exactly to taxable_income.
    Cap each deduction at the income still left, so the steps never go below zero.
 9. Leave out steps whose amount is zero.
+10. Comment 8 was not followed: salary 1,00,000 with 6,00,000 of deductions gives income_steps adding up to -4,00,000.
+    Keep a running variable income_left. For every deduction: amount = min(limit, claimed, income_left);
+    append the step with -amount; then income_left -= amount. Rounding starts from income_left.
+
+Outcome of comment 10: Gemini rewrote the whole file, still did not cap the deductions, and lost the clauses on the
+slab steps. That version was thrown away. The previous version was kept and six lines were corrected by hand.
