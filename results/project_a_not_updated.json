@@ -1,0 +1,29 @@
+[
+ {
+  "version": "1 hand-written rules",
+  "cases": 221,
+  "right": 33,
+  "errors": 0,
+  "wrong_without_error": 188,
+  "wrong_regime_advice": 21,
+  "largest_mistake_rupees": 143000
+ },
+ {
+  "version": "2 Gemini every time",
+  "cases": 55,
+  "right": 8,
+  "errors": 0,
+  "wrong_without_error": 47,
+  "wrong_regime_advice": 3,
+  "largest_mistake_rupees": 4606680
+ },
+ {
+  "version": "3 Gemini-written code",
+  "cases": 221,
+  "right": 33,
+  "errors": 0,
+  "wrong_without_error": 188,
+  "wrong_regime_advice": 21,
+  "largest_mistake_rupees": 143000
+ }
+]

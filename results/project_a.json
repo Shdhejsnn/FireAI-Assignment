@@ -1,5 +1,6 @@
 [
  {
+  "year": "fy2024_25",
   "version": "1 hand-written rules",
   "cases": 218,
   "right": 218,
@@ -9,13 +10,14 @@
   "inputs_with_same_tax_every_time": 5,
   "repeat_runs_right": 50,
   "repeat_runs": 50,
-  "median_ms": 0.052,
-  "slowest_5_percent_ms": 0.097,
+  "median_ms": 0.05,
+  "slowest_5_percent_ms": 0.112,
   "usd_per_1000": 0.0,
   "fully_traceable": 218,
   "wrong_ids": []
  },
  {
+  "year": "fy2024_25",
   "version": "2 Gemini every time",
   "cases": 60,
   "right": 48,
@@ -45,6 +47,7 @@
   ]
  },
  {
+  "year": "fy2024_25",
   "version": "3 Gemini-written code",
   "cases": 218,
   "right": 218,
@@ -54,8 +57,8 @@
   "inputs_with_same_tax_every_time": 5,
   "repeat_runs_right": 50,
   "repeat_runs": 50,
-  "median_ms": 0.072,
-  "slowest_5_percent_ms": 0.203,
+  "median_ms": 0.077,
+  "slowest_5_percent_ms": 0.193,
   "usd_per_1000": 0.0,
   "fully_traceable": 218,
   "wrong_ids": []

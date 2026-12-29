@@ -5,22 +5,25 @@ from pathlib import Path
 
 import pytest
 
+from common.settings import SETTINGS
 from project_a.engines.calculator import calculate, load_rules
 from project_a.models import Person
 
 HERE = Path(__file__).parent
-CASES = json.loads((HERE / "cases.json").read_text())
+YEARS = SETTINGS["evaluation_a"]["years"]
+CASES = {year: json.loads((HERE / f"cases_{year}.json").read_text()) for year in YEARS}
+ALL_CASES = [pytest.param(year, case, id=f"{year}-{case['id']}") for year in YEARS for case in CASES[year]]
 OFFICIAL = [row for row in csv.DictReader((HERE / "official_checks.csv").open()) if row["official_old_tax"]]
-RULES = load_rules("fy2024_25")
 
 
-def test_there_are_at_least_200_different_cases():
-    assert len({json.dumps(case["person"], sort_keys=True) for case in CASES}) >= 200
+@pytest.mark.parametrize("year", YEARS)
+def test_there_are_at_least_200_different_cases(year):
+    assert len({json.dumps(case["person"], sort_keys=True) for case in CASES[year]}) >= 200
 
 
-@pytest.mark.parametrize("case", CASES, ids=lambda case: case["id"])
-def test_matches_expected_answer(case):
-    result = calculate(Person(**case["person"]), RULES)
+@pytest.mark.parametrize("year, case", ALL_CASES)
+def test_matches_expected_answer(year, case):
+    result = calculate(Person(**case["person"]), load_rules(year))
     assert {"old_income": result.old.taxable_income, "old_tax": result.old.tax,
             "new_income": result.new.taxable_income, "new_tax": result.new.tax} == case["expected"]
 
@@ -30,8 +33,8 @@ def official_taxes(row):
 
 
 def our_taxes(row):
-    case = next(case for case in CASES if case["id"] == row["id"])
-    result = calculate(Person(**case["person"]), RULES)
+    case = next(case for case in CASES["fy2024_25"] if case["id"] == row["id"])
+    result = calculate(Person(**case["person"]), load_rules("fy2024_25"))
     return result.old.tax, result.new.tax
 
 

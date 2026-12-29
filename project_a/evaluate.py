@@ -3,6 +3,7 @@ import json
 import statistics
 import time
 from concurrent.futures import ThreadPoolExecutor
+from functools import lru_cache
 from pathlib import Path
 
 from common.settings import ROOT, SETTINGS
@@ -10,32 +11,33 @@ from project_a.engines import calculator, compiled_rules, llm_query
 from project_a.engines.calculator import total
 from project_a.models import Person, TaxResult
 
-YEAR = "fy2024_25"
-CASES = json.loads((Path(__file__).parent / "tests" / "cases.json").read_text())
 OPTIONS = SETTINGS["evaluation_a"]
+CASES = {year: json.loads((Path(__file__).parent / "tests" / f"cases_{year}.json").read_text())
+         for year in OPTIONS["years"]}
 # A step is traceable only if its clause names one of these parts of the law
 LAW_PARTS = ["17(1)", "16(ia)", "10(13a)", "80c", "80ccd(1b)", "80d", "24(b)", "288a", "288b",
              "115bac", "first schedule", "part iii", "87a", "surcharge", "cess"]
 
 
-def run_rules(person: Person, repeat: int):
+def run_rules(person: Person, year: str, repeat: int = 0):
+    rules = load_rules(year)
     started = time.perf_counter()
-    result = calculator.calculate(person, RULES)
+    result = calculator.calculate(person, rules)
     return result, time.perf_counter() - started, 0.0
 
 
-def run_gemini(person: Person, repeat: int):
-    result, reply = llm_query.calculate(person, YEAR, repeat)
+def run_gemini(person: Person, year: str, repeat: int = 0):
+    result, reply = llm_query.calculate(person, year, repeat)
     return result, reply.seconds, reply.cost_usd
 
 
-def run_compiled(person: Person, repeat: int):
+def run_compiled(person: Person, year: str, repeat: int = 0):
     started = time.perf_counter()
-    result = compiled_rules.calculate(person, YEAR)
+    result = compiled_rules.calculate(person, year)
     return result, time.perf_counter() - started, 0.0
 
 
-RULES = calculator.load_rules(YEAR)
+load_rules = lru_cache(calculator.load_rules)
 VERSIONS = {"1 hand-written rules": run_rules, "2 Gemini every time": run_gemini, "3 Gemini-written code": run_compiled}
 
 
@@ -44,22 +46,29 @@ def spread(items: list, count: int) -> list:
     return [items[i * len(items) // count] for i in range(min(count, len(items)))]
 
 
-def measure(name: str, run) -> dict:
+def cases_for(run, year: str) -> list:
+    if run is not run_gemini:
+        return CASES[year]
+    return spread([case for case in CASES[year] if case["group"] not in OPTIONS["not_sent_to_gemini"]],
+                  OPTIONS["llm_cases"])
+
+
+def measure(name: str, run, year: str) -> dict:
     is_gemini = run is run_gemini
-    cases = CASES
-    if is_gemini:
-        cases = [case for case in CASES if case["group"] not in OPTIONS["not_sent_to_gemini"]]
-        cases = spread(cases, OPTIONS["llm_cases"])
+    cases = cases_for(run, year)
     repeated = spread(cases, OPTIONS["repeat_inputs"])
+    if is_gemini and year not in OPTIONS["gemini_repeat_years"]:
+        repeated = []
     with ThreadPoolExecutor(OPTIONS["workers"] if is_gemini else 1) as pool:
-        answers = list(pool.map(lambda case: run(Person(**case["person"]), 0), cases))
-        repeats = [list(pool.map(lambda n: run(Person(**case["person"]), n)[0], range(OPTIONS["repeats"])))
+        answers = list(pool.map(lambda case: run(Person(**case["person"]), year), cases))
+        repeats = [list(pool.map(lambda n: run(Person(**case["person"]), year, n)[0], range(OPTIONS["repeats"])))
                    for case in repeated]
 
     results = [answer[0] for answer in answers]
     seconds = sorted(answer[1] for answer in answers)
     right = [is_right(result, case["expected"]) for result, case in zip(results, cases)]
     return {
+        "year": year,
         "version": name,
         "cases": len(cases),
         "right": sum(right),
@@ -102,7 +111,7 @@ def is_traceable(result: TaxResult | None) -> bool:
 
 
 def main() -> None:
-    table = [measure(name, run) for name, run in VERSIONS.items()]
+    table = [measure(name, run, year) for year in OPTIONS["years"] for name, run in VERSIONS.items()]
     (ROOT / "results" / "project_a.json").write_text(json.dumps(table, indent=1))
     for row in table:
         print(json.dumps(row, indent=1))
