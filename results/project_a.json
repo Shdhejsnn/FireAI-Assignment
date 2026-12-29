@@ -1,0 +1,63 @@
+[
+ {
+  "version": "1 hand-written rules",
+  "cases": 209,
+  "right": 209,
+  "wrong_without_error": 0,
+  "wrong_regime_advice": 0,
+  "repeated_inputs": 5,
+  "inputs_with_same_tax_every_time": 5,
+  "repeat_runs_right": 50,
+  "repeat_runs": 50,
+  "median_ms": 0.048,
+  "slowest_5_percent_ms": 0.095,
+  "usd_per_1000": 0.0,
+  "fully_traceable": 209,
+  "wrong_ids": []
+ },
+ {
+  "version": "2 Gemini every time",
+  "cases": 60,
+  "right": 48,
+  "wrong_without_error": 12,
+  "wrong_regime_advice": 2,
+  "repeated_inputs": 5,
+  "inputs_with_same_tax_every_time": 3,
+  "repeat_runs_right": 40,
+  "repeat_runs": 50,
+  "median_ms": 5149.5,
+  "slowest_5_percent_ms": 9160.0,
+  "usd_per_1000": 3.7739,
+  "fully_traceable": 51,
+  "wrong_ids": [
+   "new_slab_edge-7",
+   "old_slab_edge-24",
+   "surcharge-4",
+   "surcharge-8",
+   "surcharge-11",
+   "surcharge-18",
+   "surcharge-25",
+   "surcharge-29",
+   "surcharge-32",
+   "surcharge-36",
+   "surcharge-39",
+   "mixed-57"
+  ]
+ },
+ {
+  "version": "3 Gemini-written code",
+  "cases": 209,
+  "right": 209,
+  "wrong_without_error": 0,
+  "wrong_regime_advice": 0,
+  "repeated_inputs": 5,
+  "inputs_with_same_tax_every_time": 5,
+  "repeat_runs_right": 50,
+  "repeat_runs": 50,
+  "median_ms": 0.087,
+  "slowest_5_percent_ms": 0.256,
+  "usd_per_1000": 0.0,
+  "fully_traceable": 209,
+  "wrong_ids": []
+ }
+]

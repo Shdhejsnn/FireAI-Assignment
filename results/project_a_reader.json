@@ -1,0 +1,54 @@
+{
+ "Gemini, descriptions": {
+  "messages": 50,
+  "right": 46,
+  "grades": {
+   "asked when not needed": 2,
+   "right facts": 23,
+   "right question": 23,
+   "right question plus extra": 1,
+   "guessed": 1
+  },
+  "average_seconds": 2.01,
+  "usd_per_1000": 0.6352
+ },
+ "Gemini, descriptions_fresh": {
+  "messages": 12,
+  "right": 11,
+  "grades": {
+   "right facts": 5,
+   "guessed": 1,
+   "right question": 6
+  },
+  "average_seconds": 3.83,
+  "usd_per_1000": 0.6031
+ },
+ "keywords, descriptions": {
+  "messages": 50,
+  "right": 34,
+  "grades": {
+   "asked when not needed": 6,
+   "right facts": 14,
+   "wrong facts": 5,
+   "right question": 20,
+   "guessed": 4,
+   "right question plus extra": 1
+  },
+  "average_seconds": 0.0,
+  "usd_per_1000": 0.0
+ },
+ "keywords, descriptions_fresh": {
+  "messages": 12,
+  "right": 5,
+  "grades": {
+   "asked when not needed": 2,
+   "right facts": 2,
+   "wrong facts": 1,
+   "guessed": 3,
+   "right question": 3,
+   "right question plus extra": 1
+  },
+  "average_seconds": 0.0,
+  "usd_per_1000": 0.0
+ }
+}
