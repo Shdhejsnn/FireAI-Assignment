@@ -27,3 +27,9 @@ evaluation_a:
   repeat_inputs: 5            # cases asked again and again to see if the answer changes
   repeats: 10
   workers: 6                  # Gemini requests at the same time
+
+injector:                     # how project_b/injector.py plants mistakes
+  rate: 0.02                  # share of the batch's rows to spoil (problems d, e, f, h, i, j, k, l)
+  date_switch_share: 0.4      # c: share of rows, at the end of the batch, with the new date format
+  null_spike_share: 0.6       # g: share of one agency's rows that go blank
+  null_spike_min_rows: 200    # g: only pick an agency with at least this many rows in the batch

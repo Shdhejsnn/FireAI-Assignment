@@ -61,3 +61,10 @@ Task 5 times, first edit to last test, all done by Claude (AI), not by a person:
 version 1: 7 s (second run on a practice copy, so the edits were already known; 221 of 221, identical to the real file);
 version 2: 3 min 23 s (law text, then 60 Gemini answers); version 3: about 3 min (law text, two Gemini rounds, three fixes by hand).
 Versions 2 and 3 ran at the same time and share the law-text edit. Reading the law and writing the tests are not included.
+
+## Project B
+- AI was wrong: the injector's "ZIP in another borough" picked from rows it had already spoiled, so 75 of 3,616 planted
+  mistakes (2%) were really valid pairs. The unit tests passed. Caught by comparing planted pairs with the whole year.
+- Planted sentences are split: "develop" may be read while writing checks, "test" is only for scoring.
+- After the fix, 31 of 3,616 (0.9%) planted ZIPs still occur somewhere in the year with that borough, in 2 to 12 rows
+  each (such as 11208 in Queens: 4 rows against 37,755 in Brooklyn). We keep them: they are almost surely wrong too.

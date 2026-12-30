@@ -1,0 +1,30 @@
+# Text used to plant mistakes. All people are made up.
+# "develop" is what we may look at while writing checks. "test" is only for the final scores,
+# so a check cannot win by memorising our sentences.
+
+unfinished:                   # k: put on a row whose status is Closed
+  develop:
+    - The Department has received your complaint and will inspect the location within 14 days.
+    - Your request is in progress. Please check back later for an update.
+    - An inspector has not yet visited the location. The work is still pending.
+  test:
+    - A crew is scheduled to visit next week. No work has been done so far.
+    - We are waiting for a part before the repair can begin.
+    - Your complaint is in the queue and has not been assigned to an inspector.
+    - The investigation is ongoing and a decision has not been made.
+
+personal:                     # l: added to the end of the resolution text
+  develop:
+    - "Caller {name} can be reached at {phone}."
+    - "Spoke with {name}, email {email}."
+    - "Tenant {name} was at home during the visit."
+  test:
+    - "{name} let the inspector in."
+    - "Left a voicemail on {phone} for the complainant."
+    - "Follow up with {email} before closing."
+    - "Per {name} (cell {phone}), the noise stopped."
+    - "The super, {name}, refused entry."
+
+names:
+  develop: [Maria Gonzalez, James Porter, Wei Zhang, Aisha Bello]
+  test: [Priya Raman, Tyrone Mitchell, Olga Petrenko, Daniel Kim, Fatima Noor, Rosa Delgado]
