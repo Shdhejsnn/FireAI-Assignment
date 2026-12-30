@@ -26,6 +26,7 @@ class Normal:
     shortest: pd.Series     # agency -> the shortest normal time to close, in hours
     pairs: dict             # problem -> how common the second value is, given the first
     words: set              # every word ever seen in the texts
+    usual_status: set       # (text, is closed) seen together often enough to be normal practice
     status_model: object    # guesses from a text whether the complaint is closed
 
 
@@ -56,6 +57,7 @@ def learn(schema: dict) -> Normal:
         shortest=hours.groupby(level=0).quantile(options["shortest_time"]),
         pairs=pairs,
         words=set().union(*(words_in(text) for text in texts[options["text"]].unique())),
+        usual_status=set(texts[texts["rows"] >= options["usual_rows"]].iloc[:, :2].itertuples(index=False, name=None)),
         status_model=learn_status(texts, options))
 
 

@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\n  \"verdicts\": [\n    {\"number\": 0, \"work\": \"finished\"},\n    {\"number\": 1, \"work\": \"finished\"},\n    {\"number\": 2, \"work\": \"finished\"},\n    {\"number\": 3, \"work\": \"finished\"},\n    {\"number\": 4, \"work\": \"finished\"},\n    {\"number\": 5, \"work\": \"finished\"},\n    {\"number\": 6, \"work\": \"finished\"},\n    {\"number\": 7, \"work\": \"finished\"},\n    {\"number\": 8, \"work\": \"finished\"},\n    {\"number\": 9, \"work\": \"finished\"},\n    {\"number\": 10, \"work\": \"finished\"},\n    {\"number\": 11, \"work\": \"finished\"},\n    {\"number\": 12, \"work\": \"finished\"},\n    {\"number\": 13, \"work\": \"finished\"},\n    {\"number\": 14, \"work\": \"finished\"},\n    {\"number\": 15, \"work\": \"finished\"},\n    {\"number\": 16, \"work\": \"finished\"},\n    {\"number\": 17, \"work\": \"finished\"},\n    {\"number\": 18, \"work\": \"finished\"},\n    {\"number\": 19, \"work\": \"finished\"}\n  ]\n}",
+ "seconds": 1.477,
+ "input_tokens": 714,
+ "output_tokens": 303
+}

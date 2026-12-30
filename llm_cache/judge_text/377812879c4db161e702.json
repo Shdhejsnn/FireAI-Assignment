@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\"verdicts\":[{\"number\":0,\"work\":\"finished\"}]}",
+ "seconds": 9.663,
+ "input_tokens": 153,
+ "output_tokens": 13
+}

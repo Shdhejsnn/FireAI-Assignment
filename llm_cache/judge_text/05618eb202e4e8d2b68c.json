@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\"verdicts\":[{\"number\":0,\"work\":\"finished\"},{\"number\":1,\"work\":\"finished\"},{\"number\":2,\"work\":\"finished\"},{\"number\":3,\"work\":\"finished\"},{\"number\":4,\"work\":\"not_finished\"},{\"number\":5,\"work\":\"finished\"},{\"number\":6,\"work\":\"finished\"},{\"number\":7,\"work\":\"finished\"},{\"number\":8,\"work\":\"not_finished\"}]}",
+ "seconds": 0.73,
+ "input_tokens": 571,
+ "output_tokens": 81
+}

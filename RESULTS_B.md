@@ -41,7 +41,7 @@ Causes marked "likely" are our reading of the pattern; the city has not confirme
 - **Unseen sentences.** The texts planted for *k* and *l* are different from those we wrote the checks with.
 - **Rules and statistics** checked every row. **Gemini** saw samples of 40 rows with 10 planted (all 40 for most of *a* and
   *b*): 5 samples per problem, plus 13 samples with nothing planted. Its samples hold more mistakes than real life, and its
-  numbers are rough: 50 rows per problem means about 14 points either way.
+  numbers are rough: about 50 rows per problem means at least 14 points either way.
 - No check was changed after we saw these scores.
 
 ## 3. Scores
@@ -95,3 +95,48 @@ Raw data has real mistakes, so we read what was flagged and sorted it by cause. 
 4. **Nobody is good at k.** All three catch about half. On practice sentences rules caught 99%, on unseen ones 50%: the
    rule had learned our words, not the meaning.
 5. **Gemini is unreliable on whole tables.** It missed a missing column in 2 of 5 samples.
+
+## 4. The final pipeline
+
+```
+batch -> [RULES]      b c d e h i j   every row
+      -> [STATISTICS] a f g l         every row, compared with January to June
+      -> [GEMINI]     k               only texts used in a new way, each text once
+      -> alerts: what is wrong, which rows, what is normal, what to do next
+```
+
+| | Problem | Checked by | Caught | Flagged in untouched data | Why this choice |
+|---|---|---|---|---|---|
+| a | Column renamed or missing | Statistics | 100% | 0 | Ties with rules, and also says what the column was renamed to |
+| b | Type changed | Rules | 100% | 0.001% | 100%, clear message |
+| c | Date format switches partway | Rules | 100% | 0 | 100%, clear message |
+| d | Latitude and longitude swapped | Rules | 100% | 0 | 100%, no false alarms |
+| e | Exact copies | Rules | 100% | 0 | 100%, no false alarms |
+| f | Near copies | Statistics | 95.8% | 0 | Rules catch 4 points more but flag 4% of ordinary rows |
+| g | Sudden blanks in one agency | Statistics | 100% | 2.9% | Knows what is normal for each agency |
+| h | Closed before created | Rules | 100% | 0.098% | 100%; statistics accepted some impossible dates as normal |
+| i | ZIP against borough | Rules | 99.2% | 0.001% | Ties within a point, simpler to explain |
+| j | Type against descriptor | Rules | 97.1% | 0.001% | Same score, fewer flags |
+| k | Status against text | Statistics, then Gemini, then a rule | 98.5% | 0.014% | No single method passed 56% |
+| l | Personal data in text | Statistics | 100% | 0.015% | 100%, against 98% for Gemini and 60% for rules |
+
+| End to end, on the 12 unseen days | Pipeline | Gemini alone |
+|---|---|---|
+| Average caught over the 12 problems | **99.2%** | 70% |
+| Cost per million rows | **$0.04** | $104 |
+| Alerts on an ordinary day | 3.5 | not measured on full days |
+| Rows per second | about 30,000, or 2,900 while waiting for Gemini | about 10 per request |
+
+**How k works.** A text and a status that often appeared together in January to June are normal practice, so nothing is sent.
+For a new combination, Gemini answers one small question: is the work finished, not finished, or unclear? A rule compares
+the answer with the status. On 115,462 untouched rows this needed 12 requests for 58 texts, 0.4 US cents in total.
+
+**Personal data is not sent to Gemini.** The check for l runs first, and rows it flags are held back.
+
+**Limits.**
+- The unfinished half of k rests on only 4 unseen sentences, all clearly worded. Real contradictions can be vaguer.
+- "Normal practice" can hide a bad habit. "Closed" with "DHS will inspect the condition" is no longer flagged, because the
+  city writes it every day. A person should read the list of normal combinations once.
+- A name made only of words already in the texts, such as "Parks", would not stand out in l.
+- We planted one kind of mistake at a time. A missing column also switches off the checks that need it, until it is fixed.
+- 3% of untouched rows are flagged. Nearly all are the real gaps at DHS and HPD described in section 3.

@@ -68,6 +68,7 @@ statistics:                                  # used by detectors/statistical.py
   rare_pair: 0.001                           # i, j: the second value is this rare for the first
   text: resolution_description
   status: [status, Closed]
+  usual_rows: 5                              # k: a text and status seen together this often are normal practice
   sure_status: 0.9                           # k: the text must point to the other status this strongly
 
 llm:                                         # used by detectors/llm.py
@@ -78,3 +79,23 @@ llm:                                         # used by detectors/llm.py
     borough: BROOKLYN, community_board: 15 BROOKLYN, status: Closed, resolution_description: The Police Department
     responded to the complaint and took action to fix the condition., open_data_channel_type: MOBILE,
     latitude: '40.59157606322829', longitude: '-73.95308782884183'}
+
+pipeline:                                    # used by pipeline.py: who checks what, chosen from results/project_b.json
+  a: statistics                              # also says whether the column was renamed
+  b: rules
+  c: rules
+  d: rules
+  e: rules
+  f: statistics                              # rules flag 4% of ordinary rows
+  g: statistics
+  h: rules
+  i: rules
+  j: rules
+  k: gemini                                  # judges only new combinations of text and status, each text once
+  l: statistics                              # runs before Gemini, so new names and numbers are never sent
+
+judge:                                       # settings for problem k
+  text: resolution_description
+  status: status
+  finished: Closed
+  texts_per_request: 20

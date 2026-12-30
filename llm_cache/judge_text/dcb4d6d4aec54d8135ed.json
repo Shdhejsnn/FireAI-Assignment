@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "text": "{\"verdicts\": [{\"number\": 0, \"work\": \"finished\"}, {\"number\": 1, \"work\": \"not_finished\"}, {\"number\": 2, \"work\": \"finished\"}, {\"number\": 3, \"work\": \"not_finished\"}, {\"number\": 4, \"work\": \"finished\"}, {\"number\": 5, \"work\": \"finished\"}, {\"number\": 6, \"work\": \"finished\"}, {\"number\": 7, \"work\": \"finished\"}, {\"number\": 8, \"work\": \"finished\"}, {\"number\": 9, \"work\": \"finished\"}, {\"number\": 10, \"work\": \"finished\"}, {\"number\": 11, \"work\": \"finished\"}, {\"number\": 12, \"work\": \"finished\"}, {\"number\": 13, \"work\": \"finished\"}, {\"number\": 14, \"work\": \"finished\"}, {\"number\": 15, \"work\": \"finished\"}, {\"number\": 16, \"work\": \"not_finished\"}, {\"number\": 17, \"work\": \"not_finished\"}, {\"number\": 18, \"work\": \"not_finished\"}, {\"number\": 19, \"work\": \"finished\"}]}",
+ "seconds": 1.542,
+ "input_tokens": 1216,
+ "output_tokens": 265
+}
