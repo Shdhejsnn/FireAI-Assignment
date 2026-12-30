@@ -143,3 +143,67 @@ the answer with the status. On 104,487 untouched rows this needed 10 requests fo
 - A name made only of words already in the texts, such as "Parks", would not stand out in l.
 - We planted one kind of mistake at a time. A missing column also switches off the checks that need it, until it is fixed.
 - About 1.5% of untouched rows are flagged, nearly all by g.
+
+<!-- page break -->
+
+## 5. Scale design: 50 million rows a day, 120 customers
+
+**The split stays the same: rules and statistics on every row, the LLM only on text used in a new way. What changes is where
+"normal" is stored, who approves it, and how alerts reach people.**
+
+```
+customer file -> stored untouched -> split by customer -> [RULES + STATISTICS] -> new text? -> [LLM] -> [RULE] -> alerts
+                                                            ^          ^                          ^                   |
+                                                      settings file  "normal" for            saved verdicts     hold / warn / log
+                                                      per customer   each customer           per customer           |
+                                                                       ^---------- people mark alerts right or wrong
+```
+
+### What the numbers say
+
+| At 50 million rows a day | Measured here | Per day |
+|---|---|---|
+| Rules and statistics | about 29,000 rows a second on a laptop | about 30 minutes of one laptop's work, about $0.10 |
+| LLM on every row | $104 per million rows | **about $5,200**, and about 58 days of waiting if requests ran one at a time |
+| LLM on new texts only, as built | $0.04 per million rows | **about $2**, and less later, because each text is judged once |
+| The same, if every row had its own text | $0.00007 per text | **about $3,600** |
+
+The last line is the real risk. New York repeats a few hundred standard texts. A customer whose staff type freely does not, so
+**the cost depends on how many different texts there are, not on how many rows.** Each customer therefore gets a daily LLM budget. Above it,
+a random sample is judged and the alert says so.
+
+### What we would change
+
+| Today | At scale | Why |
+|---|---|---|
+| One settings file, written by hand | One file per customer, kept in git. Statistics draft it from a month of data and the LLM suggests which column means what. **A person approves it** | 120 schemas by hand is too slow, and an unapproved guess would be wrong every day |
+| Column names in every check | Map each customer's columns to shared names first (`created`, `closed`, `place`) | One check then serves everyone. The checks already take their columns from settings |
+| "Normal" learned once from six months | Relearned weekly per customer, saved with a version. **Days with an open alert are left out** | Otherwise a fault becomes "normal", as happened with street lights (h) |
+| Only statistics watch blanks | Add a fixed limit per important column | Statistics go quiet about a fault that never ends |
+| pandas on one machine | The same checks as jobs, one per customer and batch. The largest customers move to a SQL engine | An average customer sends about 420,000 rows, which is easy. One with 20 million may not fit in memory |
+| Copies searched within a day | Keep a fingerprint of each row for 7 days | A file sent again tomorrow is missed today |
+| Texts judged one group at a time | Requests run side by side, and verdicts are saved **per customer** | Waiting for the LLM is over 90% of our run time. Text from one customer must never reach another |
+| Google's free tier | A paid contract that does not train on the data, or our own model | Customer text is private. The personal-data check still runs first |
+
+### Alerts people will read
+
+At today's rate of about 3 alerts per batch, 120 customers with one batch a day would mean **about 380 alerts a day**. That is too many, so:
+- **Hold** the batch for faults that break a dashboard: a missing column, a changed type or date format, or many copies.
+- **Warn** the data owner about the rest, and **log** single rows.
+- **One alert per cause.** DHS closed dates raised an alert on nearly every test day. That should be one open issue, not one alert a day.
+- **Right or wrong button.** The false-alarm rate per check and customer comes from real answers. A check that is often wrong
+  is moved to "log" until it is fixed.
+
+### How we know it still works
+
+1. **Plant mistakes every night** in a copy of each customer's data, using the same injector. If a check stops catching them, we hear before the customer does.
+2. **"Not checked" is not "fine".** If the LLM is down or over budget, *k* is reported as not checked. All other checks continue.
+3. **Every alert stores** the settings version, the "normal" version and the LLM's verdict, so it can be explained months later.
+4. **A new model or prompt** must score as well on the planted mistakes before it replaces the old one.
+
+### What we would not do
+- **Let the LLM read whole tables.** It missed a missing column in 2 of 5 samples, at about 2,500 times the price.
+- **Fix data automatically.** The checker flags and a person or the sender corrects, because a wrong fix is harder to find than a wrong value.
+
+**What would change our mind:** if most customers send free text, the LLM becomes the main cost, and a small model trained on its saved
+verdicts would be the next thing to test. None of this section is built except the settings file, the injector and the pipeline.

@@ -1,6 +1,6 @@
-pydantic
-pyyaml
-pytest
-pandas
-pyarrow
-scikit-learn
+pydantic==2.14.4
+pyyaml==6.0.5
+pytest==9.2.0
+pandas==3.1.2
+pyarrow==27.0.0
+scikit-learn==1.10.0
