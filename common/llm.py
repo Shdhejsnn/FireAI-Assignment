@@ -29,9 +29,11 @@ class Reply:
 def ask(job: str, instructions: str, message: str, answer_type: type[BaseModel], repeat: int = 0) -> Reply:
     """Ask Gemini one question. Use a different `repeat` number to ask it again."""
     job_settings = SETTINGS["gemini"][job]
+    if job_settings.get("hide_personal_data", True):
+        message = mask(message)
     request = {
         "systemInstruction": {"parts": [{"text": instructions}]},
-        "contents": [{"role": "user", "parts": [{"text": mask(message)}]}],
+        "contents": [{"role": "user", "parts": [{"text": message}]}],
         "generationConfig": {
             "responseMimeType": "application/json",
             "responseJsonSchema": answer_type.model_json_schema(),

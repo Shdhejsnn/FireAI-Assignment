@@ -69,3 +69,12 @@ statistics:                                  # used by detectors/statistical.py
   text: resolution_description
   status: [status, Closed]
   sure_status: 0.9                           # k: the text must point to the other status this strongly
+
+llm:                                         # used by detectors/llm.py
+  about: Complaints from residents of New York City to the 311 helpline. One row is one complaint.
+  normal_row: {unique_key: '56936498', created_date: '2023-03-02T23:59:15.000', closed_date: '2023-03-03T01:09:43.000',
+    agency: NYPD, complaint_type: Illegal Parking, descriptor: Commercial Overnight Parking,
+    location_type: Street/Sidewalk, incident_zip: '11235', incident_address: 2435 EAST   17 STREET, city: BROOKLYN,
+    borough: BROOKLYN, community_board: 15 BROOKLYN, status: Closed, resolution_description: The Police Department
+    responded to the complaint and took action to fix the condition., open_data_channel_type: MOBILE,
+    latitude: '40.59157606322829', longitude: '-73.95308782884183'}

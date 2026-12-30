@@ -6,6 +6,8 @@ gemini:                       # one entry per job, so each job can use a differe
   tax_query: {model: gemini-3.1-flash-lite, thinking: medium}
   compile_rules: {model: gemini-3.1-flash-lite, thinking: high}
   read_facts: {model: gemini-3.1-flash-lite, thinking: low}
+  # Finding personal data is this job, so it must see it. We send only public data and made-up people.
+  review_batch: {model: gemini-3.1-flash-lite, thinking: medium, hide_personal_data: false}
 
 prices_usd_per_million:       # paid-tier list prices, from Google's pricing page on 29 Dec 2026
   gemini-3.1-flash-lite: {input: 0.25, output: 1.50}

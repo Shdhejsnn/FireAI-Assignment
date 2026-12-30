@@ -76,3 +76,6 @@ Versions 2 and 3 ran at the same time and share the law-text edit. Reading the l
 - First tries that failed: near copies by place and time only (0% caught, neighbours drown them out) and a status model
   that ignored how often each text appears (under 10% at a usable setting).
 - AI's code used fork with threads, which can freeze. Caught by a test warning; now uses "spawn".
+- Gemini review, one May day (practice), 8 planted rows among 40: first prompt caught 0 of 8 for g and k. One rewrite
+  fixed g (8 of 8), not k (0 of 8). Prompt frozen after that, to avoid tuning until it looks good.
+- Its cost here was about $0.0045 for 40 rows, so about $110 per million rows, at about 4 seconds a request.
