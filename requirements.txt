@@ -1,3 +1,5 @@
 pydantic
 pyyaml
 pytest
+pandas
+pyarrow

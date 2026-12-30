@@ -1,0 +1,734 @@
+{
+ "rows": 3224723,
+ "different_resolution_texts": 793,
+ "blank_values": {
+  "location_type": 384030,
+  "city": 163865,
+  "incident_address": 123346,
+  "descriptor": 97868,
+  "closed_date": 59852,
+  "resolution_description": 57671,
+  "latitude": 48579,
+  "longitude": 48579,
+  "incident_zip": 38522
+ },
+ "busiest_days": {
+  "2023-09-29": 17962,
+  "2023-10-02": 13403,
+  "2023-10-03": 12599,
+  "2023-10-04": 11832,
+  "2023-10-05": 11787
+ },
+ "problems": {
+  "closed_before_created": {
+   "rows": 4313,
+   "percent": 0.134,
+   "by_month": [
+    601,
+    826,
+    618,
+    947,
+    184,
+    100,
+    88,
+    67,
+    158,
+    397,
+    232,
+    95
+   ],
+   "top_agencies": {
+    "DOT": 3837,
+    "HPD": 319,
+    "NYPD": 104
+   },
+   "top_types": {
+    "Street Light Condition": 3802,
+    "Heat/Hot Water": 184,
+    "Paint/Plaster": 45
+   },
+   "worst_days": {
+    "2023-04-10": 151,
+    "2023-02-27": 134,
+    "2023-04-25": 126
+   },
+   "example": {
+    "unique_key": "56427609",
+    "agency": "DOT",
+    "complaint_type": "Street Light Condition",
+    "descriptor": "Street Light Out",
+    "created_date": "2023-01-03T13:56:00.000",
+    "closed_date": "2022-12-29T13:56:00.000",
+    "status": "Pending",
+    "incident_zip": "11211",
+    "borough": "BROOKLYN",
+    "resolution_description": "Service Request status for this request is available on the Department of Transportation's website. Please click the \"Learn More\" link below."
+   }
+  },
+  "closed_the_same_second": {
+   "rows": 62611,
+   "percent": 1.942,
+   "by_month": [
+    5951,
+    5479,
+    6661,
+    5944,
+    5301,
+    4849,
+    7378,
+    5520,
+    4588,
+    4365,
+    3253,
+    3322
+   ],
+   "top_agencies": {
+    "DOHMH": 30942,
+    "DOB": 12651,
+    "DOT": 12324
+   },
+   "top_types": {
+    "Rodent": 25835,
+    "Street Light Condition": 7580,
+    "General Construction/Plumbing": 6197
+   },
+   "worst_days": {
+    "2023-07-28": 766,
+    "2023-07-27": 630,
+    "2023-07-29": 609
+   },
+   "example": {
+    "unique_key": "56414817",
+    "agency": "DOHMH",
+    "complaint_type": "Rodent",
+    "descriptor": "Rat Sighting",
+    "created_date": "2023-01-01T23:48:47.000",
+    "closed_date": "2023-01-01T23:48:47.000",
+    "status": "Closed",
+    "incident_zip": "11208",
+    "borough": "BROOKLYN",
+    "resolution_description": "The Department of Health and Mental Hygiene inspected the property you reported and did not find any violations at the time of the inspection. The property passed inspection."
+   }
+  },
+  "closed_without_a_date": {
+   "rows": 20251,
+   "percent": 0.628,
+   "by_month": [
+    0,
+    1,
+    2,
+    3,
+    0,
+    248,
+    3627,
+    4079,
+    3693,
+    3634,
+    3061,
+    1903
+   ],
+   "top_agencies": {
+    "DHS": 20137,
+    "DOT": 103,
+    "DSNY": 11
+   },
+   "top_types": {
+    "Homeless Person Assistance": 20137,
+    "Street Condition": 103,
+    "Graffiti": 8
+   },
+   "worst_days": {
+    "2023-10-30": 211,
+    "2023-08-29": 181,
+    "2023-08-23": 176
+   },
+   "example": {
+    "unique_key": "56686328",
+    "agency": "DSNY",
+    "complaint_type": "Graffiti",
+    "descriptor": "Graffiti",
+    "created_date": "2023-02-01T14:12:01.000",
+    "closed_date": null,
+    "status": "Closed",
+    "incident_zip": "11217",
+    "borough": "BROOKLYN",
+    "resolution_description": "The property owner is aware of the graffiti and ordered it not to be removed."
+   }
+  },
+  "date_but_not_closed": {
+   "rows": 6876,
+   "percent": 0.213,
+   "by_month": [
+    818,
+    956,
+    826,
+    1143,
+    455,
+    373,
+    503,
+    403,
+    421,
+    450,
+    322,
+    206
+   ],
+   "top_agencies": {
+    "DOT": 3935,
+    "DOB": 1482,
+    "DSNY": 1312
+   },
+   "top_types": {
+    "Street Light Condition": 3807,
+    "General Construction/Plumbing": 763,
+    "Missed Collection": 600
+   },
+   "worst_days": {
+    "2023-04-10": 156,
+    "2023-02-27": 142,
+    "2023-04-25": 137
+   },
+   "example": {
+    "unique_key": "56503858",
+    "agency": "DOHMH",
+    "complaint_type": "Asbestos",
+    "descriptor": null,
+    "created_date": "2023-01-02T19:38:28.000",
+    "closed_date": "2023-01-04T15:30:00.000",
+    "status": "Assigned",
+    "incident_zip": "10463",
+    "borough": "BRONX",
+    "resolution_description": "An inspection of the property you reported was attempted but the inspector could not gain access. The Health Department will make one additional attempt to access the property within the next two weeks. Please call back or or go online to nyc.gov/311 in 21 days for final status of this complaint."
+   }
+  },
+  "exact_copy_except_key": {
+   "rows": 20171,
+   "percent": 0.626,
+   "by_month": [
+    1762,
+    1762,
+    1655,
+    1368,
+    1361,
+    1366,
+    1586,
+    1683,
+    1628,
+    2061,
+    2037,
+    1902
+   ],
+   "top_agencies": {
+    "HPD": 18239,
+    "DEP": 1108,
+    "DOT": 590
+   },
+   "top_types": {
+    "UNSANITARY CONDITION": 8435,
+    "PAINT/PLASTER": 2791,
+    "PLUMBING": 1921
+   },
+   "worst_days": {
+    "2023-10-19": 120,
+    "2023-10-27": 115,
+    "2023-09-29": 110
+   },
+   "example": {
+    "unique_key": "56415876",
+    "agency": "HPD",
+    "complaint_type": "PAINT/PLASTER",
+    "descriptor": "CEILING",
+    "created_date": "2023-01-01T21:02:21.000",
+    "closed_date": "2023-01-18T14:14:54.000",
+    "status": "Closed",
+    "incident_zip": "10468",
+    "borough": "BRONX",
+    "resolution_description": "The Department of Housing Preservation and Development inspected the following conditions. No violations were issued. The complaint has been closed."
+   }
+  },
+  "near_copy_within_5_minutes": {
+   "rows": 113229,
+   "percent": 3.511,
+   "by_month": [
+    7246,
+    8894,
+    8577,
+    9125,
+    10362,
+    9144,
+    8891,
+    9195,
+    8609,
+    9412,
+    11356,
+    12418
+   ],
+   "top_agencies": {
+    "NYPD": 69665,
+    "HPD": 17444,
+    "EDC": 9590
+   },
+   "top_types": {
+    "Illegal Parking": 18130,
+    "Noise - Residential": 16064,
+    "HEAT/HOT WATER": 10099
+   },
+   "worst_days": {
+    "2023-05-06": 755,
+    "2023-05-29": 736,
+    "2023-02-15": 731
+   },
+   "example": {
+    "unique_key": "56418649",
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Blocked Hydrant",
+    "created_date": "2023-01-01T23:59:03.000",
+    "closed_date": "2023-01-02T01:57:54.000",
+    "status": "Closed",
+    "incident_zip": "11368",
+    "borough": "QUEENS",
+    "resolution_description": "The Police Department responded to the complaint and took action to fix the condition."
+   }
+  },
+  "zip_in_another_borough": {
+   "rows": 1614,
+   "percent": 0.05,
+   "by_month": [
+    106,
+    162,
+    104,
+    55,
+    61,
+    73,
+    130,
+    258,
+    117,
+    167,
+    194,
+    187
+   ],
+   "top_agencies": {
+    "HPD": 1247,
+    "NYPD": 179,
+    "DPR": 49
+   },
+   "top_types": {
+    "HEAT/HOT WATER": 328,
+    "UNSANITARY CONDITION": 207,
+    "PAINT/PLASTER": 158
+   },
+   "worst_days": {
+    "2023-08-11": 79,
+    "2023-08-15": 32,
+    "2023-08-09": 26
+   },
+   "example": {
+    "unique_key": "56413505",
+    "agency": "NYPD",
+    "complaint_type": "Illegal Parking",
+    "descriptor": "Posted Parking Sign Violation",
+    "created_date": "2023-01-01T21:49:21.000",
+    "closed_date": "2023-01-01T23:10:10.000",
+    "status": "Closed",
+    "incident_zip": "10463",
+    "borough": "MANHATTAN",
+    "resolution_description": "The Police Department responded and upon arrival those responsible for the condition were gone."
+   }
+  },
+  "zip_not_five_digits": {
+   "rows": 1,
+   "percent": 0.0,
+   "by_month": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "top_agencies": {
+    "DCWP": 1
+   },
+   "top_types": {
+    "Consumer Complaint": 1
+   },
+   "worst_days": {
+    "2023-03-15": 1
+   },
+   "example": {
+    "unique_key": "57046995",
+    "agency": "DCWP",
+    "complaint_type": "Consumer Complaint",
+    "descriptor": "Debt Collection Agency",
+    "created_date": "2023-03-15T11:21:44.000",
+    "closed_date": "2023-03-16T10:35:52.000",
+    "status": "Closed",
+    "incident_zip": "na",
+    "borough": "Unspecified",
+    "resolution_description": "The Department of Consumer Affairs has already mailed you a complaint form. In order for DCA to be able to help, you must complete that form and return it to DCA along with requested documentation. DCA will contact you approximately 30 days after receiving your complete complaint which we must forward to the reported business for its response. If you do not receive the complaint form within 15 days from the date of your initial request, please call 311 back."
+   }
+  },
+  "borough_unspecified": {
+   "rows": 5994,
+   "percent": 0.186,
+   "by_month": [
+    632,
+    253,
+    230,
+    373,
+    442,
+    240,
+    225,
+    239,
+    2736,
+    258,
+    168,
+    198
+   ],
+   "top_agencies": {
+    "NYPD": 2409,
+    "DOT": 1433,
+    "DSNY": 748
+   },
+   "top_types": {
+    "Illegal Parking": 1117,
+    "Ferry Inquiry": 370,
+    "Blocked Driveway": 361
+   },
+   "worst_days": {
+    "2023-09-15": 2428,
+    "2023-01-02": 112,
+    "2023-04-05": 110
+   },
+   "example": {
+    "unique_key": "56416657",
+    "agency": "DOT",
+    "complaint_type": "Ferry Complaint",
+    "descriptor": "General Complaint",
+    "created_date": "2023-01-01T19:57:53.000",
+    "closed_date": "2023-01-04T16:27:14.000",
+    "status": "Closed",
+    "incident_zip": null,
+    "borough": "Unspecified",
+    "resolution_description": "The Department of Transportation contacted the customer and resolved the service request or provided the information requested."
+   }
+  },
+  "no_location": {
+   "rows": 48579,
+   "percent": 1.506,
+   "by_month": [
+    4357,
+    3801,
+    4409,
+    3920,
+    4578,
+    4353,
+    4429,
+    4087,
+    4466,
+    3789,
+    3231,
+    3159
+   ],
+   "top_agencies": {
+    "DOT": 26635,
+    "NYPD": 9614,
+    "DSNY": 7535
+   },
+   "top_types": {
+    "Street Condition": 17267,
+    "Derelict Vehicles": 4385,
+    "Illegal Parking": 3277
+   },
+   "worst_days": {
+    "2023-09-15": 711,
+    "2023-04-30": 361,
+    "2023-05-01": 228
+   },
+   "example": {
+    "unique_key": "56414910",
+    "agency": "NYPD",
+    "complaint_type": "Illegal Fireworks",
+    "descriptor": null,
+    "created_date": "2023-01-01T23:53:13.000",
+    "closed_date": "2023-01-02T01:06:20.000",
+    "status": "Closed",
+    "incident_zip": null,
+    "borough": "BROOKLYN",
+    "resolution_description": "The Police Department responded to the complaint and with the information available observed no evidence of the violation at that time."
+   }
+  },
+  "closed_but_text_says_still_open": {
+   "rows": 69289,
+   "percent": 2.149,
+   "by_month": [
+    8925,
+    9457,
+    8151,
+    4360,
+    2287,
+    1234,
+    1565,
+    1247,
+    1593,
+    5907,
+    14888,
+    9675
+   ],
+   "top_agencies": {
+    "HPD": 69289
+   },
+   "top_types": {
+    "HEAT/HOT WATER": 61408,
+    "GENERAL": 2956,
+    "PLUMBING": 2128
+   },
+   "worst_days": {
+    "2023-02-04": 1478,
+    "2023-11-02": 908,
+    "2023-11-28": 876
+   },
+   "example": {
+    "unique_key": "56416535",
+    "agency": "HPD",
+    "complaint_type": "HEAT/HOT WATER",
+    "descriptor": "APARTMENT ONLY",
+    "created_date": "2023-01-01T23:51:26.000",
+    "closed_date": "2023-01-03T19:25:04.000",
+    "status": "Closed",
+    "incident_zip": "10032",
+    "borough": "MANHATTAN",
+    "resolution_description": "The complaint you filed is a duplicate of a condition already reported by another tenant for a building-wide condition. The original complaint is still open. HPD may attempt to contact you to verify the correction of the condition or may conduct an inspection of your unit if the original complainant is not available for verification."
+   }
+  },
+  "open_but_text_says_repaired_or_closed": {
+   "rows": 423,
+   "percent": 0.013,
+   "by_month": [
+    28,
+    91,
+    46,
+    14,
+    20,
+    33,
+    12,
+    15,
+    20,
+    22,
+    51,
+    71
+   ],
+   "top_agencies": {
+    "DOT": 401,
+    "DSNY": 12,
+    "HPD": 5
+   },
+   "top_types": {
+    "Street Condition": 401,
+    "Commercial Disposal Complaint": 10,
+    "HEAT/HOT WATER": 4
+   },
+   "worst_days": {
+    "2023-12-05": 18,
+    "2023-02-01": 13,
+    "2023-02-09": 9
+   },
+   "example": {
+    "unique_key": "56434801",
+    "agency": "DOT",
+    "complaint_type": "Street Condition",
+    "descriptor": "Wear & Tear",
+    "created_date": "2023-01-01T18:42:52.000",
+    "closed_date": null,
+    "status": "Pending",
+    "incident_zip": "10128",
+    "borough": "MANHATTAN",
+    "resolution_description": "The Department of Transportation inspected this complaint and repaired the problem."
+   }
+  },
+  "closed_without_a_resolution": {
+   "rows": 33532,
+   "percent": 1.04,
+   "by_month": [
+    294,
+    512,
+    376,
+    598,
+    1943,
+    1914,
+    2221,
+    2779,
+    8815,
+    9852,
+    2145,
+    2083
+   ],
+   "top_agencies": {
+    "DSNY": 18191,
+    "HPD": 10698,
+    "DEP": 3571
+   },
+   "top_types": {
+    "Vendor Enforcement": 13053,
+    "Graffiti": 4977,
+    "Sewer Maintenance": 2771
+   },
+   "worst_days": {
+    "2023-09-29": 4912,
+    "2023-10-02": 2041,
+    "2023-10-03": 1798
+   },
+   "example": {
+    "unique_key": "56412534",
+    "agency": "DSNY",
+    "complaint_type": "Graffiti",
+    "descriptor": "Graffiti",
+    "created_date": "2023-01-01T18:15:08.000",
+    "closed_date": "2024-01-11T14:03:33.000",
+    "status": "Closed",
+    "incident_zip": "11221",
+    "borough": "BROOKLYN",
+    "resolution_description": null
+   }
+  },
+  "garbled_characters": {
+   "rows": 136147,
+   "percent": 4.222,
+   "by_month": [
+    11894,
+    9986,
+    14692,
+    14908,
+    14297,
+    10616,
+    10036,
+    12052,
+    9221,
+    9858,
+    8806,
+    9781
+   ],
+   "top_agencies": {
+    "DOT": 65113,
+    "EDC": 44193,
+    "DSNY": 12294
+   },
+   "top_types": {
+    "Noise - Helicopter": 44193,
+    "Traffic Signal Condition": 34034,
+    "Street Light Condition": 31003
+   },
+   "worst_days": {
+    "2023-05-01": 882,
+    "2023-12-18": 805,
+    "2023-04-06": 773
+   },
+   "example": {
+    "unique_key": "56418724",
+    "agency": "DOT",
+    "complaint_type": "Traffic Signal Condition",
+    "descriptor": "Controller",
+    "created_date": "2023-01-01T23:33:00.000",
+    "closed_date": "2023-01-02T01:45:00.000",
+    "status": "Closed",
+    "incident_zip": "11368",
+    "borough": "QUEENS",
+    "resolution_description": "Service Request status for this request is available on the Department of Transportationâs website. Please click the âLearn Moreâ link below."
+   }
+  },
+  "phone_or_email_in_text": {
+   "rows": 109223,
+   "percent": 3.387,
+   "by_month": [
+    7733,
+    6879,
+    7829,
+    7636,
+    9651,
+    9194,
+    11386,
+    10463,
+    10539,
+    10157,
+    8824,
+    8932
+   ],
+   "top_agencies": {
+    "DEP": 56654,
+    "DOB": 30038,
+    "DSNY": 6780
+   },
+   "top_types": {
+    "Noise": 27667,
+    "Sewer": 12357,
+    "Water System": 11821
+   },
+   "worst_days": {
+    "2023-09-29": 757,
+    "2023-05-01": 585,
+    "2023-07-18": 540
+   },
+   "example": {
+    "unique_key": "56416293",
+    "agency": "DOT",
+    "complaint_type": "Sidewalk Condition",
+    "descriptor": "Dumpster - Construction Waste",
+    "created_date": "2023-01-01T23:38:40.000",
+    "closed_date": "2023-01-06T10:18:10.000",
+    "status": "Closed",
+    "incident_zip": "10456",
+    "borough": "BRONX",
+    "resolution_description": "The Department of Transportation inspected the location for the condition you reported and could not find the problem. It you would like to pursue the complaint, please call 311 or (212) 639-9675 with additional information."
+   }
+  },
+  "type_spelled_two_ways": {
+   "rows": 13612,
+   "percent": 0.422,
+   "by_month": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    23,
+    5152,
+    8437,
+    0,
+    0
+   ],
+   "top_agencies": {
+    "HPD": 13612
+   },
+   "top_types": {
+    "Water Leak": 3077,
+    "Paint/Plaster": 2187,
+    "Heat/Hot Water": 1814
+   },
+   "worst_days": {
+    "2023-09-29": 3637,
+    "2023-10-02": 2078,
+    "2023-10-03": 1802
+   },
+   "example": {
+    "unique_key": "59458891",
+    "agency": "HPD",
+    "complaint_type": "Paint/Plaster",
+    "descriptor": "Wall",
+    "created_date": "2023-08-10T16:15:14.000",
+    "closed_date": "2023-09-18T00:00:00.000",
+    "status": "Closed",
+    "incident_zip": "10037",
+    "borough": "MANHATTAN",
+    "resolution_description": null
+   }
+  }
+ }
+}

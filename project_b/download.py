@@ -10,6 +10,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 
+from project_b.data import pack_months
+
 URL = "https://data.cityofnewyork.us/resource/erm2-nwe9.csv"
 OUT = Path(__file__).parent.parent / "data" / "raw"
 COLUMNS = [
@@ -62,6 +64,7 @@ def main():
     with ThreadPoolExecutor(WORKERS) as pool:
         for message in pool.map(save_day, days):
             print(message, flush=True)
+    pack_months()
     print(f"{len(list(OUT.glob('*.csv.gz')))} of {len(days)} days saved")
 
 
