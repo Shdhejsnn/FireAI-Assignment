@@ -85,3 +85,4 @@ Versions 2 and 3 ran at the same time and share the law-text edit. Reading the l
 - Daily limit of 500 Gemini requests reached on 30 Dec at about 10 am. 13 of 24 untouched samples used until it resets.
 - k went from about 50% (each method alone) to 98.5% on unseen sentences: statistics skip normal text and status pairs,
   Gemini judges the rest, a rule compares. Before the statistics step, 1 to 2% of ordinary rows were flagged.
+- The pipeline was first tested on the same 12 days that chose its parts. Retested on 12 other days: 99.4% (was 99.2%).

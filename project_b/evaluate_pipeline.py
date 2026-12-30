@@ -1,4 +1,4 @@
-"""Test the final pipeline from end to end on the unseen months. Writes results/project_b_pipeline.json."""
+"""Test the final pipeline on 12 days that were not used to choose the winners. Writes results/project_b_pipeline.json."""
 import json
 import time
 from collections import Counter
@@ -14,7 +14,7 @@ SHOWN = ["problem", "planted_rows", "caught", "detection_percent", "batches", "b
 
 
 def main() -> None:
-    days = [read_day(day) for day in OPTIONS["days"]]
+    days = [read_day(day) for day in OPTIONS["pipeline_days"]]
     pipeline = Pipeline(load_schema("nyc311"))
 
     started = time.perf_counter()

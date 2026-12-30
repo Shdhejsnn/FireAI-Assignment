@@ -113,23 +113,26 @@ batch -> [RULES]      b c d e h i j   every row
 | d | Latitude and longitude swapped | Rules | 100% | 0 | 100%, no false alarms |
 | e | Exact copies | Rules | 100% | 0 | 100%, no false alarms |
 | f | Near copies | Statistics | 95.8% | 0 | Rules catch 4 points more but flag 4% of ordinary rows |
-| g | Sudden blanks in one agency | Statistics | 100% | 2.9% | Knows what is normal for each agency |
-| h | Closed before created | Rules | 100% | 0.098% | 100%; statistics accepted some impossible dates as normal |
-| i | ZIP against borough | Rules | 99.2% | 0.001% | Ties within a point, simpler to explain |
-| j | Type against descriptor | Rules | 97.1% | 0.001% | Same score, fewer flags |
-| k | Status against text | Statistics, then Gemini, then a rule | 98.5% | 0.014% | No single method passed 56% |
-| l | Personal data in text | Statistics | 100% | 0.015% | 100%, against 98% for Gemini and 60% for rules |
+| g | Sudden blanks in one agency | Statistics | 100% | 1.4% | Knows what is normal for each agency |
+| h | Closed before created | Rules | 100% | 0.026% | 100%; statistics accepted some impossible dates as normal |
+| i | ZIP against borough | Rules | 99.0% | 0.001% | Ties within a point, simpler to explain |
+| j | Type against descriptor | Rules | 99.6% | 0.001% | Same score, fewer flags |
+| k | Status against text | Statistics, then Gemini, then a rule | 97.9% | 0.016% | No single method passed 56% |
+| l | Personal data in text | Statistics | 100% | 0.012% | 100%, against 98% for Gemini and 60% for rules |
 
-| End to end, on the 12 unseen days | Pipeline | Gemini alone |
+| End to end | Pipeline | Gemini alone |
 |---|---|---|
-| Average caught over the 12 problems | **99.2%** | 70% |
+| Average caught over the 12 problems | **99.4%** | 70% |
 | Cost per million rows | **$0.04** | $104 |
-| Alerts on an ordinary day | 3.5 | not measured on full days |
-| Rows per second | about 30,000, or 2,900 while waiting for Gemini | about 10 per request |
+| Alerts on an ordinary day | 3.2 | not measured on full days |
+| Rows per second | about 29,000, or 2,500 while waiting for Gemini | about 10 per request |
+
+The winners were chosen from section 3, so the pipeline was tested on **12 other days** from July to December. The planted
+sentences for k and l are the same ones as in section 3. "Gemini alone" is the average from section 3.
 
 **How k works.** A text and a status that often appeared together in January to June are normal practice, so nothing is sent.
 For a new combination, Gemini answers one small question: is the work finished, not finished, or unclear? A rule compares
-the answer with the status. On 115,462 untouched rows this needed 12 requests for 58 texts, 0.4 US cents in total.
+the answer with the status. On 104,487 untouched rows this needed 10 requests for 58 texts, 0.4 US cents in total.
 
 **Personal data is not sent to Gemini.** The check for l runs first, and rows it flags are held back.
 
@@ -139,4 +142,4 @@ the answer with the status. On 115,462 untouched rows this needed 12 requests fo
   city writes it every day. A person should read the list of normal combinations once.
 - A name made only of words already in the texts, such as "Parks", would not stand out in l.
 - We planted one kind of mistake at a time. A missing column also switches off the checks that need it, until it is fixed.
-- 3% of untouched rows are flagged. Nearly all are the real gaps at DHS and HPD described in section 3.
+- About 1.5% of untouched rows are flagged, nearly all by g.
