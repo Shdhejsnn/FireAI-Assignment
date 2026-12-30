@@ -19,7 +19,7 @@ from project_b.detectors.base import Alert
 class Normal:
     """What the reference months look like."""
     shapes: dict            # column -> how often each shape appears
-    values: dict            # column -> its known values
+    values: dict            # column -> its known values (not for shape columns)
     numbers: pd.DataFrame   # column -> mean and std
     blanks: pd.DataFrame    # (agency, column) -> mean and std of the daily blank share
     near: pd.Series         # mean and std of the daily share of near copies
@@ -48,7 +48,8 @@ def learn(schema: dict) -> Normal:
     return Normal(
         shapes={column: share(sum((month["shapes"][column] for month in months), Counter()))
                 for column in options["shape_columns"]},
-        values={column: set().union(*(month["values"][column] for month in months)) for column in schema["columns"]},
+        values={column: set().union(*(month["values"][column] for month in months))
+                for column in schema["columns"] if column not in options["shape_columns"]},
         numbers=numbers.agg(["mean", "std"]).T,
         blanks=join("blanks").groupby(level=[0, 1]).agg(["mean", "std"]).fillna(0),
         near=near.agg(["mean", "std"]),
@@ -63,7 +64,8 @@ def summarise(month: int, schema: dict) -> dict:
     day = d[options["dates"][0]].str[:10]
     result = {"shapes": {column: Counter(shape(d[column].dropna()).value_counts().to_dict())
                          for column in options["shape_columns"]},
-              "values": {column: set(d[column].dropna().unique()) for column in d},
+              "values": {column: set(d[column].dropna().unique()) for column in d
+                         if column not in options["shape_columns"]},
               "numbers": d[options["number_columns"]].astype(float),
               "blanks": blank_shares(d, options, day),
               "near": near_copies(d, options).groupby(day).mean(),
@@ -226,7 +228,7 @@ def rare_pairs(d, schema, normal):
             continue
         common = normal.pairs[problem]
         chance = pd.Series(common.reindex(pd.MultiIndex.from_frame(d[[first, second]])).fillna(0).to_numpy(), d.index)
-        known = d[first].isin(normal.values[first]) & d[second].isin(normal.values[second])
+        known = d[first].isin(common.index.unique(0)) & d[second].isin(common.index.unique(1))
         bad = known & (chance < options["rare_pair"])
         example = " with ".join(d.loc[bad, [first, second]].iloc[0]) if bad.any() else ""
         alerts += alert(problem, [first, second], bad, f"{first} and {second} almost never go together: {example}",

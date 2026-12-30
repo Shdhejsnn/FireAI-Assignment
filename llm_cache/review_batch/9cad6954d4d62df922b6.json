@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"status\"\n      ],\n      \"rows\": [\n        413,\n        723,\n        1221,\n        2273,\n        3236,\n        3661,\n        5190,\n        5901,\n        7208,\n        7439\n      ],\n      \"message\": \"The status column is blank for HPD agency entries.\",\n      \"expected\": \"The status column should indicate if the complaint is Closed, Open, or Pending.\",\n      \"fix\": \"Ensure all HPD complaints are assigned a status upon closure or assignment.\"\n    }\n  ]\n}",
+ "seconds": 2.962,
+ "input_tokens": 7761,
+ "output_tokens": 1212
+}

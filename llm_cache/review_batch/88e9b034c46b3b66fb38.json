@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"f\",\n      \"columns\": [\"unique_key\", \"created_date\", \"incident_address\"],\n      \"rows\": [126, 7927, 979, 3828, 1500, 8347, 4493, 6561, 4817, 5432, 5584, 8675, 5970, 7799, 6141, 8358, 3245, 7584, 2038, 8420],\n      \"message\": \"Several rows are near copies of one another, with slight variations in unique_key, created_date, or typos in the incident_address.\",\n      \"expected\": \"Each complaint should be a unique submission with distinct content.\",\n      \"fix\": \"Review the duplicate submissions and consolidate or remove redundant entries.\"\n    }\n  ]\n}",
+ "seconds": 4.173,
+ "input_tokens": 7366,
+ "output_tokens": 1974
+}

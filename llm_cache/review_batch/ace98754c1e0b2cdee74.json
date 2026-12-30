@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"b\",\n      \"columns\": [\n        \"incident_zip\"\n      ],\n      \"rows\": [\n        339,\n        1404,\n        2427,\n        3037,\n        4614,\n        4988,\n        7361,\n        8026,\n        9258,\n        9273\n      ],\n      \"message\": \"The incident_zip column contains floating point numbers instead of string values.\",\n      \"expected\": \"ZIP codes should be formatted as strings (e.g., '11379').\",\n      \"fix\": \"Convert the incident_zip column to a string format to prevent loss of leading zeros or decimal representation.\"\n    }\n  ]\n}",
+ "seconds": 4.362,
+ "input_tokens": 6058,
+ "output_tokens": 1640
+}

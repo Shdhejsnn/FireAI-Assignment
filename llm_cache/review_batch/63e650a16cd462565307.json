@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"latitude\",\n        \"longitude\"\n      ],\n      \"rows\": [\n        3884\n      ],\n      \"message\": \"Latitude and longitude are blank for row 3884.\",\n      \"expected\": \"Latitude and longitude should contain coordinate values.\",\n      \"fix\": \"Populate the missing coordinate data for the incident location.\"\n    },\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"closed_date\"\n      ],\n      \"rows\": [\n        6592\n      ],\n      \"message\": \"Closed_date is blank while status is 'Closed' in row 6592.\",\n      \"expected\": \"Closed_date should be populated when status is 'Closed'.\",\n      \"fix\": \"Provide the date the complaint was closed.\"\n    }\n  ]\n}",
+ "seconds": 4.462,
+ "input_tokens": 7416,
+ "output_tokens": 1966
+}

@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"k\",\n      \"columns\": [\n        \"status\",\n        \"resolution_description\"\n      ],\n      \"rows\": [\n        3771\n      ],\n      \"message\": \"The status is 'Closed' but the resolution description states that the work has not been completed and may take up to a year.\",\n      \"expected\": \"The status should be 'Open' or 'Pending' if the work is not yet performed.\",\n      \"fix\": \"Change the status to 'Open' or 'In Progress' to accurately reflect that the work is scheduled for the future.\"\n    }\n  ]\n}",
+ "seconds": 4.861,
+ "input_tokens": 7918,
+ "output_tokens": 1746
+}

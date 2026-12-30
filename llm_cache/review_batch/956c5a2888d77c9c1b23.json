@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"descriptor\"\n      ],\n      \"rows\": [\n        2439,\n        7059\n      ],\n      \"message\": \"The descriptor column is blank for multiple NYPD complaints.\",\n      \"expected\": \"A specific description of the complaint should be provided.\",\n      \"fix\": \"Ensure that the descriptor field is populated for all NYPD complaints.\"\n    }\n  ]\n}",
+ "seconds": 3.583,
+ "input_tokens": 7358,
+ "output_tokens": 1035
+}

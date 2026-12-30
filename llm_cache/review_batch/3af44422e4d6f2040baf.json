@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"j\",\n      \"columns\": [\n        \"complaint_type\",\n        \"descriptor\"\n      ],\n      \"rows\": [\n        604,\n        7661,\n        8042,\n        4031\n      ],\n      \"message\": \"The descriptor does not match the complaint type (e.g., 'WALL' for a noise complaint or 'Hydrant Leaking' for illegal parking).\",\n      \"expected\": \"A descriptor relevant to the specific complaint category.\",\n      \"fix\": \"Verify the correct descriptor mapping for the incident type.\"\n    },\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_address\"\n      ],\n      \"rows\": [\n        4459,\n        7935,\n        8272\n      ],\n      \"message\": \"Required location fields are missing for NYPD complaints.\",\n      \"expected\": \"Full incident address or cross streets must be provided.\",\n      \"fix\": \"Ensure all location fields are populated for agency submissions.\"\n    }\n  ]\n}",
+ "seconds": 2.683,
+ "input_tokens": 7453,
+ "output_tokens": 947
+}

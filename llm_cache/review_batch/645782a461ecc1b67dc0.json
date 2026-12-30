@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\": [{\"problem\": \"e\", \"columns\": [\"unique_key\", \"created_date\", \"closed_date\", \"agency\", \"complaint_type\", \"descriptor\", \"location_type\", \"incident_zip\", \"incident_address\", \"city\", \"borough\", \"community_board\", \"status\", \"resolution_description\", \"open_data_channel_type\", \"latitude\", \"longitude\"], \"rows\": [940, 6999, 1563, 8689, 2019, 4293, 3164, 7826, 3364, 7915, 4609, 4907, 5326, 7103, 5426, 8247, 5717, 7485, 5991, 8492], \"message\": \"Duplicate rows found for multiple unique keys.\", \"expected\": \"Each unique_key should appear only once in the dataset.\", \"fix\": \"Remove the duplicate rows from the dataset.\"}]}",
+ "seconds": 5.68,
+ "input_tokens": 7697,
+ "output_tokens": 1940
+}

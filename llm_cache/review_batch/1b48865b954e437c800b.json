@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"h\",\n      \"columns\": [\n        \"created_date\",\n        \"closed_date\"\n      ],\n      \"rows\": [\n        202,\n        1170,\n        2300,\n        2766,\n        3949,\n        4273,\n        6842,\n        7674,\n        8721,\n        8869\n      ],\n      \"message\": \"The closed_date is earlier than the created_date in these rows.\",\n      \"expected\": \"The closed_date must be later than or equal to the created_date.\",\n      \"fix\": \"Investigate the system clock or manual entry errors for these records.\"\n    },\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_zip\"\n      ],\n      \"rows\": [\n        3949\n      ],\n      \"message\": \"The incident_zip column is blank for DOB.\",\n      \"expected\": \"The incident_zip should be populated with the valid 5-digit ZIP code.\",\n      \"fix\": \"Populate the missing ZIP code based on the incident_address.\"\n    }\n  ]\n}",
+ "seconds": 3.249,
+ "input_tokens": 8182,
+ "output_tokens": 1328
+}

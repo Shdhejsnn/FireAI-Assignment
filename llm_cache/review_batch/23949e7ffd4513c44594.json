@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\": [{\"problem\": \"b\", \"columns\": [\"created_date\"], \"rows\": [515, 691, 771, 1140, 1189, 1516, 1774, 2594, 2880, 3152, 3485, 3668, 3878, 3961, 4065, 4369, 4455, 4633, 4893, 5030, 5194, 5199, 5688, 6020, 6206, 6251, 6727, 7531, 7651, 7688, 7929, 7932, 8037, 8055, 8057, 8227, 8270, 8294, 8344, 8397], \"message\": \"The created_date column contains unix timestamps instead of ISO 8601 date strings.\", \"expected\": \"2023-09-03T23:32:09.000\", \"fix\": \"Convert all epoch timestamps to ISO 8601 format.\"}, {\"problem\": \"h\", \"columns\": [\"created_date\", \"closed_date\"], \"rows\": [515], \"message\": \"The complaint was closed before it was created.\", \"expected\": \"A closed_date occurring after the created_date.\", \"fix\": \"Verify the timestamp data source for processing errors.\"}]}",
+ "seconds": 4.935,
+ "input_tokens": 6770,
+ "output_tokens": 1482
+}

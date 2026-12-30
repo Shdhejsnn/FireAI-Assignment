@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_zip\"\n      ],\n      \"rows\": [\n        7330,\n        7961\n      ],\n      \"message\": \"The incident_zip column is blank for agency DEP.\",\n      \"expected\": \"A valid 5-digit ZIP code.\",\n      \"fix\": \"Populate the missing incident_zip values based on the reported address.\"\n    },\n    {\n      \"problem\": \"j\",\n      \"columns\": [\n        \"complaint_type\",\n        \"descriptor\"\n      ],\n      \"rows\": [\n        8119\n      ],\n      \"message\": \"The descriptor 'Rat Sighting' does not fit the PLUMBING complaint type.\",\n      \"expected\": \"A descriptor related to plumbing issues, such as 'Leaking pipe' or 'No water'.\",\n      \"fix\": \"Correct the descriptor to align with the complaint type.\"\n    }\n  ]\n}",
+ "seconds": 2.68,
+ "input_tokens": 7730,
+ "output_tokens": 818
+}

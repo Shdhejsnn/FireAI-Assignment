@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"e\",\n      \"columns\": [\n        \"unique_key\"\n      ],\n      \"rows\": [\n        3758,\n        3774,\n        4082,\n        4496,\n        4324,\n        6632,\n        7641,\n        9111,\n        3294,\n        7802,\n        3475,\n        7812,\n        1350,\n        5321,\n        2693,\n        5005,\n        3310,\n        6121\n      ],\n      \"message\": \"The batch contains exact duplicate rows sharing the same unique_key.\",\n      \"expected\": \"Each unique_key should appear only once in the dataset.\",\n      \"fix\": \"Remove the redundant duplicate rows from the batch.\"\n    },\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"latitude\",\n        \"longitude\"\n      ],\n      \"rows\": [\n        5860\n      ],\n      \"message\": \"The latitude and longitude columns are blank for row 5860.\",\n      \"expected\": \"These columns should be populated with valid coordinates.\",\n      \"fix\": \"Fill in the missing coordinates or remove the incomplete record.\"\n    }\n  ]\n}",
+ "seconds": 4.409,
+ "input_tokens": 7408,
+ "output_tokens": 1803
+}

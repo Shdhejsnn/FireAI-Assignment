@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"c\",\n      \"columns\": [\n        \"created_date\",\n        \"closed_date\"\n      ],\n      \"rows\": [\n        5538,\n        5704,\n        5735,\n        6041,\n        6048,\n        6247,\n        7491,\n        8277,\n        8310,\n        8522\n      ],\n      \"message\": \"The date format changed from ISO 8601 to MM/DD/YYYY AM/PM format starting at row 5538.\",\n      \"expected\": \"ISO 8601 format (YYYY-MM-DDTHH:MM:SS.000).\",\n      \"fix\": \"Convert all date strings to the standard ISO 8601 format.\"\n    }\n  ]\n}",
+ "seconds": 4.007,
+ "input_tokens": 7399,
+ "output_tokens": 1922
+}

@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_address\"\n      ],\n      \"rows\": [\n        3123,\n        7705,\n        8397\n      ],\n      \"message\": \"Several NYPD complaints are missing the incident_address, such as unique_key 58703060.\",\n      \"expected\": \"The incident_address column should contain a valid street address.\",\n      \"fix\": \"Ensure that the collection process captures the incident address for all agency complaints.\"\n    },\n    {\n      \"problem\": \"k\",\n      \"columns\": [\n        \"status\",\n        \"resolution_description\"\n      ],\n      \"rows\": [\n        3951\n      ],\n      \"message\": \"The resolution_description for unique_key 58702481 states the conditions are still open, but the status is marked as Closed.\",\n      \"expected\": \"The status should be 'Open' if the resolution description indicates work is still pending.\",\n      \"fix\": \"Update the status to 'Open' to accurately reflect that the complaint condition has not been resolved.\"\n    }\n  ]\n}",
+ "seconds": 3.613,
+ "input_tokens": 7688,
+ "output_tokens": 1396
+}

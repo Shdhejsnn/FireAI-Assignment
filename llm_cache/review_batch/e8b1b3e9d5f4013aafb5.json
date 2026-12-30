@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_address\"\n      ],\n      \"rows\": [\n        563,\n        1878,\n        6089\n      ],\n      \"message\": \"The incident_address column is blank in multiple rows for the DOT agency.\",\n      \"expected\": \"Each incident should have a valid incident_address provided.\",\n      \"fix\": \"Ensure that the incident address is captured and recorded for all DOT service requests.\"\n    }\n  ]\n}",
+ "seconds": 4.424,
+ "input_tokens": 7674,
+ "output_tokens": 2138
+}

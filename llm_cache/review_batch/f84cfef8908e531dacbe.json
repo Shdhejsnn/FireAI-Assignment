@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"c\",\n      \"columns\": [\n        \"created_date\",\n        \"closed_date\"\n      ],\n      \"rows\": [\n        5998,\n        6424,\n        6835,\n        7080,\n        7706,\n        7858,\n        8807,\n        9075,\n        9567,\n        9570\n      ],\n      \"message\": \"The date format changes from ISO 8601 to MM/DD/YYYY AM/PM starting at row 5998.\",\n      \"expected\": \"Use a consistent ISO 8601 format (YYYY-MM-DDTHH:MM:SS.000) for all date columns.\",\n      \"fix\": \"Standardize the date format across the entire dataset to match the initial format.\"\n    },\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_zip\"\n      ],\n      \"rows\": [\n        685,\n        4391,\n        7080\n      ],\n      \"message\": \"The incident_zip column is blank for agency DEP, such as in row 685.\",\n      \"expected\": \"The incident_zip column should contain the 5-digit ZIP code for all records.\",\n      \"fix\": \"Ensure all incident reports include the associated ZIP code field before submission.\"\n    }\n  ]\n}",
+ "seconds": 3.704,
+ "input_tokens": 7644,
+ "output_tokens": 1465
+}

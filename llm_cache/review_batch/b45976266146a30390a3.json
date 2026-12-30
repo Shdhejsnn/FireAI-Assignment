@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"b\",\n      \"columns\": [\"created_date\"],\n      \"rows\": [31, 62, 96, 192, 257, 330, 390, 476, 875, 937, 1040, 1448, 2040, 2044, 2997, 3139, 3223, 3488, 3582, 4581, 4693, 4919, 5597, 5947, 6120, 6298, 6443, 7411, 7536, 7794, 7807, 8482, 8890, 9468, 9477, 9841, 9896, 9964, 10038, 10860],\n      \"message\": \"The created_date column uses Unix timestamps instead of the expected ISO 8601 format.\",\n      \"expected\": \"YYYY-MM-DDTHH:MM:SS.mmm\",\n      \"fix\": \"Convert the Unix timestamps to the ISO 8601 format.\"\n    },\n    {\n      \"problem\": \"g\",\n      \"columns\": [\"incident_zip\", \"city\"],\n      \"rows\": [4919],\n      \"message\": \"The incident_zip and city columns are missing in row 4919.\",\n      \"expected\": \"Valid ZIP code and city name.\",\n      \"fix\": \"Ensure the incident_zip and city columns are populated for all records.\"\n    }\n  ]\n}",
+ "seconds": 4.171,
+ "input_tokens": 7243,
+ "output_tokens": 1754
+}

@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"k\",\n      \"columns\": [\n        \"status\",\n        \"resolution_description\"\n      ],\n      \"rows\": [\n        798,\n        1439,\n        1602,\n        2019,\n        4755,\n        8874\n      ],\n      \"message\": \"Status is set to Closed but resolution_description indicates the work is still pending or not assigned.\",\n      \"expected\": \"Status should reflect an active state like Open or In Progress while work is pending.\",\n      \"fix\": \"Correct the status field to align with the actual completion status of the complaint.\"\n    }\n  ]\n}",
+ "seconds": 3.111,
+ "input_tokens": 7625,
+ "output_tokens": 1298
+}

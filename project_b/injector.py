@@ -32,6 +32,8 @@ def renamed_or_dropped_column(d, rng, n, texts):
     if rng.random() < 0.5:
         return d.drop(columns=column), list(d.index), [column], f"dropped {column}"
     new_name = rng.choice([column.replace("_", ""), column.title(), column + "_new"])
+    if new_name == column:                                              # "status" has no underscore to remove
+        new_name = column + "_new"
     return d.rename(columns={column: new_name}), list(d.index), [column], f"renamed {column} to {new_name}"
 
 

@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"l\",\n      \"columns\": [\n        \"resolution_description\"\n      ],\n      \"rows\": [\n        240,\n        376,\n        687,\n        2061,\n        3062,\n        3456,\n        6012,\n        7382,\n        9995,\n        10102\n      ],\n      \"message\": \"The resolution description contains private personal information such as an email address or a phone number.\",\n      \"expected\": \"The resolution description should only contain professional status updates regarding the agency's action.\",\n      \"fix\": \"Remove personal contact information from the resolution notes before finalizing the status.\"\n    }\n  ]\n}",
+ "seconds": 2.534,
+ "input_tokens": 7684,
+ "output_tokens": 897
+}

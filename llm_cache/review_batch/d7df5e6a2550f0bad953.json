@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\": [{\"problem\": \"i\", \"columns\": [\"incident_zip\", \"borough\"], \"rows\": [835], \"message\": \"The ZIP code 11004 does not belong to the borough of QUEENS for this report.\", \"expected\": \"A ZIP code that corresponds to the borough of QUEENS (e.g., 11427).\", \"fix\": \"Verify and correct the ZIP code or borough for this record.\"}]}",
+ "seconds": 1.568,
+ "input_tokens": 7817,
+ "output_tokens": 99
+}

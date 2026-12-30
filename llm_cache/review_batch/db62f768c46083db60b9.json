@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"k\",\n      \"columns\": [\n        \"status\",\n        \"resolution_description\"\n      ],\n      \"rows\": [\n        450,\n        4583,\n        6379,\n        7273\n      ],\n      \"message\": \"The status is marked 'Closed' or 'Open' but the resolution description indicates the opposite or that no action has been taken.\",\n      \"expected\": \"The status should accurately reflect the outcome mentioned in the resolution description.\",\n      \"fix\": \"Correct the status field to match the actual progress described in the resolution description.\"\n    },\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"latitude\",\n        \"longitude\",\n        \"location_type\"\n      ],\n      \"rows\": [\n        6379\n      ],\n      \"message\": \"Required columns such as location_type, latitude, and longitude are blank.\",\n      \"expected\": \"These columns should be populated with the spatial data for the incident.\",\n      \"fix\": \"Ensure that spatial data is captured at the time of submission.\"\n    }\n  ]\n}",
+ "seconds": 5.966,
+ "input_tokens": 7681,
+ "output_tokens": 2737
+}

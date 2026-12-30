@@ -33,3 +33,65 @@ Causes marked "likely" are our reading of the pattern; the city has not confirme
 3. **Text can be checked cheaply.** The 3.2 million rows contain only 793 different resolution texts, so a model can
    judge each text once.
 4. **The raw data is not clean.** False alarms must be measured with care, because some alerts on "clean" data are real.
+
+## 2. The test
+
+- **Learn on January to June, test on July to December.** Test days: 12, evenly spaced, 115,462 rows.
+- **Planted rate:** 2% of rows. *a* and *b* change a whole column, *c* the last 40% of a batch, *g* 60% of one agency.
+- **Unseen sentences.** The texts planted for *k* and *l* are different from those we wrote the checks with.
+- **Rules and statistics** checked every row. **Gemini** saw samples of 40 rows with 10 planted (all 40 for most of *a* and
+  *b*): 5 samples per problem, plus 13 samples with nothing planted. Its samples hold more mistakes than real life, and its
+  numbers are rough: 50 rows per problem means about 14 points either way.
+- No check was changed after we saw these scores.
+
+## 3. Scores
+
+**Caught**: share of planted rows found. **Flagged**: share of rows flagged for that problem in untouched data.
+
+| | Problem | Rules caught | flagged | Statistics caught | flagged | Gemini caught | flagged |
+|---|---|---|---|---|---|---|---|
+| a | Column renamed or missing | 100% | 0 | 100% | 0 | 60.0% | 0 |
+| b | Type changed | 100% | 0.001% | 100% | 0 | 52.9% | 0 |
+| c | Date format switches partway | 100% | 0 | 100% | 0.001% | 100% | 0 |
+| d | Latitude and longitude swapped | 100% | 0 | 100% | 0 | 70.0% | 0 |
+| e | Exact copies | 100% | 0 | 100% | 0 | 98.0% | 0 |
+| f | Near copies | 100% | 4.0% | 95.8% | 0 | 62.0% | 0 |
+| g | Sudden blanks in one agency | 100% | 0.4% | 100% | 2.9% | 54.0% | 2.5% |
+| h | Closed before created | 100% | 0.098% | 94.9% | 0.066% | 92.0% | 0.2% |
+| i | ZIP against borough | 99.2% | 0.001% | 99.8% | 0.002% | 68.0% | 0.2% |
+| j | Type against descriptor | 97.1% | 0.001% | 97.1% | 0.003% | 32.0% | 0 |
+| k | Status against text | 49.7% | 0.5% | 48.0% | 1.9% | 56.0% | 0.4% |
+| l | Personal data in text | 60.1% | 0.007% | 100% | 0.015% | 98.0% | 0 |
+
+| | Rules | Statistics | Gemini |
+|---|---|---|---|
+| Cost per million rows | $0.0004 | $0.0005 | **$104** |
+| Rows per second on a laptop | about 140,000 | about 100,000 | about 10 per request |
+| Alert clarity | 4.7 of 5 | 4.5 of 5 | 4.2 of 5 |
+
+Rules and statistics cost only computer time, priced at an assumed $0.20 an hour. Clarity gives one point each for naming
+the column, giving a number or example, saying what is normal, saying what to do, and being right about most of its rows.
+
+### Were the alerts on untouched data really false?
+
+Raw data has real mistakes, so we read what was flagged and sorted it by cause. This is our judgement.
+
+| Alert | Rows | Real? |
+|---|---|---|
+| Statistics, g | 3,395 | **Mostly real.** DHS closed dates went from 1% blank to about 70%. On 3 October, 44% of HPD rows had no resolution text; the usual share is about 0% |
+| Rules, h | 113 | **Real.** Closed before created is impossible |
+| Rules, f | 4,667 | **Mixed.** 1,271 are identical except for the key. Others may be neighbours or one person pressing Send twice |
+| Rules, g | 423 | **False.** All are DHS ZIPs, which are always 20% to 30% blank or more |
+| Rules, k | 597 | **Mostly false.** Standard wording such as "DHS will inspect". 3 are clearly real: "Pending" but "repaired the problem" |
+| Statistics, k | 2,196 | **Mostly false.** 2,029 are one standard text about the transport department's website |
+| Statistics, l | 17 | **False.** Office phone numbers and wording that first appeared after June |
+
+### What we learned
+
+1. **Rules win on anything that is always wrong** (a to e, h). They are free, exact and clear.
+2. **Statistics win where "normal" differs** (g), and found two real failures that nobody planted.
+3. **Statistics beat Gemini on names** (l), at almost no cost. Texts repeat, so a new capitalised word stands out. We
+   expected Gemini to win here.
+4. **Nobody is good at k.** All three catch about half. On practice sentences rules caught 99%, on unseen ones 50%: the
+   rule had learned our words, not the meaning.
+5. **Gemini is unreliable on whole tables.** It missed a missing column in 2 of 5 samples.

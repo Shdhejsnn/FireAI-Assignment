@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\":[{\"problem\":\"a\",\"columns\":[\"incident_zip\"],\"rows\":[],\"message\":\"The incident_zip column is missing from the entire batch of data.\",\"expected\":\"The column should be included between complaint_type and incident_address.\",\"fix\":\"Include the incident_zip column in the dataset.\"},{\"problem\":\"g\",\"columns\":[\"location_type\",\"incident_address\",\"city\"],\"rows\":[4101],\"message\":\"Multiple location columns are blank for an agency complaint.\",\"expected\":\"These columns should contain specific geographic details for the reported issue.\",\"fix\":\"Ensure that address and location information is captured for all agency service requests.\"}]}",
+ "seconds": 6.0,
+ "input_tokens": 7388,
+ "output_tokens": 2275
+}

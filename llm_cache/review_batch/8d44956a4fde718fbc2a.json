@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"j\",\n      \"columns\": [\n        \"complaint_type\",\n        \"descriptor\"\n      ],\n      \"rows\": [\n        2003,\n        3010,\n        5617\n      ],\n      \"message\": \"The descriptor does not match the complaint type (e.g., Row 2003: Noise - Helicopter with Swimming Pool - Unmaintained).\",\n      \"expected\": \"The descriptor should be relevant to the category of complaint.\",\n      \"fix\": \"Verify the mapping between complaint_type and descriptor for these agencies.\"\n    }\n  ]\n}",
+ "seconds": 3.908,
+ "input_tokens": 7804,
+ "output_tokens": 1760
+}

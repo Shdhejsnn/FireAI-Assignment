@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\": [{\"problem\": \"c\", \"columns\": [\"created_date\", \"closed_date\"], \"rows\": [5789, 5851, 6404, 6538, 6672, 6957, 7094, 7637, 8413, 8493], \"message\": \"The date format changes from ISO 8601 to US format starting at row 5789.\", \"expected\": \"All dates should follow the ISO 8601 format (YYYY-MM-DDTHH:MM:SS.000).\", \"fix\": \"Standardize all date fields to the ISO 8601 format.\"}]}",
+ "seconds": 3.3,
+ "input_tokens": 7494,
+ "output_tokens": 899
+}

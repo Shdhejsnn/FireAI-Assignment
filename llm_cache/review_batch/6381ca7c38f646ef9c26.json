@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_zip\"\n      ],\n      \"rows\": [\n        1903,\n        1960,\n        3346,\n        3603,\n        3805,\n        4250,\n        4471,\n        5359\n      ],\n      \"message\": \"The incident_zip column is blank for multiple HPD complaints.\",\n      \"expected\": \"The incident_zip column should be populated with the correct 5-digit ZIP code.\",\n      \"fix\": \"Ensure that the incident_zip is captured for all HPD complaints during the intake process.\"\n    },\n    {\n      \"problem\": \"k\",\n      \"columns\": [\n        \"status\",\n        \"closed_date\"\n      ],\n      \"rows\": [\n        8888\n      ],\n      \"message\": \"The status is Closed but the closed_date is missing.\",\n      \"expected\": \"The closed_date should be populated when the status is Closed.\",\n      \"fix\": \"Update the record with a valid closed_date or change the status to Open.\"\n    }\n  ]\n}",
+ "seconds": 17.56,
+ "input_tokens": 7401,
+ "output_tokens": 1196
+}

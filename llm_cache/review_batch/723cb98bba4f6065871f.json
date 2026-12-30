@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_address\"\n      ],\n      \"rows\": [\n        3484,\n        7800\n      ],\n      \"message\": \"incident_address is blank for several rows of the DOT agency\",\n      \"expected\": \"A valid street address should be provided for all complaints\",\n      \"fix\": \"Ensure all records include the specific location address.\"\n    },\n    {\n      \"problem\": \"k\",\n      \"columns\": [\n        \"status\",\n        \"resolution_description\"\n      ],\n      \"rows\": [\n        285,\n        642,\n        3174,\n        7389\n      ],\n      \"message\": \"The status of the complaint contradicts the resolution description\",\n      \"expected\": \"Status should be 'Closed' if the work is done and 'Open' if the work is pending\",\n      \"fix\": \"Verify the status reflects the actual progress described in the resolution text.\"\n    }\n  ]\n}",
+ "seconds": 7.61,
+ "input_tokens": 7597,
+ "output_tokens": 3905
+}

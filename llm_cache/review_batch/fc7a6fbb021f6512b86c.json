@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\": [{\"problem\": \"l\", \"columns\": [\"resolution_description\"], \"rows\": [957, 1231, 2176, 2438, 2989, 3434, 3756, 5284, 7397, 8811], \"message\": \"The resolution_description contains personal identifiable information such as a name, phone number, or private email address.\", \"expected\": \"The field should contain a general description of the action taken without identifying information.\", \"fix\": \"Remove the private contact information from the resolution notes.\"}]}",
+ "seconds": 3.172,
+ "input_tokens": 7897,
+ "output_tokens": 1409
+}

@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_zip\",\n        \"city\",\n        \"incident_address\"\n      ],\n      \"rows\": [\n        1040,\n        4919\n      ],\n      \"message\": \"Required location columns incident_zip, city, or incident_address are blank for NYPD complaints.\",\n      \"expected\": \"These columns should be populated for all NYPD complaints to ensure location accuracy.\",\n      \"fix\": \"Update these rows with the correct location data from the source system.\"\n    },\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"closed_date\"\n      ],\n      \"rows\": [\n        3488\n      ],\n      \"message\": \"The closed_date column is blank for a complaint with a status of Closed.\",\n      \"expected\": \"A closed_date should be provided when the status is set to Closed.\",\n      \"fix\": \"Provide the missing completion timestamp for this complaint.\"\n    }\n  ]\n}",
+ "seconds": 4.385,
+ "input_tokens": 7526,
+ "output_tokens": 1290
+}

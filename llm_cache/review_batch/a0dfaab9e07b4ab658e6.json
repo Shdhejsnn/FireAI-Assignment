@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"d\",\n      \"columns\": [\n        \"latitude\",\n        \"longitude\"\n      ],\n      \"rows\": [\n        844,\n        904,\n        4908,\n        6809,\n        8833\n      ],\n      \"message\": \"Latitude and longitude values are swapped in the provided records.\",\n      \"expected\": \"Latitude should be a positive value around 40, and longitude should be a negative value around -73.\",\n      \"fix\": \"Swap the values in the latitude and longitude columns for these rows.\"\n    },\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"resolution_description\"\n      ],\n      \"rows\": [\n        7058\n      ],\n      \"message\": \"The resolution_description column is blank for a closed complaint.\",\n      \"expected\": \"A summary of the action taken to resolve the complaint.\",\n      \"fix\": \"Populate the resolution_description field with the appropriate closing details.\"\n    }\n  ]\n}",
+ "seconds": 3.218,
+ "input_tokens": 7813,
+ "output_tokens": 1284
+}

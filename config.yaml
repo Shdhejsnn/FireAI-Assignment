@@ -35,3 +35,12 @@ injector:                     # how project_b/injector.py plants mistakes
   date_switch_share: 0.4      # c: share of rows, at the end of the batch, with the new date format
   null_spike_share: 0.6       # g: share of one agency's rows that go blank
   null_spike_min_rows: 200    # g: only pick an agency with at least this many rows in the batch
+
+evaluation_b:
+  days: ['07-05', '07-20', '08-04', '08-19', '09-03', '09-18', '10-03', '10-18', '11-02', '11-17', '12-02', '12-17']
+  gemini_days: 5              # planted samples per problem sent to Gemini, one from each of the first days
+  gemini_clean_samples: 13    # samples with nothing planted (goes back to 24 after the daily limit resets)
+  gemini_bad_rows: 10         # planted rows in a sample ...
+  gemini_rows: 40             # ... of this many
+  workers: 4
+  computer_usd_per_hour: 0.20 # assumed price of a small rented server, to put a cost on rules and statistics

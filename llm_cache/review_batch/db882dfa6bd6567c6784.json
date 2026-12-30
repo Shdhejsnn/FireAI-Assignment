@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"l\",\n      \"columns\": [\n        \"resolution_description\"\n      ],\n      \"rows\": [\n        247,\n        694,\n        863,\n        1401,\n        1661,\n        5449,\n        7340,\n        7404,\n        8146,\n        8786\n      ],\n      \"message\": \"The resolution_description column contains private names, personal phone numbers, or private email addresses.\",\n      \"expected\": \"The resolution_description should not include any personally identifiable information (PII) other than official agency contact details.\",\n      \"fix\": \"Remove the private names and contact information from the resolution_description field.\"\n    }\n  ]\n}",
+ "seconds": 4.284,
+ "input_tokens": 7805,
+ "output_tokens": 1836
+}

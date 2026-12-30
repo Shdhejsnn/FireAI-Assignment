@@ -38,8 +38,9 @@ def test_same_seed_same_result(problem):
     pd.testing.assert_frame_equal(first.table, second.table)
 
 
-def test_a_column_goes_missing():
-    planted = plant(DAY, "a", seed=1)
+@pytest.mark.parametrize("seed", range(30))
+def test_a_column_really_goes_missing(seed):
+    planted = plant(DAY, "a", seed)
     assert planted.columns[0] in DAY and planted.columns[0] not in planted.table
 
 

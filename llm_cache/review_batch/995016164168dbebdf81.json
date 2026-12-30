@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"e\",\n      \"columns\": [\n        \"unique_key\"\n      ],\n      \"rows\": [\n        2508,\n        5566,\n        8997,\n        7780,\n        9160,\n        6554,\n        7265,\n        9145,\n        9266,\n        9451\n      ],\n      \"message\": \"The rows are exact duplicates of earlier entries.\",\n      \"expected\": \"Each unique_key should appear only once in the dataset.\",\n      \"fix\": \"Remove the duplicate rows from the batch.\"\n    }\n  ]\n}",
+ "seconds": 4.174,
+ "input_tokens": 8052,
+ "output_tokens": 1691
+}

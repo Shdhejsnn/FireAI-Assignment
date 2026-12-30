@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_zip\",\n        \"incident_address\",\n        \"city\",\n        \"borough\"\n      ],\n      \"rows\": [\n        7935\n      ],\n      \"message\": \"Essential location information is blank for this NYPD complaint.\",\n      \"expected\": \"These columns should contain valid location details.\",\n      \"fix\": \"Update the record with the missing geographic information.\"\n    },\n    {\n      \"problem\": \"h\",\n      \"columns\": [\n        \"created_date\",\n        \"closed_date\"\n      ],\n      \"rows\": [\n        734,\n        3170,\n        4519,\n        5312,\n        6828,\n        7488,\n        7600,\n        7983,\n        8208\n      ],\n      \"message\": \"The closed_date occurs before the created_date in these rows.\",\n      \"expected\": \"The closed_date should be after the created_date.\",\n      \"fix\": \"Correct the timestamps for these specific complaint records.\"\n    }\n  ]\n}",
+ "seconds": 4.139,
+ "input_tokens": 7410,
+ "output_tokens": 1678
+}

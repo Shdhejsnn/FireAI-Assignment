@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\": [{\"problem\": \"g\", \"columns\": [\"incident_zip\", \"incident_address\"], \"rows\": [4101], \"message\": \"The columns incident_zip and incident_address are blank for agency DOT.\", \"expected\": \"These columns should be populated with the specific location details for the incident.\", \"fix\": \"Ensure that the incident location is captured or the record is correctly categorized as an area-wide issue.\"}]}",
+ "seconds": 4.71,
+ "input_tokens": 7706,
+ "output_tokens": 2022
+}

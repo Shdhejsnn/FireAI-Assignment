@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"i\",\n      \"columns\": [\n        \"incident_zip\",\n        \"borough\"\n      ],\n      \"rows\": [\n        954,\n        1056,\n        2138,\n        2390,\n        2811,\n        6667,\n        8779\n      ],\n      \"message\": \"The ZIP code provided does not match the borough (e.g., row 954 has ZIP 11422 which is in QUEENS but borough is listed as BRONX).\",\n      \"expected\": \"A ZIP code that corresponds to the borough entered.\",\n      \"fix\": \"Validate the ZIP code against the borough and correct the mismatch.\"\n    }\n  ]\n}",
+ "seconds": 3.384,
+ "input_tokens": 7706,
+ "output_tokens": 1542
+}

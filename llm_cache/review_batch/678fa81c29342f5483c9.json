@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"c\",\n      \"columns\": [\n        \"created_date\",\n        \"closed_date\"\n      ],\n      \"rows\": [\n        5407,\n        6682,\n        6877,\n        7208,\n        7609,\n        8140,\n        8343,\n        8349,\n        8447,\n        8466\n      ],\n      \"message\": \"The date format changes from ISO 8601 (e.g., 2023-09-03T23:27:29.000) to MM/DD/YYYY HH:MM:SS AM/PM (e.g., 09/03/2023 11:11:10 AM) starting at row 5407.\",\n      \"expected\": \"All date columns should follow the ISO 8601 format: YYYY-MM-DDTHH:MM:SS.000.\",\n      \"fix\": \"Standardize the date formatting to match the ISO 8601 format used in the initial rows.\"\n    }\n  ]\n}",
+ "seconds": 1.496,
+ "input_tokens": 7257,
+ "output_tokens": 289
+}

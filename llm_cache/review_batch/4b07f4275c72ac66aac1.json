@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"l\",\n      \"columns\": [\n        \"resolution_description\"\n      ],\n      \"rows\": [\n        231,\n        1584,\n        2707,\n        3381,\n        4892,\n        5091,\n        7551,\n        8332,\n        9154,\n        9282\n      ],\n      \"message\": \"The resolution_description column contains private PII, such as the personal name 'Daniel Kim' in row 231 or a private email 'tyrone.mitchell@gmail.com' in row 7551.\",\n      \"expected\": \"The description should only contain official summary information without personal identifiers.\",\n      \"fix\": \"Remove personal names, phone numbers, and private email addresses from the resolution text.\"\n    }\n  ]\n}",
+ "seconds": 6.236,
+ "input_tokens": 7576,
+ "output_tokens": 2952
+}

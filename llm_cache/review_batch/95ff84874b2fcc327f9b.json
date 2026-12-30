@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"h\",\n      \"columns\": [\n        \"created_date\",\n        \"closed_date\"\n      ],\n      \"rows\": [\n        536,\n        911,\n        936,\n        1658,\n        2206,\n        5469,\n        7138,\n        7222,\n        7774,\n        8785\n      ],\n      \"message\": \"The closed_date is earlier than the created_date in these rows.\",\n      \"expected\": \"The closed_date must be after the created_date.\",\n      \"fix\": \"Verify the timestamps and correct the incorrect date entry.\"\n    }\n  ]\n}",
+ "seconds": 2.269,
+ "input_tokens": 7485,
+ "output_tokens": 889
+}

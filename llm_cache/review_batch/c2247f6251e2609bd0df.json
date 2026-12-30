@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"incident_zip\",\n        \"incident_address\",\n        \"city\",\n        \"latitude\",\n        \"longitude\"\n      ],\n      \"rows\": [\n        1873\n      ],\n      \"message\": \"Key location columns are blank for agency DOT.\",\n      \"expected\": \"These columns should be populated for a valid service request.\",\n      \"fix\": \"Ensure the dispatch system captures mandatory location data before saving the record.\"\n    }\n  ]\n}",
+ "seconds": 2.17,
+ "input_tokens": 7741,
+ "output_tokens": 706
+}

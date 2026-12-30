@@ -79,3 +79,7 @@ Versions 2 and 3 ran at the same time and share the law-text edit. Reading the l
 - Gemini review, one May day (practice), 8 planted rows among 40: first prompt caught 0 of 8 for g and k. One rewrite
   fixed g (8 of 8), not k (0 of 8). Prompt frozen after that, to avoid tuning until it looks good.
 - Its cost here was about $0.0045 for 40 rows, so about $110 per million rows, at about 4 seconds a request.
+- AI was wrong: the injector sometimes "renamed" status to status, so nothing was planted. Two methods missing the same
+  batch gave it away. The answer key was fixed, not the checks.
+- Expected Gemini to win on names in text. Statistics caught 100% on unseen sentences, Gemini 98%, rules 60%.
+- Daily limit of 500 Gemini requests reached on 30 Dec at about 10 am. 13 of 24 untouched samples used until it resets.

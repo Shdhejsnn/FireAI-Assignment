@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"g\",\n      \"columns\": [\"incident_zip\"],\n      \"rows\": [511],\n      \"message\": \"The incident_zip column is blank for a complaint from the DOT.\",\n      \"expected\": \"A valid 5-digit ZIP code.\",\n      \"fix\": \"Locate the ZIP code for the incident address and fill in the missing value.\"\n    },\n    {\n      \"problem\": \"i\",\n      \"columns\": [\"incident_zip\", \"borough\"],\n      \"rows\": [1006, 3853, 4004, 5093, 6036, 7316, 7793, 7963, 8330, 8416],\n      \"message\": \"The ZIP code does not match the borough provided (e.g., row 1006 has a Manhattan ZIP code in Queens).\",\n      \"expected\": \"A ZIP code that belongs to the listed borough.\",\n      \"fix\": \"Verify the incident address to determine if the ZIP code or the borough is incorrect and update accordingly.\"\n    }\n  ]\n}",
+ "seconds": 4.893,
+ "input_tokens": 7365,
+ "output_tokens": 2132
+}

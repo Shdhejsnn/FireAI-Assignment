@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\": [{\"problem\": \"g\", \"columns\": [\"incident_address\"], \"rows\": [1407, 3933], \"message\": \"The incident_address column is blank for multiple complaints filed with the NYPD agency.\", \"expected\": \"The incident_address column should contain the location of the incident for all records.\", \"fix\": \"Ensure that incident addresses are captured and provided for all NYPD complaints.\"}]}",
+ "seconds": 4.376,
+ "input_tokens": 8158,
+ "output_tokens": 1566
+}

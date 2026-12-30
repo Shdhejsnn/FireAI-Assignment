@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\n  \"findings\": [\n    {\n      \"problem\": \"c\",\n      \"columns\": [\n        \"created_date\",\n        \"closed_date\"\n      ],\n      \"rows\": [\n        7061,\n        7175,\n        7335,\n        7801,\n        8240,\n        8417,\n        9362,\n        9946,\n        10773,\n        10939\n      ],\n      \"message\": \"The date format changed from ISO 8601 to MM/DD/YYYY HH:MM:SS AM/PM starting at row 7061.\",\n      \"expected\": \"All rows should follow the ISO 8601 format: YYYY-MM-DDTHH:MM:SS.000.\",\n      \"fix\": \"Standardize all date fields in the batch to the ISO 8601 format.\"\n    },\n    {\n      \"problem\": \"g\",\n      \"columns\": [\n        \"resolution_description\"\n      ],\n      \"rows\": [\n        7061\n      ],\n      \"message\": \"The resolution_description column is blank for row 7061, while it is filled in all other rows of the same agency (DSNY).\",\n      \"expected\": \"A description of the action taken to resolve the complaint.\",\n      \"fix\": \"Ensure the resolution_description column is populated for all closed DSNY complaints.\"\n    }\n  ]\n}",
+ "seconds": 3.361,
+ "input_tokens": 7568,
+ "output_tokens": 1487
+}

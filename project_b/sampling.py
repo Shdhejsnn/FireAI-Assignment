@@ -14,8 +14,12 @@ def sample_for_review(planted: Planted, bad_rows: int, all_rows: int, seed: int)
     table = planted.table
     bad = rng.choice(planted.rows, min(bad_rows, len(planted.rows)), replace=False) if planted.rows else np.array([], int)
     if planted.note.startswith("copied"):
-        same = ["complaint_type", "descriptor", "latitude", "closed_date"]
-        twins = table.index[pd.MultiIndex.from_frame(table[same]).isin(pd.MultiIndex.from_frame(table.loc[bad, same]))]
-        bad = np.union1d(bad, twins)[:all_rows]
+        bad = np.union1d(bad, with_twins(table, bad))[:all_rows]
     others = table.index.difference(planted.rows if len(planted.rows) < len(table) else bad).difference(bad)
     return table.loc[np.sort(np.concatenate([bad, rng.choice(others, all_rows - len(bad), replace=False)]))]
+
+
+def with_twins(table: pd.DataFrame, rows) -> list[int]:
+    """The given rows, and every row about the same problem at the same place that closed at the same moment."""
+    same = pd.MultiIndex.from_frame(table[["complaint_type", "descriptor", "latitude", "closed_date"]])
+    return list(table.index[same.isin(same[table.index.isin(rows)])])

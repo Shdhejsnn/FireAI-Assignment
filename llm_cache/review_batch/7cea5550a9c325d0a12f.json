@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\": []}",
+ "seconds": 2.117,
+ "input_tokens": 7660,
+ "output_tokens": 444
+}

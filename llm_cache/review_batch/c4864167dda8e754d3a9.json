@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\": [{\"problem\": \"g\", \"columns\": [\"resolution_description\"], \"rows\": [4637, 4706, 5589, 5684, 6504, 8478], \"message\": \"The resolution_description column is blank for multiple HPD complaints that are marked as Closed.\", \"expected\": \"A description of the action taken by the agency.\", \"fix\": \"Ensure the resolution_description field is populated for all closed cases.\"}, {\"problem\": \"g\", \"columns\": [\"closed_date\"], \"rows\": [7375], \"message\": \"The closed_date is blank while the status is set to Closed.\", \"expected\": \"A valid timestamp for when the complaint was closed.\", \"fix\": \"Add the missing closed_date or update the status if the case is still open.\"}]}",
+ "seconds": 3.984,
+ "input_tokens": 7468,
+ "output_tokens": 1720
+}

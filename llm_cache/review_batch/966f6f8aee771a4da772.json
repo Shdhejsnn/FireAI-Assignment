@@ -1,0 +1,7 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "text": "{\"findings\": [{\"problem\": \"g\", \"columns\": [\"complaint_type\"], \"rows\": [891, 2381, 2399, 3301, 3320, 3663, 6419, 6469, 6733], \"message\": \"The column complaint_type is blank for agency DPR.\", \"expected\": \"A descriptive string for the complaint type, such as 'Damaged Tree'.\", \"fix\": \"Populate the missing complaint_type values for the DPR agency.\"}, {\"problem\": \"g\", \"columns\": [\"incident_zip\", \"incident_address\", \"city\"], \"rows\": [1232, 7835], \"message\": \"The columns incident_zip, incident_address, and city are blank for agency DHS.\", \"expected\": \"A specific location address, zip code, and city name.\", \"fix\": \"Ensure the location details are captured for homeless person assistance requests.\"}]}",
+ "seconds": 3.835,
+ "input_tokens": 7397,
+ "output_tokens": 1254
+}
