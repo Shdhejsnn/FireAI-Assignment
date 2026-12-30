@@ -68,3 +68,6 @@ Versions 2 and 3 ran at the same time and share the law-text edit. Reading the l
 - Planted sentences are split: "develop" may be read while writing checks, "test" is only for scoring.
 - After the fix, 31 of 3,616 (0.9%) planted ZIPs still occur somewhere in the year with that borough, in 2 to 12 rows
   each (such as 11208 in Queens: 4 rows against 37,755 in Brooklyn). We keep them: they are almost surely wrong too.
+- Rules on 3 May days (practice data): 98-100% of planted rows caught for all 12. The fixed 20% blank limit wrongly
+  flags DHS ZIPs on 25 of 31 May days, because about a quarter of DHS rows never have a ZIP. Reason to use statistics for g.
+- Rule l misses a name with no clue word before it ("Rosa Delgado let the inspector in").

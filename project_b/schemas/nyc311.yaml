@@ -1,0 +1,48 @@
+# Everything the rules know about this customer's data. A new customer needs a new file like this one.
+# problem: letter of the assignment's list.   check: which function in detectors/rules.py to use.
+
+reference_months: [1, 2, 3, 4, 5, 6]        # "normal" is learned from these; we test on later months
+
+columns: [unique_key, created_date, closed_date, agency, complaint_type, descriptor, location_type, incident_zip,
+          incident_address, city, borough, community_board, status, resolution_description,
+          open_data_channel_type, latitude, longitude]
+
+rules:
+  - {problem: a, check: missing_column, fix: Ask the sender whether the column was renamed or removed}
+
+  - {problem: b, check: pattern, column: incident_zip, pattern: '\d{5}', expected: 5 digits, fix: Load ZIP as text}
+  - {problem: b, check: pattern, column: unique_key, pattern: '\d+', expected: digits only, fix: Check the key format}
+  - {problem: b, check: pattern, column: latitude, pattern: '-?\d+\.\d+', expected: a decimal number, fix: Remove extra text}
+  - {problem: b, check: pattern, column: longitude, pattern: '-?\d+\.\d+', expected: a decimal number, fix: Remove extra text}
+  - {problem: b, check: pattern, column: created_date, pattern: '.*\d[-/]\d.*', expected: a date, fix: Convert it back to a date}
+  - {problem: b, check: pattern, column: closed_date, pattern: '.*\d[-/]\d.*', expected: a date, fix: Convert it back to a date}
+
+  - {problem: c, check: pattern, column: created_date, only_if: '.*\d[-/]\d.*', pattern: '\d{4}-\d\d-\d\dT[\d:.]+',
+     expected: a date like 2023-07-31T18:05:00, fix: Find where the format changes and convert those rows}
+  - {problem: c, check: pattern, column: closed_date, only_if: '.*\d[-/]\d.*', pattern: '\d{4}-\d\d-\d\dT[\d:.]+',
+     expected: a date like 2023-07-31T18:05:00, fix: Find where the format changes and convert those rows}
+
+  - {problem: d, check: number_range, column: latitude, low: 40.4, high: 41.0, fix: Swap latitude and longitude back}
+  - {problem: d, check: number_range, column: longitude, low: -74.3, high: -73.6, fix: Swap latitude and longitude back}
+
+  - {problem: e, check: same_rows, ignore: [], fix: Keep one copy}
+  - {problem: f, check: same_rows, ignore: [unique_key, created_date], fix: Check whether it is one complaint sent twice}
+  - {problem: f, check: same_rows, ignore: [unique_key, incident_address], fix: Check whether it is one complaint sent twice}
+
+  - {problem: g, check: too_many_blanks, by: agency, columns: [incident_zip, borough, status, complaint_type],
+     limit: 0.2, fix: Ask this agency why the values stopped}
+
+  - {problem: h, check: date_order, first: created_date, second: closed_date, fix: Correct the closed date with the agency}
+
+  - {problem: i, check: known_pair, columns: [incident_zip, borough], fix: Look up the address again}
+  - {problem: j, check: known_pair, columns: [complaint_type, descriptor], fix: Check how the complaint was categorised}
+
+  - {problem: k, check: text_conflict, column: status, value: Closed, text: resolution_description,
+     words: 'will inspect|in progress|not yet|still pending|check back later', fix: Confirm whether the work is finished}
+  - {problem: k, check: text_conflict, column: status, value_is_not: Closed, text: resolution_description,
+     words: 'took action|repaired the|has been closed|closed your|(?<!not )removed the',
+     fix: Confirm whether the status should be Closed}
+
+  - {problem: l, check: private_text, column: resolution_description, fix: Remove the personal data and tell the sender,
+     patterns: ['\(?\b\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b', '[\w.+-]+@[\w-]+\.\w+(?:\.\w+)*',
+                '\b(?:[Cc]aller|[Tt]enant|[Ss]poke with|Mr|Mrs|Ms)\.? [A-Z][a-z]+ [A-Z][a-z]+']}
