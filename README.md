@@ -13,7 +13,7 @@ Two systems, each built with rules, statistics or an LLM, measured, and then com
 ./run.sh
 ```
 
-Needs Python 3.10 or newer with `venv`, on Linux or macOS. It installs the packages, runs the tests, and writes `results/`. **No API key
+Needs Python 3.12 or newer with `venv` (the pinned packages need it). Tested on Linux with 3.12; it takes about 3 minutes. It installs the packages, runs the tests, and writes `results/`. **No API key
 is needed:** Gemini's replies are saved in `llm_cache/`, and the 2023 data is in `data/`. Speeds depend on your machine.
 
 ## Try it
