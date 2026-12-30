@@ -6,6 +6,7 @@ To look for something new, add a function to CHECKS.
 import json
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+from multiprocessing import get_context
 
 import pandas as pd
 
@@ -116,7 +117,7 @@ def check_month(month: int) -> dict:
 
 
 def main() -> None:
-    with ProcessPoolExecutor(4) as pool:
+    with ProcessPoolExecutor(4, get_context("spawn")) as pool:
         months = list(pool.map(check_month, MONTHS))
     rows = sum(month["rows"] for month in months)
     days = sum((month["days"] for month in months), Counter())

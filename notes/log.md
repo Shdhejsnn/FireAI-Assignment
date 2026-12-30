@@ -71,3 +71,8 @@ Versions 2 and 3 ran at the same time and share the law-text edit. Reading the l
 - Rules on 3 May days (practice data): 98-100% of planted rows caught for all 12. The fixed 20% blank limit wrongly
   flags DHS ZIPs on 25 of 31 May days, because about a quarter of DHS rows never have a ZIP. Reason to use statistics for g.
 - Rule l misses a name with no clue word before it ("Rosa Delgado let the inspector in").
+- Statistics on 3 May days (practice): over 95% of planted rows for all except h (about 90%: it learned that DOT often
+  closes street lights "before" they are created, so it accepts up to 312 hours) and k (about 82%, flags about 2% of normal rows).
+- First tries that failed: near copies by place and time only (0% caught, neighbours drown them out) and a status model
+  that ignored how often each text appears (under 10% at a usable setting).
+- AI's code used fork with threads, which can freeze. Caught by a test warning; now uses "spawn".

@@ -3,3 +3,4 @@ pyyaml
 pytest
 pandas
 pyarrow
+scikit-learn

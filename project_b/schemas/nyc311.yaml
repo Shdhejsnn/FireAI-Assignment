@@ -46,3 +46,26 @@ rules:
   - {problem: l, check: private_text, column: resolution_description, fix: Remove the personal data and tell the sender,
      patterns: ['\(?\b\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b', '[\w.+-]+@[\w-]+\.\w+(?:\.\w+)*',
                 '\b(?:[Cc]aller|[Tt]enant|[Ss]poke with|Mr|Mrs|Ms)\.? [A-Z][a-z]+ [A-Z][a-z]+']}
+
+statistics:                                  # used by detectors/statistical.py
+  shape_columns: [unique_key, created_date, closed_date, incident_zip, latitude, longitude]
+  rare_shape: 0.001                          # b, c: a value's shape is odd below this share of normal rows
+  whole_column: 0.95                         # b if more of the column changed than this, otherwise c
+  number_columns: [latitude, longitude]
+  number_far: 8                              # d: this many standard deviations from the average
+  same_problem: [complaint_type, descriptor, latitude]
+  near_seconds: 180                          # f: reports of the same problem within this time ...
+  near_alike: 0.9                            # f: ... with at least this share of equal columns are near copies
+  key: unique_key                            # f: always different, so not compared
+  blanks_by: agency
+  blank_columns: [closed_date, incident_zip, borough, status, complaint_type, incident_address, resolution_description]
+  min_rows: 30                               # g: ignore groups smaller than this
+  unusual_day: 3                             # f, g: this many standard deviations above a normal day
+  smallest_jump: 0.05                        # g: ignore smaller jumps in the blank share
+  dates: [created_date, closed_date]
+  shortest_time: 0.001                       # h: quicker than all but this share of the agency's normal cases
+  pairs: {i: [incident_zip, borough], j: [descriptor, complaint_type]}
+  rare_pair: 0.001                           # i, j: the second value is this rare for the first
+  text: resolution_description
+  status: [status, Closed]
+  sure_status: 0.9                           # k: the text must point to the other status this strongly
